@@ -1,0 +1,1094 @@
+{
+ "fps": 30,
+ "duration": 63.976,
+ "scenes": [
+  {
+   "name": "Hook",
+   "start": 0.1,
+   "voEnd": 2.202,
+   "end": 2.382
+  },
+  {
+   "name": "Prohibicion1457",
+   "start": 2.382,
+   "voEnd": 10.156,
+   "end": 10.336
+  },
+  {
+   "name": "Reprohibido",
+   "start": 10.336,
+   "voEnd": 16.139,
+   "end": 16.319
+  },
+  {
+   "name": "Reglas1744",
+   "start": 16.319,
+   "voEnd": 22.925,
+   "end": 23.105
+  },
+  {
+   "name": "DieciochoHoyos",
+   "start": 23.105,
+   "voEnd": 32.183,
+   "end": 32.363
+  },
+  {
+   "name": "Luna",
+   "start": 32.363,
+   "voEnd": 39.249,
+   "end": 39.429
+  },
+  {
+   "name": "Hoy",
+   "start": 39.429,
+   "voEnd": 53.507,
+   "end": 53.687
+  },
+  {
+   "name": "Cierre",
+   "start": 53.687,
+   "voEnd": 61.776,
+   "end": 63.976
+  }
+ ],
+ "words": [
+  {
+   "text": "¿Sabías",
+   "start": 0.1,
+   "end": 0.46,
+   "scene": 0
+  },
+  {
+   "text": "que",
+   "start": 0.46,
+   "end": 0.64,
+   "scene": 0
+  },
+  {
+   "text": "el",
+   "start": 0.64,
+   "end": 0.74,
+   "scene": 0
+  },
+  {
+   "text": "golf",
+   "start": 0.74,
+   "end": 0.94,
+   "scene": 0
+  },
+  {
+   "text": "estuvo",
+   "start": 0.94,
+   "end": 1.3,
+   "scene": 0
+  },
+  {
+   "text": "PROHIBIDO",
+   "start": 1.3,
+   "end": 1.76,
+   "scene": 0
+  },
+  {
+   "text": "por",
+   "start": 1.76,
+   "end": 1.9,
+   "scene": 0
+  },
+  {
+   "text": "ley?",
+   "start": 1.9,
+   "end": 2.06,
+   "scene": 0
+  },
+  {
+   "text": "Escocia,",
+   "start": 2.382,
+   "end": 2.802,
+   "scene": 1
+  },
+  {
+   "text": "1457.",
+   "start": 3.062,
+   "end": 4.482,
+   "scene": 1
+  },
+  {
+   "text": "El",
+   "start": 4.922,
+   "end": 5.042,
+   "scene": 1
+  },
+  {
+   "text": "rey",
+   "start": 5.042,
+   "end": 5.302,
+   "scene": 1
+  },
+  {
+   "text": "Jacobo",
+   "start": 5.302,
+   "end": 5.662,
+   "scene": 1
+  },
+  {
+   "text": "II",
+   "start": 5.662,
+   "end": 5.962,
+   "scene": 1
+  },
+  {
+   "text": "lo",
+   "start": 5.962,
+   "end": 6.082,
+   "scene": 1
+  },
+  {
+   "text": "prohibió",
+   "start": 6.082,
+   "end": 6.442,
+   "scene": 1
+  },
+  {
+   "text": "porque",
+   "start": 6.442,
+   "end": 6.682,
+   "scene": 1
+  },
+  {
+   "text": "la",
+   "start": 6.682,
+   "end": 6.842,
+   "scene": 1
+  },
+  {
+   "text": "gente",
+   "start": 6.842,
+   "end": 7.062,
+   "scene": 1
+  },
+  {
+   "text": "jugaba",
+   "start": 7.062,
+   "end": 7.502,
+   "scene": 1
+  },
+  {
+   "text": "golf",
+   "start": 7.502,
+   "end": 7.782,
+   "scene": 1
+  },
+  {
+   "text": "en",
+   "start": 7.782,
+   "end": 7.982,
+   "scene": 1
+  },
+  {
+   "text": "vez",
+   "start": 7.982,
+   "end": 8.122,
+   "scene": 1
+  },
+  {
+   "text": "de",
+   "start": 8.122,
+   "end": 8.242,
+   "scene": 1
+  },
+  {
+   "text": "practicar",
+   "start": 8.242,
+   "end": 8.682,
+   "scene": 1
+  },
+  {
+   "text": "tiro",
+   "start": 8.682,
+   "end": 8.962,
+   "scene": 1
+  },
+  {
+   "text": "con",
+   "start": 8.962,
+   "end": 9.142,
+   "scene": 1
+  },
+  {
+   "text": "arco",
+   "start": 9.142,
+   "end": 9.402,
+   "scene": 1
+  },
+  {
+   "text": "para",
+   "start": 9.402,
+   "end": 9.582,
+   "scene": 1
+  },
+  {
+   "text": "la",
+   "start": 9.582,
+   "end": 9.722,
+   "scene": 1
+  },
+  {
+   "text": "guerra.",
+   "start": 9.722,
+   "end": 9.882,
+   "scene": 1
+  },
+  {
+   "text": "Y",
+   "start": 10.336,
+   "end": 10.436,
+   "scene": 2
+  },
+  {
+   "text": "no",
+   "start": 10.436,
+   "end": 10.516,
+   "scene": 2
+  },
+  {
+   "text": "funcionó:",
+   "start": 10.516,
+   "end": 11.096,
+   "scene": 2
+  },
+  {
+   "text": "lo",
+   "start": 11.276,
+   "end": 11.376,
+   "scene": 2
+  },
+  {
+   "text": "volvieron",
+   "start": 11.376,
+   "end": 11.756,
+   "scene": 2
+  },
+  {
+   "text": "a",
+   "start": 11.756,
+   "end": 11.836,
+   "scene": 2
+  },
+  {
+   "text": "prohibir",
+   "start": 11.836,
+   "end": 12.196,
+   "scene": 2
+  },
+  {
+   "text": "en",
+   "start": 12.196,
+   "end": 12.276,
+   "scene": 2
+  },
+  {
+   "text": "1471",
+   "start": 12.276,
+   "end": 13.856,
+   "scene": 2
+  },
+  {
+   "text": "y",
+   "start": 13.856,
+   "end": 14.096,
+   "scene": 2
+  },
+  {
+   "text": "otra",
+   "start": 14.096,
+   "end": 14.236,
+   "scene": 2
+  },
+  {
+   "text": "vez",
+   "start": 14.236,
+   "end": 14.456,
+   "scene": 2
+  },
+  {
+   "text": "en",
+   "start": 14.456,
+   "end": 14.596,
+   "scene": 2
+  },
+  {
+   "text": "1491.",
+   "start": 14.596,
+   "end": 15.716,
+   "scene": 2
+  },
+  {
+   "text": "En",
+   "start": 16.319,
+   "end": 16.439,
+   "scene": 3
+  },
+  {
+   "text": "1744",
+   "start": 16.439,
+   "end": 17.519,
+   "scene": 3
+  },
+  {
+   "text": "nació",
+   "start": 17.519,
+   "end": 18.239,
+   "scene": 3
+  },
+  {
+   "text": "en",
+   "start": 18.239,
+   "end": 18.379,
+   "scene": 3
+  },
+  {
+   "text": "Edimburgo",
+   "start": 18.379,
+   "end": 18.819,
+   "scene": 3
+  },
+  {
+   "text": "el",
+   "start": 18.819,
+   "end": 18.979,
+   "scene": 3
+  },
+  {
+   "text": "primer",
+   "start": 18.979,
+   "end": 19.219,
+   "scene": 3
+  },
+  {
+   "text": "club",
+   "start": 19.219,
+   "end": 19.499,
+   "scene": 3
+  },
+  {
+   "text": "de",
+   "start": 19.499,
+   "end": 19.639,
+   "scene": 3
+  },
+  {
+   "text": "golf",
+   "start": 19.639,
+   "end": 19.819,
+   "scene": 3
+  },
+  {
+   "text": "del",
+   "start": 19.819,
+   "end": 19.979,
+   "scene": 3
+  },
+  {
+   "text": "mundo,",
+   "start": 19.979,
+   "end": 20.279,
+   "scene": 3
+  },
+  {
+   "text": "y",
+   "start": 20.579,
+   "end": 20.659,
+   "scene": 3
+  },
+  {
+   "text": "escribieron",
+   "start": 20.659,
+   "end": 21.179,
+   "scene": 3
+  },
+  {
+   "text": "las",
+   "start": 21.179,
+   "end": 21.319,
+   "scene": 3
+  },
+  {
+   "text": "primeras",
+   "start": 21.319,
+   "end": 21.759,
+   "scene": 3
+  },
+  {
+   "text": "13",
+   "start": 21.759,
+   "end": 21.959,
+   "scene": 3
+  },
+  {
+   "text": "reglas",
+   "start": 21.959,
+   "end": 22.359,
+   "scene": 3
+  },
+  {
+   "text": "del",
+   "start": 22.359,
+   "end": 22.499,
+   "scene": 3
+  },
+  {
+   "text": "juego.",
+   "start": 22.499,
+   "end": 22.679,
+   "scene": 3
+  },
+  {
+   "text": "¿Y",
+   "start": 23.105,
+   "end": 23.225,
+   "scene": 4
+  },
+  {
+   "text": "por",
+   "start": 23.225,
+   "end": 23.365,
+   "scene": 4
+  },
+  {
+   "text": "qué",
+   "start": 23.365,
+   "end": 23.525,
+   "scene": 4
+  },
+  {
+   "text": "18",
+   "start": 23.525,
+   "end": 23.985,
+   "scene": 4
+  },
+  {
+   "text": "HOYOS?",
+   "start": 23.985,
+   "end": 24.385,
+   "scene": 4
+  },
+  {
+   "text": "En",
+   "start": 24.685,
+   "end": 24.785,
+   "scene": 4
+  },
+  {
+   "text": "1764",
+   "start": 24.785,
+   "end": 25.825,
+   "scene": 4
+  },
+  {
+   "text": "el",
+   "start": 25.825,
+   "end": 26.245,
+   "scene": 4
+  },
+  {
+   "text": "campo",
+   "start": 26.245,
+   "end": 26.465,
+   "scene": 4
+  },
+  {
+   "text": "de",
+   "start": 26.465,
+   "end": 26.625,
+   "scene": 4
+  },
+  {
+   "text": "St",
+   "start": 26.625,
+   "end": 26.785,
+   "scene": 4
+  },
+  {
+   "text": "Andrews",
+   "start": 26.785,
+   "end": 27.185,
+   "scene": 4
+  },
+  {
+   "text": "tenía",
+   "start": 27.185,
+   "end": 27.485,
+   "scene": 4
+  },
+  {
+   "text": "22.",
+   "start": 27.485,
+   "end": 27.925,
+   "scene": 4
+  },
+  {
+   "text": "Juntaron",
+   "start": 28.285,
+   "end": 28.685,
+   "scene": 4
+  },
+  {
+   "text": "los",
+   "start": 28.685,
+   "end": 28.845,
+   "scene": 4
+  },
+  {
+   "text": "más",
+   "start": 28.845,
+   "end": 29.045,
+   "scene": 4
+  },
+  {
+   "text": "cortos",
+   "start": 29.045,
+   "end": 29.525,
+   "scene": 4
+  },
+  {
+   "text": "y",
+   "start": 29.525,
+   "end": 29.725,
+   "scene": 4
+  },
+  {
+   "text": "se",
+   "start": 29.725,
+   "end": 29.845,
+   "scene": 4
+  },
+  {
+   "text": "quedó",
+   "start": 29.845,
+   "end": 30.125,
+   "scene": 4
+  },
+  {
+   "text": "en",
+   "start": 30.125,
+   "end": 30.205,
+   "scene": 4
+  },
+  {
+   "text": "18.",
+   "start": 30.205,
+   "end": 30.645,
+   "scene": 4
+  },
+  {
+   "text": "Casi",
+   "start": 31.005,
+   "end": 31.305,
+   "scene": 4
+  },
+  {
+   "text": "por",
+   "start": 31.305,
+   "end": 31.485,
+   "scene": 4
+  },
+  {
+   "text": "accidente.",
+   "start": 31.485,
+   "end": 32.025,
+   "scene": 4
+  },
+  {
+   "text": "En",
+   "start": 32.363,
+   "end": 32.483,
+   "scene": 5
+  },
+  {
+   "text": "1971",
+   "start": 32.483,
+   "end": 33.383,
+   "scene": 5
+  },
+  {
+   "text": "el",
+   "start": 33.383,
+   "end": 33.903,
+   "scene": 5
+  },
+  {
+   "text": "golf",
+   "start": 33.903,
+   "end": 34.143,
+   "scene": 5
+  },
+  {
+   "text": "llegó",
+   "start": 34.143,
+   "end": 34.543,
+   "scene": 5
+  },
+  {
+   "text": "hasta",
+   "start": 34.543,
+   "end": 34.843,
+   "scene": 5
+  },
+  {
+   "text": "la",
+   "start": 34.843,
+   "end": 35.003,
+   "scene": 5
+  },
+  {
+   "text": "LUNA:",
+   "start": 35.003,
+   "end": 35.203,
+   "scene": 5
+  },
+  {
+   "text": "el",
+   "start": 35.583,
+   "end": 35.643,
+   "scene": 5
+  },
+  {
+   "text": "astronauta",
+   "start": 35.643,
+   "end": 36.243,
+   "scene": 5
+  },
+  {
+   "text": "Alan",
+   "start": 36.243,
+   "end": 36.423,
+   "scene": 5
+  },
+  {
+   "text": "Shepard",
+   "start": 36.423,
+   "end": 36.823,
+   "scene": 5
+  },
+  {
+   "text": "pegó",
+   "start": 36.823,
+   "end": 37.143,
+   "scene": 5
+  },
+  {
+   "text": "dos",
+   "start": 37.143,
+   "end": 37.243,
+   "scene": 5
+  },
+  {
+   "text": "bolas",
+   "start": 37.243,
+   "end": 37.583,
+   "scene": 5
+  },
+  {
+   "text": "con",
+   "start": 37.583,
+   "end": 37.763,
+   "scene": 5
+  },
+  {
+   "text": "un",
+   "start": 37.763,
+   "end": 37.883,
+   "scene": 5
+  },
+  {
+   "text": "fierro",
+   "start": 37.883,
+   "end": 38.163,
+   "scene": 5
+  },
+  {
+   "text": "6",
+   "start": 38.163,
+   "end": 38.343,
+   "scene": 5
+  },
+  {
+   "text": "improvisado.",
+   "start": 38.343,
+   "end": 39.063,
+   "scene": 5
+  },
+  {
+   "text": "¿Y",
+   "start": 39.429,
+   "end": 39.549,
+   "scene": 6
+  },
+  {
+   "text": "hoy?",
+   "start": 39.549,
+   "end": 39.709,
+   "scene": 6
+  },
+  {
+   "text": "Solo",
+   "start": 39.989,
+   "end": 40.229,
+   "scene": 6
+  },
+  {
+   "text": "en",
+   "start": 40.229,
+   "end": 40.369,
+   "scene": 6
+  },
+  {
+   "text": "Estados",
+   "start": 40.369,
+   "end": 40.569,
+   "scene": 6
+  },
+  {
+   "text": "Unidos,",
+   "start": 40.569,
+   "end": 41.029,
+   "scene": 6
+  },
+  {
+   "text": "48",
+   "start": 41.349,
+   "end": 41.709,
+   "scene": 6
+  },
+  {
+   "text": "MILLONES",
+   "start": 41.709,
+   "end": 42.229,
+   "scene": 6
+  },
+  {
+   "text": "de",
+   "start": 42.229,
+   "end": 42.469,
+   "scene": 6
+  },
+  {
+   "text": "personas",
+   "start": 42.469,
+   "end": 42.769,
+   "scene": 6
+  },
+  {
+   "text": "jugaron",
+   "start": 42.769,
+   "end": 43.229,
+   "scene": 6
+  },
+  {
+   "text": "golf",
+   "start": 43.229,
+   "end": 43.529,
+   "scene": 6
+  },
+  {
+   "text": "en",
+   "start": 43.529,
+   "end": 43.909,
+   "scene": 6
+  },
+  {
+   "text": "2025:",
+   "start": 43.909,
+   "end": 44.529,
+   "scene": 6
+  },
+  {
+   "text": "en",
+   "start": 45.189,
+   "end": 45.329,
+   "scene": 6
+  },
+  {
+   "text": "campo,",
+   "start": 45.329,
+   "end": 45.609,
+   "scene": 6
+  },
+  {
+   "text": "simuladores",
+   "start": 45.949,
+   "end": 46.509,
+   "scene": 6
+  },
+  {
+   "text": "y",
+   "start": 46.509,
+   "end": 46.709,
+   "scene": 6
+  },
+  {
+   "text": "lugares",
+   "start": 46.709,
+   "end": 46.909,
+   "scene": 6
+  },
+  {
+   "text": "tipo",
+   "start": 46.909,
+   "end": 47.369,
+   "scene": 6
+  },
+  {
+   "text": "driving",
+   "start": 47.369,
+   "end": 47.669,
+   "scene": 6
+  },
+  {
+   "text": "range.",
+   "start": 47.669,
+   "end": 48.009,
+   "scene": 6
+  },
+  {
+   "text": "Y",
+   "start": 48.249,
+   "end": 48.409,
+   "scene": 6
+  },
+  {
+   "text": "en",
+   "start": 48.409,
+   "end": 48.509,
+   "scene": 6
+  },
+  {
+   "text": "el",
+   "start": 48.509,
+   "end": 48.589,
+   "scene": 6
+  },
+  {
+   "text": "resto",
+   "start": 48.589,
+   "end": 48.809,
+   "scene": 6
+  },
+  {
+   "text": "del",
+   "start": 48.809,
+   "end": 48.989,
+   "scene": 6
+  },
+  {
+   "text": "mundo,",
+   "start": 48.989,
+   "end": 49.209,
+   "scene": 6
+  },
+  {
+   "text": "sin",
+   "start": 49.409,
+   "end": 49.529,
+   "scene": 6
+  },
+  {
+   "text": "contar",
+   "start": 49.529,
+   "end": 49.789,
+   "scene": 6
+  },
+  {
+   "text": "Estados",
+   "start": 49.789,
+   "end": 50.149,
+   "scene": 6
+  },
+  {
+   "text": "Unidos,",
+   "start": 50.149,
+   "end": 50.609,
+   "scene": 6
+  },
+  {
+   "text": "ni",
+   "start": 50.949,
+   "end": 51.069,
+   "scene": 6
+  },
+  {
+   "text": "México,",
+   "start": 51.069,
+   "end": 51.449,
+   "scene": 6
+  },
+  {
+   "text": "hay",
+   "start": 51.829,
+   "end": 51.949,
+   "scene": 6
+  },
+  {
+   "text": "más",
+   "start": 51.949,
+   "end": 52.149,
+   "scene": 6
+  },
+  {
+   "text": "de",
+   "start": 52.149,
+   "end": 52.309,
+   "scene": 6
+  },
+  {
+   "text": "112",
+   "start": 52.309,
+   "end": 52.689,
+   "scene": 6
+  },
+  {
+   "text": "millones.",
+   "start": 52.689,
+   "end": 53.089,
+   "scene": 6
+  },
+  {
+   "text": "Pasó",
+   "start": 53.687,
+   "end": 53.987,
+   "scene": 7
+  },
+  {
+   "text": "de",
+   "start": 53.987,
+   "end": 54.047,
+   "scene": 7
+  },
+  {
+   "text": "estar",
+   "start": 54.047,
+   "end": 54.247,
+   "scene": 7
+  },
+  {
+   "text": "prohibido",
+   "start": 54.247,
+   "end": 55.147,
+   "scene": 7
+  },
+  {
+   "text": "a",
+   "start": 55.147,
+   "end": 55.247,
+   "scene": 7
+  },
+  {
+   "text": "jugarse",
+   "start": 55.247,
+   "end": 55.687,
+   "scene": 7
+  },
+  {
+   "text": "en",
+   "start": 55.687,
+   "end": 56.027,
+   "scene": 7
+  },
+  {
+   "text": "la",
+   "start": 56.027,
+   "end": 56.127,
+   "scene": 7
+  },
+  {
+   "text": "Luna.",
+   "start": 56.127,
+   "end": 56.347,
+   "scene": 7
+  },
+  {
+   "text": "¿Tú",
+   "start": 56.727,
+   "end": 56.907,
+   "scene": 7
+  },
+  {
+   "text": "ya",
+   "start": 56.907,
+   "end": 57.047,
+   "scene": 7
+  },
+  {
+   "text": "lo",
+   "start": 57.047,
+   "end": 57.187,
+   "scene": 7
+  },
+  {
+   "text": "jugaste?",
+   "start": 57.187,
+   "end": 57.567,
+   "scene": 7
+  },
+  {
+   "text": "Sígueme",
+   "start": 57.967,
+   "end": 58.327,
+   "scene": 7
+  },
+  {
+   "text": "en",
+   "start": 58.687,
+   "end": 58.867,
+   "scene": 7
+  },
+  {
+   "text": "Mente",
+   "start": 58.867,
+   "end": 59.087,
+   "scene": 7
+  },
+  {
+   "text": "Curiosa",
+   "start": 59.087,
+   "end": 59.887,
+   "scene": 7
+  },
+  {
+   "text": "porque",
+   "start": 59.887,
+   "end": 60.127,
+   "scene": 7
+  },
+  {
+   "text": "todo",
+   "start": 60.127,
+   "end": 60.427,
+   "scene": 7
+  },
+  {
+   "text": "empezó",
+   "start": 60.427,
+   "end": 60.807,
+   "scene": 7
+  },
+  {
+   "text": "con",
+   "start": 60.807,
+   "end": 60.967,
+   "scene": 7
+  },
+  {
+   "text": "una",
+   "start": 60.967,
+   "end": 61.087,
+   "scene": 7
+  },
+  {
+   "text": "prohibición.",
+   "start": 61.087,
+   "end": 61.607,
+   "scene": 7
+  }
+ ]
+}
