@@ -1,54 +1,15 @@
-# Remotion video
+# Edificios (Parte 2) — video vertical (TikTok/Reels)
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+1080x1920 · 30 fps · 59.5 s · Remotion + TypeScript · voz "em_santa" (Kokoro)
 
-Welcome to your Remotion project!
-
-## Commands
-
-**Install Dependencies**
-
-```console
-npm i --loglevel=error
+```bash
+npm install
+npx remotion studio              # revisar
+npx remotion render Edificios    # -> out/edificios.mp4
 ```
 
-**Start Preview**
-
-```console
-npm run dev
-```
-
-**Render video**
-
-```console
-npx remotion render
-```
-
-**Upgrade Remotion**
-
-```console
-npx remotion upgrade
-```
-
-## Docs
-
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+- `src/Edificios.tsx` — composición principal (escenas, transiciones, barra de progreso, PARTE 2, subtítulos karaoke, efectos, voz)
+- `src/scenes/` — un componente por escena (Gancho, Promesa, Resonancia, PlantaBaja, Forma, Trucos, Leccion, Cierre)
+- `src/timeline.ts` — tiempos ajustados a la voz y texto de subtítulos; `cue()` sincroniza animaciones con frases
+- `src/components/Fx.tsx` — sfx, destellos, onomatopeyas, contador, stickers, pantalla dividida MAL/BIEN
+- `public/voz.mp3`, `public/sfx/*.wav` (generados con ffmpeg); `public/musica.mp3` opcional

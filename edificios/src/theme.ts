@@ -33,7 +33,10 @@ export const C = {
   mantle: "#d9480f",
   rock: "#6b5ca5",
   clay: "#3aa6d0",
-  green: "#34c759",
+  green: "#30d158",
+  dust: "#d9c7a7",
+  concrete: "#a7adc4",
+  steel: "#c0603a",
   building: "#e9ecff",
 };
 
