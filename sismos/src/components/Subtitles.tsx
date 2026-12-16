@@ -25,8 +25,8 @@ const buildChunks = (fps: number): Chunk[] => {
     }
     if (cur) groups.push(cur);
 
-    const start = scene.start * fps + 2;
-    const end = scene.end * fps - 2;
+    const start = scene.voiceStart * fps;
+    const end = scene.voiceEnd * fps;
     const total = groups.reduce((a, g) => a + g.length, 0);
     let t = start;
     for (const g of groups) {

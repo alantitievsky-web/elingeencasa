@@ -8,7 +8,7 @@ import { C, shake } from "../theme";
 const SURFACE = 880;
 const BASIN_L = 250;
 const BASIN_R = 950;
-const WAVE_START = 112;
+const WAVE_START = 140;
 
 /** Onda que viaja por la roca y crece al entrar al lago */
 const wavePath = (
@@ -151,12 +151,12 @@ export const Escena5: React.FC = () => {
         {frame >= 96 ? <Tag text="ARCILLA + AGUA" x={600} y={1010} delay={100} bg={C.white} color={C.ink} size={46} /> : null}
         <Tag text="ROCA FIRME" x={160} y={1180} delay={24} bg={C.ink} color={C.white} size={36} rotate={-6} />
         {frame >= WAVE_START + 45 ? (
-          <Tag text="¡ONDAS MÁS GRANDES!" x={540} y={1395} delay={WAVE_START + 45} exitAt={250} bg={C.red} size={50} />
+          <Tag text="¡ONDAS MÁS GRANDES!" x={540} y={1395} delay={WAVE_START + 45} exitAt={280} bg={C.red} size={50} />
         ) : null}
-        {frame >= 250 ? <Tag text="¡Y DURAN MÁS!" x={540} y={1395} delay={256} bg={C.yellow} color={C.ink} size={54} rotate={3} /> : null}
+        {frame >= 280 ? <Tag text="¡Y DURAN MÁS!" x={540} y={1395} delay={286} bg={C.yellow} color={C.ink} size={54} rotate={3} /> : null}
       </AbsoluteFill>
-      {frame < 168 ? <PopTitle text={"CIUDAD SOBRE\nUN ^LAGO"} delay={6} size={138} top={110} exitAt={160} /> : null}
-      {frame >= 162 ? <PopTitle text={"SUELO =\n*GELATINA"} delay={164} size={150} top={110} /> : null}
+      {frame < 192 ? <PopTitle text={"CIUDAD SOBRE\nUN ^LAGO"} delay={6} size={138} top={110} exitAt={184} /> : null}
+      {frame >= 186 ? <PopTitle text={"SUELO =\n*GELATINA"} delay={188} size={150} top={110} /> : null}
     </AbsoluteFill>
   );
 };

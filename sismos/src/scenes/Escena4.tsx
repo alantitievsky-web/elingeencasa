@@ -6,7 +6,7 @@ import { C, TITLE_FONT, shake } from "../theme";
 import { CrossSection, HYPO } from "./CrossSection";
 
 const P_START = 8;
-const S_START = 112;
+const S_START = 160;
 const BUILDING: [number, number] = [960, 672];
 const DIST = Math.hypot(BUILDING[0] - HYPO[0], BUILDING[1] - HYPO[1]);
 const P_SPEED = 16;
@@ -38,7 +38,7 @@ export const Escena4: React.FC = () => {
 
   const pArrive = P_START + DIST / P_SPEED;
   const sArrive = S_START + DIST / S_SPEED;
-  const bob = frame > pArrive && frame < S_START + 10 ? Math.sin(frame * 1.6) * 7 : 0;
+  const bob = frame > pArrive && frame < S_START + 30 ? Math.sin(frame * 1.6) * 7 : 0;
   const sway = frame > sArrive ? Math.sin(frame * 0.55) * interpolate(frame, [sArrive, sArrive + 15], [0, 9], { extrapolateRight: "clamp" }) : 0;
 
   const burst = spring({ frame: frame - 3, fps, config: { damping: 8, stiffness: 240, mass: 0.5 } });
@@ -129,14 +129,14 @@ export const Escena4: React.FC = () => {
         </AbsoluteFill>
       ) : null}
 
-      {frame >= 52 && frame < 122 ? (
+      {frame >= 64 && frame < 170 ? (
         <AbsoluteFill>
-          <PopTitle text="ONDAS ^P" delay={52} size={170} top={150} exitAt={116} />
+          <PopTitle text="ONDAS ^P" delay={64} size={170} top={150} exitAt={164} />
         </AbsoluteFill>
       ) : null}
-      {frame >= 52 && frame < 122 ? <Tag text="EMPUJAN Y JALAN" x={540} y={420} delay={60} exitAt={116} bg={C.white} color={C.ink} size={52} /> : null}
-      {frame >= 118 ? <PopTitle text="ONDAS *S" delay={118} size={170} top={150} /> : null}
-      {frame >= 118 ? <Tag text="SACUDEN DE LADO" x={540} y={420} delay={126} bg={C.red} size={52} rotate={3} /> : null}
+      {frame >= 64 && frame < 170 ? <Tag text="EMPUJAN Y JALAN" x={540} y={420} delay={72} exitAt={164} bg={C.white} color={C.ink} size={52} /> : null}
+      {frame >= 166 ? <PopTitle text="ONDAS *S" delay={166} size={170} top={150} /> : null}
+      {frame >= 166 ? <Tag text="SACUDEN DE LADO" x={540} y={420} delay={174} bg={C.red} size={52} rotate={3} /> : null}
       {frame > sArrive + 8 ? <Tag text="¡TIRAN EDIFICIOS!" x={790} y={1380} delay={Math.ceil(sArrive + 8)} bg={C.yellow} color={C.ink} size={50} rotate={-4} /> : null}
 
       <AbsoluteFill style={{ backgroundColor: C.white, opacity: flash }} />
