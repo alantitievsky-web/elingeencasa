@@ -6,14 +6,13 @@ sys.path.insert(0, os.path.dirname(__file__))
 from script import SCENES
 from faster_whisper import WhisperModel
 
-SR = 22050
+SR = None
 GAP = 0.18      # silencio entre escenas (s)
 LEAD = 0.10     # silencio inicial
 TAIL = 2.2      # cola final para el hoyo + loop
 
 def read(p):
     with wave.open(p) as w:
-        assert w.getframerate() == SR
         return np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
 
 def trim(x, th=0.01):
@@ -27,6 +26,7 @@ def norm(w):
     return re.sub(r"[^a-z0-9]", "", w)
 
 files = sorted(glob.glob("build/vo/*.wav"))
+with wave.open(files[0]) as _w: SR = _w.getframerate()
 model = WhisperModel("small", device="cpu", compute_type="int8")
 t = LEAD
 chunks = [np.zeros(int(LEAD * SR), np.float32)]

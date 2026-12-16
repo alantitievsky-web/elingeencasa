@@ -1,1093 +1,1093 @@
 {
  "fps": 30,
- "duration": 63.976,
+ "duration": 64.539,
  "scenes": [
   {
    "name": "Hook",
    "start": 0.1,
-   "voEnd": 2.202,
-   "end": 2.382
+   "voEnd": 2.548,
+   "end": 2.728
   },
   {
    "name": "Prohibicion1457",
-   "start": 2.382,
-   "voEnd": 10.156,
-   "end": 10.336
+   "start": 2.728,
+   "voEnd": 11.19,
+   "end": 11.37
   },
   {
    "name": "Reprohibido",
-   "start": 10.336,
-   "voEnd": 16.139,
-   "end": 16.319
+   "start": 11.37,
+   "voEnd": 17.558,
+   "end": 17.738
   },
   {
    "name": "Reglas1744",
-   "start": 16.319,
-   "voEnd": 22.925,
-   "end": 23.105
+   "start": 17.738,
+   "voEnd": 24.8,
+   "end": 24.98
   },
   {
    "name": "DieciochoHoyos",
-   "start": 23.105,
-   "voEnd": 32.183,
-   "end": 32.363
+   "start": 24.98,
+   "voEnd": 34.223,
+   "end": 34.403
   },
   {
    "name": "Luna",
-   "start": 32.363,
-   "voEnd": 39.249,
-   "end": 39.429
+   "start": 34.403,
+   "voEnd": 41.672,
+   "end": 41.852
   },
   {
    "name": "Hoy",
-   "start": 39.429,
-   "voEnd": 53.507,
-   "end": 53.687
+   "start": 41.852,
+   "voEnd": 55.391,
+   "end": 55.571
   },
   {
    "name": "Cierre",
-   "start": 53.687,
-   "voEnd": 61.776,
-   "end": 63.976
+   "start": 55.571,
+   "voEnd": 62.339,
+   "end": 64.539
   }
  ],
  "words": [
   {
    "text": "¿Sabías",
    "start": 0.1,
-   "end": 0.46,
+   "end": 0.44,
    "scene": 0
   },
   {
    "text": "que",
-   "start": 0.46,
-   "end": 0.64,
+   "start": 0.44,
+   "end": 0.62,
    "scene": 0
   },
   {
    "text": "el",
-   "start": 0.64,
-   "end": 0.74,
+   "start": 0.62,
+   "end": 0.72,
    "scene": 0
   },
   {
    "text": "golf",
-   "start": 0.74,
-   "end": 0.94,
+   "start": 0.72,
+   "end": 0.98,
    "scene": 0
   },
   {
    "text": "estuvo",
-   "start": 0.94,
-   "end": 1.3,
+   "start": 0.98,
+   "end": 1.48,
    "scene": 0
   },
   {
    "text": "PROHIBIDO",
-   "start": 1.3,
-   "end": 1.76,
+   "start": 1.48,
+   "end": 1.98,
    "scene": 0
   },
   {
    "text": "por",
-   "start": 1.76,
-   "end": 1.9,
+   "start": 1.98,
+   "end": 2.18,
    "scene": 0
   },
   {
    "text": "ley?",
-   "start": 1.9,
-   "end": 2.06,
+   "start": 2.18,
+   "end": 2.4,
    "scene": 0
   },
   {
    "text": "Escocia,",
-   "start": 2.382,
-   "end": 2.802,
+   "start": 2.728,
+   "end": 3.168,
    "scene": 1
   },
   {
    "text": "1457.",
-   "start": 3.062,
-   "end": 4.482,
+   "start": 3.248,
+   "end": 4.828,
    "scene": 1
   },
   {
    "text": "El",
-   "start": 4.922,
-   "end": 5.042,
+   "start": 5.408,
+   "end": 5.548,
    "scene": 1
   },
   {
    "text": "rey",
-   "start": 5.042,
-   "end": 5.302,
+   "start": 5.548,
+   "end": 5.808,
    "scene": 1
   },
   {
    "text": "Jacobo",
-   "start": 5.302,
-   "end": 5.662,
+   "start": 5.808,
+   "end": 6.208,
    "scene": 1
   },
   {
    "text": "II",
-   "start": 5.662,
-   "end": 5.962,
+   "start": 6.208,
+   "end": 6.608,
    "scene": 1
   },
   {
    "text": "lo",
-   "start": 5.962,
-   "end": 6.082,
+   "start": 6.608,
+   "end": 6.728,
    "scene": 1
   },
   {
    "text": "prohibió",
-   "start": 6.082,
-   "end": 6.442,
+   "start": 6.728,
+   "end": 7.148,
    "scene": 1
   },
   {
    "text": "porque",
-   "start": 6.442,
-   "end": 6.682,
+   "start": 7.148,
+   "end": 7.388,
    "scene": 1
   },
   {
    "text": "la",
-   "start": 6.682,
-   "end": 6.842,
+   "start": 7.388,
+   "end": 7.528,
    "scene": 1
   },
   {
    "text": "gente",
-   "start": 6.842,
-   "end": 7.062,
+   "start": 7.528,
+   "end": 7.788,
    "scene": 1
   },
   {
    "text": "jugaba",
-   "start": 7.062,
-   "end": 7.502,
+   "start": 7.788,
+   "end": 8.248,
    "scene": 1
   },
   {
    "text": "golf",
-   "start": 7.502,
-   "end": 7.782,
+   "start": 8.248,
+   "end": 8.628,
    "scene": 1
   },
   {
    "text": "en",
-   "start": 7.782,
-   "end": 7.982,
+   "start": 8.628,
+   "end": 8.908,
    "scene": 1
   },
   {
    "text": "vez",
-   "start": 7.982,
-   "end": 8.122,
+   "start": 8.908,
+   "end": 9.048,
    "scene": 1
   },
   {
    "text": "de",
-   "start": 8.122,
-   "end": 8.242,
+   "start": 9.048,
+   "end": 9.188,
    "scene": 1
   },
   {
    "text": "practicar",
-   "start": 8.242,
-   "end": 8.682,
+   "start": 9.188,
+   "end": 9.628,
    "scene": 1
   },
   {
    "text": "tiro",
-   "start": 8.682,
-   "end": 8.962,
+   "start": 9.628,
+   "end": 10.028,
    "scene": 1
   },
   {
    "text": "con",
-   "start": 8.962,
-   "end": 9.142,
+   "start": 10.028,
+   "end": 10.228,
    "scene": 1
   },
   {
    "text": "arco",
-   "start": 9.142,
-   "end": 9.402,
+   "start": 10.228,
+   "end": 10.508,
    "scene": 1
   },
   {
    "text": "para",
-   "start": 9.402,
-   "end": 9.582,
+   "start": 10.508,
+   "end": 10.688,
    "scene": 1
   },
   {
    "text": "la",
-   "start": 9.582,
-   "end": 9.722,
+   "start": 10.688,
+   "end": 10.808,
    "scene": 1
   },
   {
    "text": "guerra.",
-   "start": 9.722,
-   "end": 9.882,
+   "start": 10.808,
+   "end": 11.028,
    "scene": 1
   },
   {
    "text": "Y",
-   "start": 10.336,
-   "end": 10.436,
+   "start": 11.37,
+   "end": 11.47,
    "scene": 2
   },
   {
    "text": "no",
-   "start": 10.436,
-   "end": 10.516,
+   "start": 11.47,
+   "end": 11.55,
    "scene": 2
   },
   {
    "text": "funcionó:",
-   "start": 10.516,
-   "end": 11.096,
+   "start": 11.55,
+   "end": 12.09,
    "scene": 2
   },
   {
    "text": "lo",
-   "start": 11.276,
-   "end": 11.376,
+   "start": 12.29,
+   "end": 12.37,
    "scene": 2
   },
   {
    "text": "volvieron",
-   "start": 11.376,
-   "end": 11.756,
+   "start": 12.37,
+   "end": 12.77,
    "scene": 2
   },
   {
    "text": "a",
-   "start": 11.756,
-   "end": 11.836,
+   "start": 12.77,
+   "end": 12.85,
    "scene": 2
   },
   {
    "text": "prohibir",
-   "start": 11.836,
-   "end": 12.196,
+   "start": 12.85,
+   "end": 13.31,
    "scene": 2
   },
   {
    "text": "en",
-   "start": 12.196,
-   "end": 12.276,
+   "start": 13.31,
+   "end": 13.39,
    "scene": 2
   },
   {
    "text": "1471",
-   "start": 12.276,
-   "end": 13.856,
+   "start": 13.39,
+   "end": 15.01,
    "scene": 2
   },
   {
    "text": "y",
-   "start": 13.856,
-   "end": 14.096,
+   "start": 15.01,
+   "end": 15.29,
    "scene": 2
   },
   {
    "text": "otra",
-   "start": 14.096,
-   "end": 14.236,
+   "start": 15.29,
+   "end": 15.45,
    "scene": 2
   },
   {
    "text": "vez",
-   "start": 14.236,
-   "end": 14.456,
+   "start": 15.45,
+   "end": 15.73,
    "scene": 2
   },
   {
    "text": "en",
-   "start": 14.456,
-   "end": 14.596,
+   "start": 15.73,
+   "end": 15.89,
    "scene": 2
   },
   {
    "text": "1491.",
-   "start": 14.596,
-   "end": 15.716,
+   "start": 15.89,
+   "end": 17.21,
    "scene": 2
   },
   {
    "text": "En",
-   "start": 16.319,
-   "end": 16.439,
+   "start": 17.738,
+   "end": 17.818,
    "scene": 3
   },
   {
    "text": "1744",
-   "start": 16.439,
-   "end": 17.519,
+   "start": 17.818,
+   "end": 19.118,
    "scene": 3
   },
   {
    "text": "nació",
-   "start": 17.519,
-   "end": 18.239,
+   "start": 19.118,
+   "end": 19.678,
    "scene": 3
   },
   {
    "text": "en",
-   "start": 18.239,
-   "end": 18.379,
+   "start": 19.678,
+   "end": 19.818,
    "scene": 3
   },
   {
    "text": "Edimburgo",
-   "start": 18.379,
-   "end": 18.819,
+   "start": 19.818,
+   "end": 20.318,
    "scene": 3
   },
   {
    "text": "el",
-   "start": 18.819,
-   "end": 18.979,
+   "start": 20.318,
+   "end": 20.418,
    "scene": 3
   },
   {
    "text": "primer",
-   "start": 18.979,
-   "end": 19.219,
+   "start": 20.418,
+   "end": 20.658,
    "scene": 3
   },
   {
    "text": "club",
-   "start": 19.219,
-   "end": 19.499,
+   "start": 20.658,
+   "end": 20.978,
    "scene": 3
   },
   {
    "text": "de",
-   "start": 19.499,
-   "end": 19.639,
+   "start": 20.978,
+   "end": 21.158,
    "scene": 3
   },
   {
    "text": "golf",
-   "start": 19.639,
-   "end": 19.819,
+   "start": 21.158,
+   "end": 21.338,
    "scene": 3
   },
   {
    "text": "del",
-   "start": 19.819,
-   "end": 19.979,
+   "start": 21.338,
+   "end": 21.498,
    "scene": 3
   },
   {
    "text": "mundo,",
-   "start": 19.979,
-   "end": 20.279,
+   "start": 21.498,
+   "end": 21.838,
    "scene": 3
   },
   {
    "text": "y",
-   "start": 20.579,
-   "end": 20.659,
+   "start": 22.258,
+   "end": 22.318,
    "scene": 3
   },
   {
    "text": "escribieron",
-   "start": 20.659,
-   "end": 21.179,
+   "start": 22.318,
+   "end": 22.798,
    "scene": 3
   },
   {
    "text": "las",
-   "start": 21.179,
-   "end": 21.319,
+   "start": 22.798,
+   "end": 22.958,
    "scene": 3
   },
   {
    "text": "primeras",
-   "start": 21.319,
-   "end": 21.759,
+   "start": 22.958,
+   "end": 23.498,
    "scene": 3
   },
   {
    "text": "13",
-   "start": 21.759,
-   "end": 21.959,
+   "start": 23.498,
+   "end": 23.718,
    "scene": 3
   },
   {
    "text": "reglas",
-   "start": 21.959,
-   "end": 22.359,
+   "start": 23.718,
+   "end": 24.258,
    "scene": 3
   },
   {
    "text": "del",
-   "start": 22.359,
-   "end": 22.499,
+   "start": 24.258,
+   "end": 24.398,
    "scene": 3
   },
   {
    "text": "juego.",
-   "start": 22.499,
-   "end": 22.679,
+   "start": 24.398,
+   "end": 24.618,
    "scene": 3
   },
   {
    "text": "¿Y",
-   "start": 23.105,
-   "end": 23.225,
+   "start": 24.98,
+   "end": 24.98,
    "scene": 4
   },
   {
    "text": "por",
-   "start": 23.225,
-   "end": 23.365,
+   "start": 24.98,
+   "end": 25.18,
    "scene": 4
   },
   {
    "text": "qué",
-   "start": 23.365,
-   "end": 23.525,
+   "start": 25.18,
+   "end": 25.34,
    "scene": 4
   },
   {
    "text": "18",
-   "start": 23.525,
-   "end": 23.985,
+   "start": 25.34,
+   "end": 25.8,
    "scene": 4
   },
   {
    "text": "HOYOS?",
-   "start": 23.985,
-   "end": 24.385,
+   "start": 25.8,
+   "end": 26.24,
    "scene": 4
   },
   {
    "text": "En",
-   "start": 24.685,
-   "end": 24.785,
+   "start": 26.48,
+   "end": 26.58,
    "scene": 4
   },
   {
    "text": "1764",
-   "start": 24.785,
-   "end": 25.825,
+   "start": 26.58,
+   "end": 27.88,
    "scene": 4
   },
   {
    "text": "el",
-   "start": 25.825,
-   "end": 26.245,
+   "start": 27.88,
+   "end": 28.1,
    "scene": 4
   },
   {
    "text": "campo",
-   "start": 26.245,
-   "end": 26.465,
+   "start": 28.1,
+   "end": 28.3,
    "scene": 4
   },
   {
    "text": "de",
-   "start": 26.465,
-   "end": 26.625,
+   "start": 28.3,
+   "end": 28.5,
    "scene": 4
   },
   {
    "text": "St",
-   "start": 26.625,
-   "end": 26.785,
+   "start": 28.5,
+   "end": 28.68,
    "scene": 4
   },
   {
    "text": "Andrews",
-   "start": 26.785,
-   "end": 27.185,
+   "start": 28.68,
+   "end": 29.1,
    "scene": 4
   },
   {
    "text": "tenía",
-   "start": 27.185,
-   "end": 27.485,
+   "start": 29.1,
+   "end": 29.5,
    "scene": 4
   },
   {
    "text": "22.",
-   "start": 27.485,
-   "end": 27.925,
+   "start": 29.5,
+   "end": 29.94,
    "scene": 4
   },
   {
    "text": "Juntaron",
-   "start": 28.285,
-   "end": 28.685,
+   "start": 30.34,
+   "end": 30.8,
    "scene": 4
   },
   {
    "text": "los",
-   "start": 28.685,
-   "end": 28.845,
+   "start": 30.8,
+   "end": 30.96,
    "scene": 4
   },
   {
    "text": "más",
-   "start": 28.845,
-   "end": 29.045,
+   "start": 30.96,
+   "end": 31.14,
    "scene": 4
   },
   {
    "text": "cortos",
-   "start": 29.045,
-   "end": 29.525,
+   "start": 31.14,
+   "end": 31.68,
    "scene": 4
   },
   {
    "text": "y",
-   "start": 29.525,
-   "end": 29.725,
+   "start": 31.68,
+   "end": 31.78,
    "scene": 4
   },
   {
    "text": "se",
-   "start": 29.725,
-   "end": 29.845,
+   "start": 31.78,
+   "end": 31.9,
    "scene": 4
   },
   {
    "text": "quedó",
-   "start": 29.845,
-   "end": 30.125,
+   "start": 31.9,
+   "end": 32.2,
    "scene": 4
   },
   {
    "text": "en",
-   "start": 30.125,
-   "end": 30.205,
+   "start": 32.2,
+   "end": 32.28,
    "scene": 4
   },
   {
    "text": "18.",
-   "start": 30.205,
-   "end": 30.645,
+   "start": 32.28,
+   "end": 32.74,
    "scene": 4
   },
   {
    "text": "Casi",
-   "start": 31.005,
-   "end": 31.305,
+   "start": 33.06,
+   "end": 33.38,
    "scene": 4
   },
   {
    "text": "por",
-   "start": 31.305,
-   "end": 31.485,
+   "start": 33.38,
+   "end": 33.58,
    "scene": 4
   },
   {
    "text": "accidente.",
-   "start": 31.485,
-   "end": 32.025,
+   "start": 33.58,
+   "end": 34.18,
    "scene": 4
   },
   {
    "text": "En",
-   "start": 32.363,
-   "end": 32.483,
+   "start": 34.403,
+   "end": 34.483,
    "scene": 5
   },
   {
    "text": "1971",
-   "start": 32.483,
-   "end": 33.383,
+   "start": 34.483,
+   "end": 35.463,
    "scene": 5
   },
   {
    "text": "el",
-   "start": 33.383,
-   "end": 33.903,
+   "start": 35.463,
+   "end": 35.903,
    "scene": 5
   },
   {
    "text": "golf",
-   "start": 33.903,
-   "end": 34.143,
+   "start": 35.903,
+   "end": 36.123,
    "scene": 5
   },
   {
    "text": "llegó",
-   "start": 34.143,
-   "end": 34.543,
+   "start": 36.123,
+   "end": 36.503,
    "scene": 5
   },
   {
    "text": "hasta",
-   "start": 34.543,
-   "end": 34.843,
+   "start": 36.503,
+   "end": 36.843,
    "scene": 5
   },
   {
    "text": "la",
-   "start": 34.843,
-   "end": 35.003,
+   "start": 36.843,
+   "end": 36.983,
    "scene": 5
   },
   {
    "text": "LUNA:",
-   "start": 35.003,
-   "end": 35.203,
+   "start": 36.983,
+   "end": 37.223,
    "scene": 5
   },
   {
    "text": "el",
-   "start": 35.583,
-   "end": 35.643,
+   "start": 37.723,
+   "end": 37.783,
    "scene": 5
   },
   {
    "text": "astronauta",
-   "start": 35.643,
-   "end": 36.243,
+   "start": 37.783,
+   "end": 38.423,
    "scene": 5
   },
   {
    "text": "Alan",
-   "start": 36.243,
-   "end": 36.423,
+   "start": 38.423,
+   "end": 38.603,
    "scene": 5
   },
   {
    "text": "Shepard",
-   "start": 36.423,
-   "end": 36.823,
+   "start": 38.603,
+   "end": 39.103,
    "scene": 5
   },
   {
    "text": "pegó",
-   "start": 36.823,
-   "end": 37.143,
+   "start": 39.103,
+   "end": 39.403,
    "scene": 5
   },
   {
    "text": "dos",
-   "start": 37.143,
-   "end": 37.243,
+   "start": 39.403,
+   "end": 39.583,
    "scene": 5
   },
   {
    "text": "bolas",
-   "start": 37.243,
-   "end": 37.583,
+   "start": 39.583,
+   "end": 40.003,
    "scene": 5
   },
   {
    "text": "con",
-   "start": 37.583,
-   "end": 37.763,
+   "start": 40.003,
+   "end": 40.183,
    "scene": 5
   },
   {
    "text": "un",
-   "start": 37.763,
-   "end": 37.883,
+   "start": 40.183,
+   "end": 40.303,
    "scene": 5
   },
   {
    "text": "fierro",
-   "start": 37.883,
-   "end": 38.163,
+   "start": 40.303,
+   "end": 40.643,
    "scene": 5
   },
   {
    "text": "6",
-   "start": 38.163,
-   "end": 38.343,
+   "start": 40.643,
+   "end": 40.823,
    "scene": 5
   },
   {
    "text": "improvisado.",
-   "start": 38.343,
-   "end": 39.063,
+   "start": 40.823,
+   "end": 41.583,
    "scene": 5
   },
   {
    "text": "¿Y",
-   "start": 39.429,
-   "end": 39.549,
+   "start": 41.852,
+   "end": 41.952,
    "scene": 6
   },
   {
    "text": "hoy?",
-   "start": 39.549,
-   "end": 39.709,
+   "start": 41.952,
+   "end": 42.112,
    "scene": 6
   },
   {
    "text": "Solo",
-   "start": 39.989,
-   "end": 40.229,
+   "start": 42.272,
+   "end": 42.372,
    "scene": 6
   },
   {
    "text": "en",
-   "start": 40.229,
-   "end": 40.369,
+   "start": 42.372,
+   "end": 42.532,
    "scene": 6
   },
   {
    "text": "Estados",
-   "start": 40.369,
-   "end": 40.569,
+   "start": 42.532,
+   "end": 42.732,
    "scene": 6
   },
   {
    "text": "Unidos,",
-   "start": 40.569,
-   "end": 41.029,
+   "start": 42.732,
+   "end": 43.212,
    "scene": 6
   },
   {
    "text": "48",
-   "start": 41.349,
-   "end": 41.709,
+   "start": 43.392,
+   "end": 43.772,
    "scene": 6
   },
   {
    "text": "MILLONES",
-   "start": 41.709,
-   "end": 42.229,
+   "start": 43.772,
+   "end": 44.232,
    "scene": 6
   },
   {
    "text": "de",
-   "start": 42.229,
-   "end": 42.469,
+   "start": 44.232,
+   "end": 44.452,
    "scene": 6
   },
   {
    "text": "personas",
-   "start": 42.469,
-   "end": 42.769,
+   "start": 44.452,
+   "end": 44.852,
    "scene": 6
   },
   {
    "text": "jugaron",
-   "start": 42.769,
-   "end": 43.229,
+   "start": 44.852,
+   "end": 45.312,
    "scene": 6
   },
   {
    "text": "golf",
-   "start": 43.229,
-   "end": 43.529,
+   "start": 45.312,
+   "end": 45.592,
    "scene": 6
   },
   {
    "text": "en",
-   "start": 43.529,
-   "end": 43.909,
+   "start": 45.592,
+   "end": 45.732,
    "scene": 6
   },
   {
    "text": "2025:",
-   "start": 43.909,
-   "end": 44.529,
+   "start": 45.732,
+   "end": 46.392,
    "scene": 6
   },
   {
    "text": "en",
-   "start": 45.189,
-   "end": 45.329,
+   "start": 47.092,
+   "end": 47.232,
    "scene": 6
   },
   {
    "text": "campo,",
-   "start": 45.329,
-   "end": 45.609,
+   "start": 47.232,
+   "end": 47.552,
    "scene": 6
   },
   {
    "text": "simuladores",
-   "start": 45.949,
-   "end": 46.509,
+   "start": 47.752,
+   "end": 48.252,
    "scene": 6
   },
   {
    "text": "y",
-   "start": 46.509,
-   "end": 46.709,
+   "start": 48.252,
+   "end": 48.472,
    "scene": 6
   },
   {
    "text": "lugares",
-   "start": 46.709,
-   "end": 46.909,
+   "start": 48.472,
+   "end": 48.672,
    "scene": 6
   },
   {
    "text": "tipo",
-   "start": 46.909,
-   "end": 47.369,
+   "start": 48.672,
+   "end": 49.192,
    "scene": 6
   },
   {
    "text": "driving",
-   "start": 47.369,
-   "end": 47.669,
+   "start": 49.192,
+   "end": 49.552,
    "scene": 6
   },
   {
    "text": "range.",
-   "start": 47.669,
-   "end": 48.009,
+   "start": 49.552,
+   "end": 49.972,
    "scene": 6
   },
   {
    "text": "Y",
-   "start": 48.249,
-   "end": 48.409,
+   "start": 50.252,
+   "end": 50.452,
    "scene": 6
   },
   {
    "text": "en",
-   "start": 48.409,
-   "end": 48.509,
+   "start": 50.452,
+   "end": 50.532,
    "scene": 6
   },
   {
    "text": "el",
-   "start": 48.509,
-   "end": 48.589,
+   "start": 50.532,
+   "end": 50.632,
    "scene": 6
   },
   {
    "text": "resto",
-   "start": 48.589,
-   "end": 48.809,
+   "start": 50.632,
+   "end": 50.852,
    "scene": 6
   },
   {
    "text": "del",
-   "start": 48.809,
-   "end": 48.989,
+   "start": 50.852,
+   "end": 51.032,
    "scene": 6
   },
   {
    "text": "mundo,",
-   "start": 48.989,
-   "end": 49.209,
+   "start": 51.032,
+   "end": 51.332,
    "scene": 6
   },
   {
    "text": "sin",
-   "start": 49.409,
-   "end": 49.529,
+   "start": 51.572,
+   "end": 51.692,
    "scene": 6
   },
   {
    "text": "contar",
-   "start": 49.529,
-   "end": 49.789,
+   "start": 51.692,
+   "end": 52.012,
    "scene": 6
   },
   {
    "text": "Estados",
-   "start": 49.789,
-   "end": 50.149,
+   "start": 52.012,
+   "end": 52.332,
    "scene": 6
   },
   {
    "text": "Unidos,",
-   "start": 50.149,
-   "end": 50.609,
+   "start": 52.332,
+   "end": 52.832,
    "scene": 6
   },
   {
    "text": "ni",
-   "start": 50.949,
-   "end": 51.069,
+   "start": 53.032,
+   "end": 53.092,
    "scene": 6
   },
   {
    "text": "México,",
-   "start": 51.069,
-   "end": 51.449,
+   "start": 53.092,
+   "end": 53.532,
    "scene": 6
   },
   {
    "text": "hay",
-   "start": 51.829,
-   "end": 51.949,
+   "start": 53.812,
+   "end": 53.912,
    "scene": 6
   },
   {
    "text": "más",
-   "start": 51.949,
-   "end": 52.149,
+   "start": 53.912,
+   "end": 54.092,
    "scene": 6
   },
   {
    "text": "de",
-   "start": 52.149,
-   "end": 52.309,
+   "start": 54.092,
+   "end": 54.232,
    "scene": 6
   },
   {
    "text": "112",
-   "start": 52.309,
-   "end": 52.689,
+   "start": 54.232,
+   "end": 54.632,
    "scene": 6
   },
   {
    "text": "millones.",
-   "start": 52.689,
-   "end": 53.089,
+   "start": 54.632,
+   "end": 55.172,
    "scene": 6
   },
   {
    "text": "Pasó",
-   "start": 53.687,
-   "end": 53.987,
+   "start": 55.571,
+   "end": 55.811,
    "scene": 7
   },
   {
    "text": "de",
-   "start": 53.987,
-   "end": 54.047,
+   "start": 55.811,
+   "end": 55.871,
    "scene": 7
   },
   {
    "text": "estar",
-   "start": 54.047,
-   "end": 54.247,
+   "start": 55.871,
+   "end": 56.051,
    "scene": 7
   },
   {
    "text": "prohibido",
-   "start": 54.247,
-   "end": 55.147,
+   "start": 56.051,
+   "end": 56.671,
    "scene": 7
   },
   {
    "text": "a",
-   "start": 55.147,
-   "end": 55.247,
+   "start": 56.671,
+   "end": 56.791,
    "scene": 7
   },
   {
    "text": "jugarse",
-   "start": 55.247,
-   "end": 55.687,
+   "start": 56.791,
+   "end": 57.231,
    "scene": 7
   },
   {
    "text": "en",
-   "start": 55.687,
-   "end": 56.027,
+   "start": 57.231,
+   "end": 57.311,
    "scene": 7
   },
   {
    "text": "la",
-   "start": 56.027,
-   "end": 56.127,
+   "start": 57.311,
+   "end": 57.391,
    "scene": 7
   },
   {
    "text": "Luna.",
-   "start": 56.127,
-   "end": 56.347,
+   "start": 57.391,
+   "end": 57.591,
    "scene": 7
   },
   {
    "text": "¿Tú",
-   "start": 56.727,
-   "end": 56.907,
+   "start": 57.951,
+   "end": 58.111,
    "scene": 7
   },
   {
    "text": "ya",
-   "start": 56.907,
-   "end": 57.047,
+   "start": 58.111,
+   "end": 58.231,
    "scene": 7
   },
   {
    "text": "lo",
-   "start": 57.047,
-   "end": 57.187,
+   "start": 58.231,
+   "end": 58.351,
    "scene": 7
   },
   {
    "text": "jugaste?",
-   "start": 57.187,
-   "end": 57.567,
+   "start": 58.351,
+   "end": 58.811,
    "scene": 7
   },
   {
    "text": "Sígueme",
-   "start": 57.967,
-   "end": 58.327,
+   "start": 59.151,
+   "end": 59.511,
    "scene": 7
   },
   {
    "text": "en",
-   "start": 58.687,
-   "end": 58.867,
+   "start": 59.551,
+   "end": 59.631,
    "scene": 7
   },
   {
    "text": "Mente",
-   "start": 58.867,
-   "end": 59.087,
+   "start": 59.631,
+   "end": 59.791,
    "scene": 7
   },
   {
    "text": "Curiosa",
-   "start": 59.087,
-   "end": 59.887,
+   "start": 59.791,
+   "end": 60.431,
    "scene": 7
   },
   {
    "text": "porque",
-   "start": 59.887,
-   "end": 60.127,
+   "start": 60.431,
+   "end": 60.611,
    "scene": 7
   },
   {
    "text": "todo",
-   "start": 60.127,
-   "end": 60.427,
+   "start": 60.611,
+   "end": 60.891,
    "scene": 7
   },
   {
    "text": "empezó",
-   "start": 60.427,
-   "end": 60.807,
+   "start": 60.891,
+   "end": 61.331,
    "scene": 7
   },
   {
    "text": "con",
-   "start": 60.807,
-   "end": 60.967,
+   "start": 61.331,
+   "end": 61.491,
    "scene": 7
   },
   {
    "text": "una",
-   "start": 60.967,
-   "end": 61.087,
+   "start": 61.491,
+   "end": 61.611,
    "scene": 7
   },
   {
    "text": "prohibición.",
-   "start": 61.087,
-   "end": 61.607,
+   "start": 61.611,
+   "end": 62.191,
    "scene": 7
   }
  ]

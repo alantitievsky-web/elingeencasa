@@ -5,8 +5,8 @@ Entregables en `out/`: `golf_tiktok.mp4`, `portada.png`, `post.txt` y `fuentes.m
 ## Pipeline (todo hecho con código)
 ```bash
 pip install piper-tts faster-whisper numpy pillow
-# 1) Voz por escena (Piper es_MX-claude-high, modelo de huggingface.co/rhasspy/piper-voices)
-python3 audio/tts.py <ruta>/es_MX-claude-high.onnx 0.74 build/vo
+# 1) Voz por escena: Kokoro-82M ONNX (em_alex, es-419). Modelo: github.com/thewh1teagle/kokoro-onnx (model-files-v1.0)
+pip install kokoro-onnx && python3 audio/tts_kokoro.py <dir_modelo> 1.12 build/vo   # (alternativa: audio/tts.py con Piper)
 # 2) Timestamps por palabra (faster-whisper small, es) -> src/timeline.json + build/voice.wav
 HF_HUB_DISABLE_XET=1 python3 audio/align.py
 # 3) Cues, música 104 BPM, SFX, ducking y mezcla -> src/cues.json, public/audio.wav

@@ -192,6 +192,18 @@ music[:int(0.02 * SR)] *= np.linspace(0, 1, int(0.02 * SR))
 raw = subprocess.run(["ffmpeg", "-v", "quiet", "-i", "build/voice.wav", "-ar", str(SR), "-ac", "1", "-f", "s16le", "-"], capture_output=True).stdout
 voice = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
 voice = np.pad(voice, (0, max(0, N - len(voice))))[:N]
+# compresor + limitador simple para la voz: RMS objetivo -17 dB, pico -3 dB
+vr = np.sqrt(np.mean(voice[np.abs(voice) > 1e-3] ** 2))
+voice = voice * (db(-17) / vr)
+B = 128
+nb = len(voice) // B + 1
+pk = np.pad(np.abs(voice), (0, nb * B - len(voice))).reshape(nb, B).max(1)
+pk = np.maximum(pk, np.concatenate([[0], pk[:-1]]))
+pk = np.maximum(pk, np.concatenate([pk[1:], [0]]))
+gb = np.minimum(1.0, db(-3) / np.maximum(pk, 1e-6))
+gs = np.interp(np.arange(len(voice)), np.arange(nb) * B + B / 2, gb)
+voice = voice * gs
+voice = np.clip(voice, -db(-3), db(-3))
 win = int(0.03 * SR)
 rms = np.sqrt(np.convolve(voice ** 2, np.ones(win) / win, mode="same"))
 active = (rms > 0.02).astype(float)
