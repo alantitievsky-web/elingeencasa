@@ -1,0 +1,23 @@
+CAPTION (TikTok)
+----------------
+¿Y si 8,000 millones de personas saltáramos AL MISMO TIEMPO? 🌍⬆️
+
+Hice las cuentas: la Tierra se movería 41 femtómetros… unas 2,400 veces menos que el ancho de un átomo. 🤯 La física dice que ni se entera. El verdadero problema sería ponernos de acuerdo. 😅
+
+¿Qué otra pregunta loca quieres que resolvamos? Déjala en los comentarios 👇
+
+HASHTAGS (5)
+------------
+#MenteCuriosa #Fisica #Ciencia #QuePasariaSi #SabiasQue
+
+
+NOTAS DE PUBLICACIÓN
+--------------------
+- Portada: salto_portada.jpg (súbela como "Cover"). El texto queda dentro del recorte 3:4
+  que TikTok usa en la cuadrícula del perfil.
+- Subtítulos: el video ya los trae quemados. salto_global.srt sirve para accesibilidad o para
+  reutilizarlo en YouTube Shorts / Reels.
+- Música: el MP4 trae música original. Si prefieres un sonido en tendencia de TikTok, usa
+  audio_sin_musica.m4a (voz + efectos) y baja la canción al 10–15 %.
+- Comentario fijado sugerido: "Dato: el cálculo supone que todos saltamos del mismo lado del
+  planeta. Si saltáramos repartidos por todo el mundo, ¡los empujones se cancelarían! 🌎"

@@ -1,7 +1,7 @@
 # ¿Qué pasaría si todos saltáramos al mismo tiempo? — TikTok
 
 **Video final:** `salto_global.mp4` (1080×1920, 30 fps, H.264 + AAC, 57.9 s, −14.3 LUFS)
-Subtítulos aparte: `salto_global.srt` · Voz + efectos sin música: `audio_sin_musica.m4a`
+Portada: `salto_portada.jpg` · Caption y hashtags: `caption_y_hashtags.txt` · Subtítulos aparte: `salto_global.srt` · Voz + efectos sin música: `audio_sin_musica.m4a`
 
 ## Cálculos (tools/calculos.py → calculos_resultado.txt)
 - Masa humana: 8,200 M × 60 kg ≈ 4.9 × 10¹¹ kg (≈ 500 mil millones de kg)
