@@ -1,0 +1,20 @@
+CAPTION (TikTok)
+----------------
+¿La Biblioteca de Alejandría ardió en una sola noche? 🔥 Spoiler: NO.
+
+Hubo incendios, sí, pero lo que de verdad la acabó fue el abandono: sabios expulsados, falta de dinero, guerras… y siglos de olvido. 📜
+
+¿Tú qué crees que estamos dejando de cuidar hoy? Te leo en los comentarios 👇
+
+HASHTAGS (5)
+------------
+#BibliotecaDeAlejandria #Historia #MenteCuriosa #SabiasQue #AprendeEnTikTok
+
+
+NOTAS DE PUBLICACIÓN
+--------------------
+- Portada: entregables/alejandria_portada.jpg (súbela como "Cover" o elige el primer fotograma).
+- Subtítulos: el video ya los trae "quemados". El .srt sirve para subirlo como subtítulos
+  adicionales (accesibilidad) o para reutilizar el video en YouTube Shorts / Reels.
+- Música: el MP4 trae música original. Si prefieres poner música de la biblioteca de TikTok,
+  usa audio/mix_sin_musica.wav (voz + efectos) y baja el volumen de la canción al 10–15 %.

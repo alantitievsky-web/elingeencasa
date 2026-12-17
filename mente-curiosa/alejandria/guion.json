@@ -1,0 +1,226 @@
+{
+ "_formato": "Cada escena tiene trozos de voz. {pantalla|hablado} = lo que se ve vs. lo que se pronuncia. *palabra* = resaltada. pausa = silencio en segundos después del trozo.",
+ "escenas": [
+  {
+   "id": 1,
+   "nombre": "gancho",
+   "trozos": [
+    {
+     "t": "Te contaron que la *Biblioteca* *de* *Alejandría* se quemó en una *sola* *noche*…",
+     "pausa": 0.45
+    },
+    {
+     "t": "Pues *no* *fue* *así.*",
+     "pausa": 0.5
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nombre": "ptolomeos",
+   "trozos": [
+    {
+     "t": "Hace más de {*2,300*|dos mil trescientos} años, en *Egipto,*",
+     "pausa": 0.1
+    },
+    {
+     "t": "los reyes {*Ptolomeos*|Tolomeos} tuvieron una idea *loca:*",
+     "pausa": 0.15,
+     "tempo": 0.88
+    },
+    {
+     "t": "juntar *todo* *el* *conocimiento* del mundo en un solo lugar.",
+     "pausa": 0.45
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nombre": "barcos",
+   "trozos": [
+    {
+     "t": "Y lo tomaron muy en serio.",
+     "pausa": 0.2
+    },
+    {
+     "t": "Según cuentan, cada *barco* que llegaba al puerto era *revisado.*",
+     "pausa": 0.15
+    },
+    {
+     "t": "Si traía libros, se los *quitaban,* los *copiaban…*",
+     "pausa": 0.3
+    },
+    {
+     "t": "y al dueño le devolvían la *copia.*",
+     "pausa": 0.15
+    },
+    {
+     "t": "El *original* se quedaba en la biblioteca.",
+     "pausa": 0.45,
+     "tempo": 0.88
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nombre": "atenas",
+   "trozos": [
+    {
+     "t": "Cuenta la historia que {*Ptolomeo*|Tolomeo} {*III*|tercero} le pidió prestados a *Atenas*",
+     "pausa": 0.05
+    },
+    {
+     "t": "los textos originales de sus grandes *dramaturgos.*",
+     "pausa": 0.2
+    },
+    {
+     "t": "Dejó una *fortuna* como garantía.",
+     "pausa": 0.2
+    },
+    {
+     "t": "¿Y qué hizo? Se quedó con los *originales…*",
+     "pausa": 0.25
+    },
+    {
+     "t": "y prefirió *perder* *el* *dinero.*",
+     "pausa": 0.45
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nombre": "eratostenes",
+   "trozos": [
+    {
+     "t": "Ahí adentro, *Eratóstenes* calculó el tamaño de la *Tierra*",
+     "pausa": 0.05
+    },
+    {
+     "t": "comparando *sombras* en dos ciudades…",
+     "pausa": 0.25
+    },
+    {
+     "t": "y se acercó *sorprendentemente* al valor real.",
+     "pausa": 0.15
+    },
+    {
+     "t": "Hace más de {*2,000*|dos mil} años.",
+     "pausa": 0.45
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nombre": "rollos",
+   "trozos": [
+    {
+     "t": "Llegó a guardar decenas, quizá *cientos* *de* *miles* de rollos.",
+     "pausa": 0.2
+    },
+    {
+     "t": "*Nadie* *sabe* la cifra exacta.",
+     "pausa": 0.45
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "nombre": "cesar",
+   "trozos": [
+    {
+     "t": "¿Entonces qué pasó?",
+     "pausa": 0.25
+    },
+    {
+     "t": "En el año {*48*|cuarenta y ocho} {*a.*|antes} {*C.,*|de Cristo,} *Julio* *César* quemó barcos en el puerto",
+     "pausa": 0.05
+    },
+    {
+     "t": "y el fuego alcanzó *miles* de rollos.",
+     "pausa": 0.2
+    },
+    {
+     "t": "Pero la biblioteca *siguió* *en* *pie.*",
+     "pausa": 0.45
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "nombre": "declive",
+   "trozos": [
+    {
+     "t": "Lo que de verdad la acabó fue *lento:*",
+     "pausa": 0.25
+    },
+    {
+     "t": "reyes que corrieron a los *sabios,* falta de *dinero,*",
+     "pausa": 0.1,
+     "tempo": 0.88
+    },
+    {
+     "t": "*guerras* que arrasaron el barrio del palacio…",
+     "pausa": 0.3
+    },
+    {
+     "t": "y en el año {*391,*|trescientos noventa y uno,} la destrucción del *Serapeo,*",
+     "pausa": 0.05
+    },
+    {
+     "t": "que había sido su biblioteca *hermana.*",
+     "pausa": 0.45
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "nombre": "leyenda",
+   "trozos": [
+    {
+     "t": "¿Y la historia de que la quemaron los *árabes* en el {*642?*|seiscientos cuarenta y dos?}",
+     "pausa": 0.25
+    },
+    {
+     "t": "Apareció escrita más de {*500*|quinientos} años *después.*",
+     "pausa": 0.2
+    },
+    {
+     "t": "Los historiadores la consideran un *mito.*",
+     "pausa": 0.5
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "nombre": "cierre",
+   "trozos": [
+    {
+     "t": "La Biblioteca de Alejandría *no* murió en un *incendio.*",
+     "pausa": 0.3
+    },
+    {
+     "t": "Murió porque dejaron de *cuidarla.*",
+     "pausa": 0.45
+    },
+    {
+     "t": "Y eso…",
+     "pausa": 0.35
+    },
+    {
+     "t": "nos puede *volver* *a* *pasar.*",
+     "pausa": 0.6
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "nombre": "cta",
+   "trozos": [
+    {
+     "t": "*Sígueme* para más historias que *no* *te* *contaron.*",
+     "pausa": 0.8
+    }
+   ]
+  }
+ ]
+}
