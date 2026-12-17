@@ -1,0 +1,149 @@
+{
+ "_formato": "{pantalla|hablado}; *palabra* = resaltada; pausa en segundos tras el trozo.",
+ "escenas": [
+  {
+   "id": 1,
+   "nombre": "gancho",
+   "trozos": [
+    {
+     "t": "¿Y si {*8,000*|ocho mil} *millones* de personas saltaran *al* *mismo* *tiempo?*",
+     "pausa": 0.35
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nombre": "numeros",
+   "trozos": [
+    {
+     "t": "Hoy somos unos {*8,200*|ocho mil doscientos} *millones* de personas.",
+     "pausa": 0.15
+    },
+    {
+     "t": "Si cada una pesa en promedio {*60*|sesenta} *kilos,*",
+     "pausa": 0.05
+    },
+    {
+     "t": "juntos sumamos unos {*500*|quinientos} *mil* *millones* de kilos.",
+     "pausa": 0.35
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nombre": "comparacion",
+   "trozos": [
+    {
+     "t": "Parece muchísimo.",
+     "pausa": 0.1
+    },
+    {
+     "t": "Pero la Tierra pesa unos *seis* *billones* *de* *billones* de kilos:",
+     "pausa": 0.1
+    },
+    {
+     "t": "unas {*12*|doce} *billones* de veces más que todos nosotros.",
+     "pausa": 0.15
+    },
+    {
+     "t": "La balanza *ni* *se* *mueve.*",
+     "pausa": 0.35
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nombre": "salto",
+   "trozos": [
+    {
+     "t": "Ahora, todos saltamos *medio* *metro.*",
+     "pausa": 0.1
+    },
+    {
+     "t": "Despegamos a unos {*11*|once} kilómetros por hora,",
+     "pausa": 0.05
+    },
+    {
+     "t": "y la Tierra, empujada hacia el otro lado, se mueve…",
+     "pausa": 0.3
+    },
+    {
+     "t": "{*41*|cuarenta y un} *femtómetros.*",
+     "pausa": 0.15,
+     "tempo": 0.9
+    },
+    {
+     "t": "Unas {*2,400*|dos mil cuatrocientas} veces menos que el ancho de *un* *átomo.*",
+     "pausa": 0.35
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nombre": "aterrizaje",
+   "trozos": [
+    {
+     "t": "Luego todos *caemos,*",
+     "pausa": 0.05
+    },
+    {
+     "t": "y la Tierra regresa justo a *su* *lugar.*",
+     "pausa": 0.15
+    },
+    {
+     "t": "Los *sismógrafos* cercanos quizá registren algo,",
+     "pausa": 0.1
+    },
+    {
+     "t": "pero para el planeta: *nada.*",
+     "pausa": 0.35
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nombre": "problema",
+   "trozos": [
+    {
+     "t": "El verdadero problema *no* *es* *el* *salto:*",
+     "pausa": 0.05
+    },
+    {
+     "t": "es *ponernos* *de* *acuerdo.*",
+     "pausa": 0.15
+    },
+    {
+     "t": "Hay decenas de *zonas* *horarias,*",
+     "pausa": 0.05
+    },
+    {
+     "t": "millones de personas *dormidas*",
+     "pausa": 0.05
+    },
+    {
+     "t": "y miles de millones *sin* *internet.*",
+     "pausa": 0.35,
+     "tempo": 0.95
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "nombre": "cierre",
+   "trozos": [
+    {
+     "t": "La física dice que la Tierra *ni* *se* *entera…*",
+     "pausa": 0.3
+    },
+    {
+     "t": "¿Qué otra *pregunta* *loca* quieres que resolvamos?",
+     "pausa": 0.15
+    },
+    {
+     "t": "*Síguenos* para más.",
+     "pausa": 0.8
+    }
+   ]
+  }
+ ]
+}

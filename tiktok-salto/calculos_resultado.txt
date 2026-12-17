@@ -1,0 +1,9 @@
+Masa humana total : 4.920e+11 kg  (~492 mil millones de kg)
+Masa de la Tierra : 5.972e+24 kg  (= 6.0 cuatrillones en escala larga = billones de billones)
+Tierra / humanos  : 1.21e+13 veces  (~12 billones de veces)
+Velocidad despegue: 3.13 m/s = 11.3 km/h ; tiempo en el aire 0.64 s
+Retroceso Tierra  : 2.58e-13 m/s
+Desplazamiento    : 4.12e-14 m = 41 femtómetros
+  vs átomo (0.1 nm): 2,428 veces más pequeño que un átomo
+  vs protón        : 24 veces el diámetro de un protón
+Energía aterrizaje: 2.41e+12 J = 0.58 kilotones de TNT (repartidos por todo el planeta)
