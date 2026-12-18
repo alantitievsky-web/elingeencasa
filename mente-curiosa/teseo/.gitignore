@@ -4,3 +4,4 @@ audio/
 public/mix.wav
 __pycache__/
 muestras/*.wav
+muestras/gancho/

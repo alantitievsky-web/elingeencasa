@@ -1,0 +1,159 @@
+{
+ "_formato": "{pantalla|hablado}; *palabra* = resaltada; pausa en segundos tras el trozo.",
+ "escenas": [
+  {
+   "id": 1,
+   "nombre": "gancho",
+   "trozos": [
+    {
+     "t": "La persona que empezó este video…",
+     "pausa": 0.5
+    },
+    {
+     "t": "ya no es la *misma* que lo va a *terminar.*",
+     "pausa": 0.35
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nombre": "células",
+   "trozos": [
+    {
+     "t": "En estos *cinco* *segundos,*",
+     "pausa": 0.05
+    },
+    {
+     "t": "tu cuerpo reemplazó cerca de {*19*|diecinueve} *millones* de *células.*",
+     "pausa": 0.4
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nombre": "barco",
+   "trozos": [
+    {
+     "t": "Hace casi {*2,000*|dos mil} años, *Plutarco* contó esta historia.",
+     "pausa": 0.25
+    },
+    {
+     "t": "Los atenienses guardaban el barco del héroe *Teseo*",
+     "pausa": 0.0
+    },
+    {
+     "t": "y, cada vez que una tabla se *pudría,*",
+     "pausa": 0.0
+    },
+    {
+     "t": "la cambiaban por una *nueva.*",
+     "pausa": 0.25
+    },
+    {
+     "t": "Hasta que un día…",
+     "pausa": 0.5
+    },
+    {
+     "t": "ya no quedaba *ninguna* *tabla* *original.*",
+     "pausa": 0.3
+    },
+    {
+     "t": "¿Seguía siendo el *mismo* *barco?*",
+     "pausa": 0.45
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nombre": "tú eres el barco",
+   "trozos": [
+    {
+     "t": "Tú eres ese *barco.*",
+     "pausa": 0.25
+    },
+    {
+     "t": "Cada día cambias unos {*330*|trescientos treinta} *mil* *millones* de células,",
+     "pausa": 0.0
+    },
+    {
+     "t": "sobre todo de la *sangre* y del *intestino.*",
+     "pausa": 0.25
+    },
+    {
+     "t": "Y en más o menos *año* *y* *medio,*",
+     "pausa": 0.0
+    },
+    {
+     "t": "fabricas tu *propio* *peso* en células nuevas.",
+     "pausa": 0.4
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nombre": "neuronas",
+   "trozos": [
+    {
+     "t": "Pero aquí viene lo *interesante:*",
+     "pausa": 0.15
+    },
+    {
+     "t": "muchas de tus *neuronas* te acompañan desde *antes* *de* *nacer.*",
+     "pausa": 0.25
+    },
+    {
+     "t": "Lo que cambia son sus *conexiones.*",
+     "pausa": 0.25
+    },
+    {
+     "t": "Cada cosa que vives y aprendes las *reacomoda…*",
+     "pausa": 0.5
+    },
+    {
+     "t": "*incluso* *este* *video.*",
+     "pausa": 0.45
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nombre": "identidad",
+   "trozos": [
+    {
+     "t": "Entonces…",
+     "pausa": 0.5
+    },
+    {
+     "t": "¿eres la *misma* *persona* que eras a los {*10*|diez} años?",
+     "pausa": 0.35
+    },
+    {
+     "t": "¿O eres alguien *nuevo…*",
+     "pausa": 0.45
+    },
+    {
+     "t": "que solo heredó sus *recuerdos?*",
+     "pausa": 0.5
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "nombre": "cierre",
+   "trozos": [
+    {
+     "t": "Dime en los comentarios:",
+     "pausa": 0.1
+    },
+    {
+     "t": "¿barco *original* o barco *nuevo?*",
+     "pausa": 0.35
+    },
+    {
+     "t": "Sígueme en *Mente* *Curiosa.*",
+     "pausa": 0.8
+    }
+   ]
+  }
+ ]
+}
