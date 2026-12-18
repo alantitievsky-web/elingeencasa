@@ -1,0 +1,1409 @@
+{
+ "fps": 30,
+ "total": 54.846,
+ "scenes": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "voiceStart": 0.15,
+   "voiceEnd": 3.596,
+   "end": 3.836
+  },
+  {
+   "id": 2,
+   "start": 3.836,
+   "voiceStart": 4.077,
+   "voiceEnd": 14.76,
+   "end": 14.952
+  },
+  {
+   "id": 3,
+   "start": 14.952,
+   "voiceStart": 15.145,
+   "voiceEnd": 23.26,
+   "end": 23.452
+  },
+  {
+   "id": 4,
+   "start": 23.452,
+   "voiceStart": 23.645,
+   "voiceEnd": 33.228,
+   "end": 33.42
+  },
+  {
+   "id": 5,
+   "start": 33.42,
+   "voiceStart": 33.612,
+   "voiceEnd": 44.538,
+   "end": 44.73
+  },
+  {
+   "id": 6,
+   "start": 44.73,
+   "voiceStart": 44.922,
+   "voiceEnd": 46.672,
+   "end": 46.888
+  },
+  {
+   "id": 7,
+   "start": 46.888,
+   "voiceStart": 47.105,
+   "voiceEnd": 52.477,
+   "end": 54.846
+  }
+ ],
+ "words": [
+  {
+   "d": "Imagina",
+   "hl": false,
+   "s": 0.15,
+   "e": 0.55,
+   "scene": 1,
+   "chunk": "s01_00"
+  },
+  {
+   "d": "que",
+   "hl": false,
+   "s": 0.55,
+   "e": 0.63,
+   "scene": 1,
+   "chunk": "s01_00"
+  },
+  {
+   "d": "esta",
+   "hl": false,
+   "s": 0.63,
+   "e": 0.77,
+   "scene": 1,
+   "chunk": "s01_00"
+  },
+  {
+   "d": "noche",
+   "hl": false,
+   "s": 0.77,
+   "e": 1.01,
+   "scene": 1,
+   "chunk": "s01_00"
+  },
+  {
+   "d": "miras",
+   "hl": false,
+   "s": 1.01,
+   "e": 1.45,
+   "scene": 1,
+   "chunk": "s01_00"
+  },
+  {
+   "d": "al",
+   "hl": false,
+   "s": 1.45,
+   "e": 1.57,
+   "scene": 1,
+   "chunk": "s01_00"
+  },
+  {
+   "d": "cielo…",
+   "hl": false,
+   "s": 1.57,
+   "e": 1.81,
+   "scene": 1,
+   "chunk": "s01_00"
+  },
+  {
+   "d": "y",
+   "hl": false,
+   "s": 2.327,
+   "e": 2.527,
+   "scene": 1,
+   "chunk": "s01_01"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 2.527,
+   "e": 2.647,
+   "scene": 1,
+   "chunk": "s01_01"
+  },
+  {
+   "d": "Luna",
+   "hl": true,
+   "s": 2.647,
+   "e": 2.847,
+   "scene": 1,
+   "chunk": "s01_01"
+  },
+  {
+   "d": "ya",
+   "hl": false,
+   "s": 2.847,
+   "e": 3.067,
+   "scene": 1,
+   "chunk": "s01_01"
+  },
+  {
+   "d": "no",
+   "hl": true,
+   "s": 3.067,
+   "e": 3.187,
+   "scene": 1,
+   "chunk": "s01_01"
+  },
+  {
+   "d": "está.",
+   "hl": true,
+   "s": 3.187,
+   "e": 3.407,
+   "scene": 1,
+   "chunk": "s01_01"
+  },
+  {
+   "d": "Tardarías",
+   "hl": false,
+   "s": 4.077,
+   "e": 4.537,
+   "scene": 2,
+   "chunk": "s02_00"
+  },
+  {
+   "d": "1.3",
+   "hl": true,
+   "s": 4.537,
+   "e": 5.337,
+   "scene": 2,
+   "chunk": "s02_00"
+  },
+  {
+   "d": "segundos",
+   "hl": true,
+   "s": 5.337,
+   "e": 5.637,
+   "scene": 2,
+   "chunk": "s02_00"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 5.637,
+   "e": 5.837,
+   "scene": 2,
+   "chunk": "s02_00"
+  },
+  {
+   "d": "notarlo:",
+   "hl": false,
+   "s": 5.837,
+   "e": 6.237,
+   "scene": 2,
+   "chunk": "s02_00"
+  },
+  {
+   "d": "es",
+   "hl": false,
+   "s": 6.561,
+   "e": 6.721,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "lo",
+   "hl": false,
+   "s": 6.721,
+   "e": 6.841,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "que",
+   "hl": false,
+   "s": 6.841,
+   "e": 6.941,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "tarda",
+   "hl": false,
+   "s": 6.941,
+   "e": 7.201,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "su",
+   "hl": false,
+   "s": 7.201,
+   "e": 7.381,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "luz",
+   "hl": true,
+   "s": 7.381,
+   "e": 7.601,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 7.601,
+   "e": 7.781,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "llegar",
+   "hl": false,
+   "s": 7.781,
+   "e": 7.961,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "a",
+   "hl": false,
+   "s": 7.961,
+   "e": 8.101,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 8.101,
+   "e": 8.181000000000001,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "Tierra.",
+   "hl": false,
+   "s": 8.161,
+   "e": 8.361,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "Y",
+   "hl": false,
+   "s": 8.965,
+   "e": 9.105,
+   "scene": 2,
+   "chunk": "s02_02"
+  },
+  {
+   "d": "las",
+   "hl": false,
+   "s": 9.105,
+   "e": 9.225,
+   "scene": 2,
+   "chunk": "s02_02"
+  },
+  {
+   "d": "noches",
+   "hl": false,
+   "s": 9.225,
+   "e": 9.765,
+   "scene": 2,
+   "chunk": "s02_02"
+  },
+  {
+   "d": "serían",
+   "hl": false,
+   "s": 9.765,
+   "e": 10.225,
+   "scene": 2,
+   "chunk": "s02_02"
+  },
+  {
+   "d": "mucho",
+   "hl": false,
+   "s": 10.225,
+   "e": 10.445,
+   "scene": 2,
+   "chunk": "s02_02"
+  },
+  {
+   "d": "más",
+   "hl": false,
+   "s": 10.445,
+   "e": 10.645,
+   "scene": 2,
+   "chunk": "s02_02"
+  },
+  {
+   "d": "oscuras:",
+   "hl": true,
+   "s": 10.645,
+   "e": 11.065,
+   "scene": 2,
+   "chunk": "s02_02"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 11.472,
+   "e": 11.652,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "luna",
+   "hl": false,
+   "s": 11.652,
+   "e": 11.792,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "llena",
+   "hl": false,
+   "s": 11.792,
+   "e": 12.112,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "ilumina",
+   "hl": false,
+   "s": 12.112,
+   "e": 12.492,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "cientos",
+   "hl": true,
+   "s": 12.492,
+   "e": 12.772,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "de",
+   "hl": true,
+   "s": 12.772,
+   "e": 12.912,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "veces",
+   "hl": true,
+   "s": 12.912,
+   "e": 13.072,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "más",
+   "hl": false,
+   "s": 13.072,
+   "e": 13.272,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "que",
+   "hl": false,
+   "s": 13.587,
+   "e": 13.687,
+   "scene": 2,
+   "chunk": "s02_04"
+  },
+  {
+   "d": "solo",
+   "hl": false,
+   "s": 13.687,
+   "e": 13.867,
+   "scene": 2,
+   "chunk": "s02_04"
+  },
+  {
+   "d": "las",
+   "hl": false,
+   "s": 13.867,
+   "e": 14.067,
+   "scene": 2,
+   "chunk": "s02_04"
+  },
+  {
+   "d": "estrellas.",
+   "hl": true,
+   "s": 14.067,
+   "e": 14.587,
+   "scene": 2,
+   "chunk": "s02_04"
+  },
+  {
+   "d": "La",
+   "hl": false,
+   "s": 15.145,
+   "e": 15.285,
+   "scene": 3,
+   "chunk": "s03_00"
+  },
+  {
+   "d": "Luna",
+   "hl": false,
+   "s": 15.285,
+   "e": 15.485,
+   "scene": 3,
+   "chunk": "s03_00"
+  },
+  {
+   "d": "es",
+   "hl": false,
+   "s": 15.485,
+   "e": 15.745,
+   "scene": 3,
+   "chunk": "s03_00"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 15.745,
+   "e": 15.865,
+   "scene": 3,
+   "chunk": "s03_00"
+  },
+  {
+   "d": "principal",
+   "hl": false,
+   "s": 15.865,
+   "e": 16.145,
+   "scene": 3,
+   "chunk": "s03_00"
+  },
+  {
+   "d": "causa",
+   "hl": false,
+   "s": 16.145,
+   "e": 16.525,
+   "scene": 3,
+   "chunk": "s03_00"
+  },
+  {
+   "d": "de",
+   "hl": false,
+   "s": 16.525,
+   "e": 16.705,
+   "scene": 3,
+   "chunk": "s03_00"
+  },
+  {
+   "d": "las",
+   "hl": false,
+   "s": 16.705,
+   "e": 16.825,
+   "scene": 3,
+   "chunk": "s03_00"
+  },
+  {
+   "d": "mareas.",
+   "hl": true,
+   "s": 16.825,
+   "e": 17.265,
+   "scene": 3,
+   "chunk": "s03_00"
+  },
+  {
+   "d": "Sin",
+   "hl": false,
+   "s": 17.645,
+   "e": 17.805,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "ella,",
+   "hl": false,
+   "s": 17.805,
+   "e": 18.065,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "solo",
+   "hl": false,
+   "s": 18.065,
+   "e": 18.465,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "quedaría",
+   "hl": false,
+   "s": 18.465,
+   "e": 18.905,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 18.905,
+   "e": 19.025,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "efecto",
+   "hl": false,
+   "s": 19.025,
+   "e": 19.225,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "del",
+   "hl": false,
+   "s": 19.225,
+   "e": 19.485,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "Sol,",
+   "hl": true,
+   "s": 19.485,
+   "e": 19.685,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "y",
+   "hl": false,
+   "s": 20.01,
+   "e": 20.17,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "las",
+   "hl": false,
+   "s": 20.17,
+   "e": 20.33,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "mareas",
+   "hl": false,
+   "s": 20.33,
+   "e": 20.71,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "serían",
+   "hl": false,
+   "s": 20.71,
+   "e": 20.99,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "de",
+   "hl": false,
+   "s": 20.99,
+   "e": 21.069999999999997,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "aproximadamente",
+   "hl": false,
+   "s": 21.05,
+   "e": 21.41,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "un",
+   "hl": true,
+   "s": 21.41,
+   "e": 21.75,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "tercio",
+   "hl": true,
+   "s": 21.75,
+   "e": 22.09,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "de",
+   "hl": false,
+   "s": 22.279,
+   "e": 22.379,
+   "scene": 3,
+   "chunk": "s03_03"
+  },
+  {
+   "d": "su",
+   "hl": false,
+   "s": 22.379,
+   "e": 22.459,
+   "scene": 3,
+   "chunk": "s03_03"
+  },
+  {
+   "d": "tamaño",
+   "hl": false,
+   "s": 22.459,
+   "e": 22.819,
+   "scene": 3,
+   "chunk": "s03_03"
+  },
+  {
+   "d": "actual.",
+   "hl": false,
+   "s": 22.819,
+   "e": 22.959,
+   "scene": 3,
+   "chunk": "s03_03"
+  },
+  {
+   "d": "Muchos",
+   "hl": false,
+   "s": 23.645,
+   "e": 23.925,
+   "scene": 4,
+   "chunk": "s04_00"
+  },
+  {
+   "d": "animales",
+   "hl": false,
+   "s": 23.925,
+   "e": 24.185,
+   "scene": 4,
+   "chunk": "s04_00"
+  },
+  {
+   "d": "dependen",
+   "hl": false,
+   "s": 24.185,
+   "e": 24.685,
+   "scene": 4,
+   "chunk": "s04_00"
+  },
+  {
+   "d": "del",
+   "hl": false,
+   "s": 24.685,
+   "e": 24.805,
+   "scene": 4,
+   "chunk": "s04_00"
+  },
+  {
+   "d": "ciclo",
+   "hl": true,
+   "s": 24.805,
+   "e": 25.085,
+   "scene": 4,
+   "chunk": "s04_00"
+  },
+  {
+   "d": "lunar:",
+   "hl": true,
+   "s": 25.085,
+   "e": 25.265,
+   "scene": 4,
+   "chunk": "s04_00"
+  },
+  {
+   "d": "varios",
+   "hl": false,
+   "s": 25.693,
+   "e": 25.993,
+   "scene": 4,
+   "chunk": "s04_01"
+  },
+  {
+   "d": "corales",
+   "hl": true,
+   "s": 25.993,
+   "e": 26.393,
+   "scene": 4,
+   "chunk": "s04_01"
+  },
+  {
+   "d": "sincronizan",
+   "hl": false,
+   "s": 26.393,
+   "e": 26.993,
+   "scene": 4,
+   "chunk": "s04_01"
+  },
+  {
+   "d": "su",
+   "hl": false,
+   "s": 26.993,
+   "e": 27.093,
+   "scene": 4,
+   "chunk": "s04_01"
+  },
+  {
+   "d": "reproducción",
+   "hl": false,
+   "s": 27.093,
+   "e": 27.633,
+   "scene": 4,
+   "chunk": "s04_01"
+  },
+  {
+   "d": "con",
+   "hl": false,
+   "s": 27.899,
+   "e": 28.039,
+   "scene": 4,
+   "chunk": "s04_02"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 28.039,
+   "e": 28.159,
+   "scene": 4,
+   "chunk": "s04_02"
+  },
+  {
+   "d": "luna",
+   "hl": true,
+   "s": 28.159,
+   "e": 28.339,
+   "scene": 4,
+   "chunk": "s04_02"
+  },
+  {
+   "d": "llena,",
+   "hl": true,
+   "s": 28.339,
+   "e": 28.719,
+   "scene": 4,
+   "chunk": "s04_02"
+  },
+  {
+   "d": "y",
+   "hl": false,
+   "s": 28.999,
+   "e": 29.099,
+   "scene": 4,
+   "chunk": "s04_03"
+  },
+  {
+   "d": "las",
+   "hl": false,
+   "s": 29.099,
+   "e": 29.219,
+   "scene": 4,
+   "chunk": "s04_03"
+  },
+  {
+   "d": "crías",
+   "hl": false,
+   "s": 29.219,
+   "e": 29.539,
+   "scene": 4,
+   "chunk": "s04_03"
+  },
+  {
+   "d": "de",
+   "hl": false,
+   "s": 29.539,
+   "e": 29.639,
+   "scene": 4,
+   "chunk": "s04_03"
+  },
+  {
+   "d": "tortuga",
+   "hl": true,
+   "s": 29.639,
+   "e": 29.919,
+   "scene": 4,
+   "chunk": "s04_03"
+  },
+  {
+   "d": "marina",
+   "hl": true,
+   "s": 29.919,
+   "e": 30.279,
+   "scene": 4,
+   "chunk": "s04_03"
+  },
+  {
+   "d": "usan",
+   "hl": false,
+   "s": 30.403,
+   "e": 30.683,
+   "scene": 4,
+   "chunk": "s04_04"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 30.683,
+   "e": 30.783,
+   "scene": 4,
+   "chunk": "s04_04"
+  },
+  {
+   "d": "claridad",
+   "hl": false,
+   "s": 30.783,
+   "e": 31.123,
+   "scene": 4,
+   "chunk": "s04_04"
+  },
+  {
+   "d": "del",
+   "hl": false,
+   "s": 31.123,
+   "e": 31.263,
+   "scene": 4,
+   "chunk": "s04_04"
+  },
+  {
+   "d": "horizonte",
+   "hl": false,
+   "s": 31.263,
+   "e": 31.683,
+   "scene": 4,
+   "chunk": "s04_04"
+  },
+  {
+   "d": "sobre",
+   "hl": false,
+   "s": 31.683,
+   "e": 31.883,
+   "scene": 4,
+   "chunk": "s04_04"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 31.883,
+   "e": 32.043,
+   "scene": 4,
+   "chunk": "s04_04"
+  },
+  {
+   "d": "mar",
+   "hl": false,
+   "s": 32.043,
+   "e": 32.163,
+   "scene": 4,
+   "chunk": "s04_04"
+  },
+  {
+   "d": "para",
+   "hl": false,
+   "s": 32.288,
+   "e": 32.468,
+   "scene": 4,
+   "chunk": "s04_05"
+  },
+  {
+   "d": "orientarse.",
+   "hl": true,
+   "s": 32.468,
+   "e": 32.968,
+   "scene": 4,
+   "chunk": "s04_05"
+  },
+  {
+   "d": "A",
+   "hl": false,
+   "s": 33.642,
+   "e": 33.742,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "largo",
+   "hl": false,
+   "s": 33.742,
+   "e": 33.992,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "plazo,",
+   "hl": false,
+   "s": 33.992,
+   "e": 34.452,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 34.932,
+   "e": 35.012,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "mayor",
+   "hl": true,
+   "s": 34.972,
+   "e": 35.052,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "problema:",
+   "hl": true,
+   "s": 34.972,
+   "e": 35.272,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 36.089,
+   "e": 36.229,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "Luna",
+   "hl": false,
+   "s": 36.229,
+   "e": 36.369,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "estabiliza",
+   "hl": true,
+   "s": 36.369,
+   "e": 36.929,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 36.929,
+   "e": 37.049,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "inclinación",
+   "hl": false,
+   "s": 37.049,
+   "e": 37.569,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "del",
+   "hl": false,
+   "s": 37.569,
+   "e": 37.749,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "eje",
+   "hl": false,
+   "s": 37.749,
+   "e": 37.909,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "terrestre.",
+   "hl": false,
+   "s": 37.909,
+   "e": 38.389,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "Sin",
+   "hl": false,
+   "s": 38.704,
+   "e": 38.924,
+   "scene": 5,
+   "chunk": "s05_02"
+  },
+  {
+   "d": "ella,",
+   "hl": false,
+   "s": 38.924,
+   "e": 39.164,
+   "scene": 5,
+   "chunk": "s05_02"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 39.344,
+   "e": 39.424,
+   "scene": 5,
+   "chunk": "s05_02"
+  },
+  {
+   "d": "millones",
+   "hl": true,
+   "s": 39.424,
+   "e": 39.624,
+   "scene": 5,
+   "chunk": "s05_02"
+  },
+  {
+   "d": "de",
+   "hl": true,
+   "s": 39.624,
+   "e": 39.864,
+   "scene": 5,
+   "chunk": "s05_02"
+  },
+  {
+   "d": "años",
+   "hl": true,
+   "s": 39.864,
+   "e": 40.044,
+   "scene": 5,
+   "chunk": "s05_02"
+  },
+  {
+   "d": "esa",
+   "hl": false,
+   "s": 40.339,
+   "e": 40.619,
+   "scene": 5,
+   "chunk": "s05_03"
+  },
+  {
+   "d": "inclinación",
+   "hl": false,
+   "s": 40.619,
+   "e": 41.079,
+   "scene": 5,
+   "chunk": "s05_03"
+  },
+  {
+   "d": "podría",
+   "hl": false,
+   "s": 41.079,
+   "e": 41.379,
+   "scene": 5,
+   "chunk": "s05_03"
+  },
+  {
+   "d": "variar",
+   "hl": false,
+   "s": 41.379,
+   "e": 41.739,
+   "scene": 5,
+   "chunk": "s05_03"
+  },
+  {
+   "d": "mucho",
+   "hl": true,
+   "s": 41.739,
+   "e": 41.899,
+   "scene": 5,
+   "chunk": "s05_03"
+  },
+  {
+   "d": "más,",
+   "hl": true,
+   "s": 41.899,
+   "e": 42.099,
+   "scene": 5,
+   "chunk": "s05_03"
+  },
+  {
+   "d": "y",
+   "hl": false,
+   "s": 42.499,
+   "e": 42.619,
+   "scene": 5,
+   "chunk": "s05_04"
+  },
+  {
+   "d": "con",
+   "hl": false,
+   "s": 42.619,
+   "e": 42.779,
+   "scene": 5,
+   "chunk": "s05_04"
+  },
+  {
+   "d": "ella",
+   "hl": false,
+   "s": 42.779,
+   "e": 42.939,
+   "scene": 5,
+   "chunk": "s05_04"
+  },
+  {
+   "d": "los",
+   "hl": false,
+   "s": 42.939,
+   "e": 43.119,
+   "scene": 5,
+   "chunk": "s05_04"
+  },
+  {
+   "d": "climas",
+   "hl": true,
+   "s": 43.119,
+   "e": 43.619,
+   "scene": 5,
+   "chunk": "s05_04"
+  },
+  {
+   "d": "y",
+   "hl": false,
+   "s": 43.619,
+   "e": 43.719,
+   "scene": 5,
+   "chunk": "s05_04"
+  },
+  {
+   "d": "las",
+   "hl": false,
+   "s": 43.719,
+   "e": 43.859,
+   "scene": 5,
+   "chunk": "s05_04"
+  },
+  {
+   "d": "estaciones.",
+   "hl": true,
+   "s": 43.859,
+   "e": 44.259,
+   "scene": 5,
+   "chunk": "s05_04"
+  },
+  {
+   "d": "Y",
+   "hl": false,
+   "s": 44.922,
+   "e": 45.062,
+   "scene": 6,
+   "chunk": "s06_00"
+  },
+  {
+   "d": "adiós",
+   "hl": false,
+   "s": 45.062,
+   "e": 45.462,
+   "scene": 6,
+   "chunk": "s06_00"
+  },
+  {
+   "d": "a",
+   "hl": false,
+   "s": 45.462,
+   "e": 45.602,
+   "scene": 6,
+   "chunk": "s06_00"
+  },
+  {
+   "d": "los",
+   "hl": false,
+   "s": 45.602,
+   "e": 45.702,
+   "scene": 6,
+   "chunk": "s06_00"
+  },
+  {
+   "d": "eclipses",
+   "hl": true,
+   "s": 45.702,
+   "e": 46.182,
+   "scene": 6,
+   "chunk": "s06_00"
+  },
+  {
+   "d": "de",
+   "hl": true,
+   "s": 46.182,
+   "e": 46.282,
+   "scene": 6,
+   "chunk": "s06_00"
+  },
+  {
+   "d": "Sol.",
+   "hl": true,
+   "s": 46.282,
+   "e": 46.442,
+   "scene": 6,
+   "chunk": "s06_00"
+  },
+  {
+   "d": "No",
+   "hl": false,
+   "s": 47.105,
+   "e": 47.245,
+   "scene": 7,
+   "chunk": "s07_00"
+  },
+  {
+   "d": "sería",
+   "hl": false,
+   "s": 47.245,
+   "e": 47.445,
+   "scene": 7,
+   "chunk": "s07_00"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 47.445,
+   "e": 47.605,
+   "scene": 7,
+   "chunk": "s07_00"
+  },
+  {
+   "d": "fin",
+   "hl": false,
+   "s": 47.605,
+   "e": 47.685,
+   "scene": 7,
+   "chunk": "s07_00"
+  },
+  {
+   "d": "del",
+   "hl": false,
+   "s": 47.685,
+   "e": 47.805,
+   "scene": 7,
+   "chunk": "s07_00"
+  },
+  {
+   "d": "mundo",
+   "hl": false,
+   "s": 47.805,
+   "e": 47.945,
+   "scene": 7,
+   "chunk": "s07_00"
+  },
+  {
+   "d": "esta",
+   "hl": false,
+   "s": 47.945,
+   "e": 48.125,
+   "scene": 7,
+   "chunk": "s07_00"
+  },
+  {
+   "d": "noche…",
+   "hl": false,
+   "s": 48.125,
+   "e": 48.345,
+   "scene": 7,
+   "chunk": "s07_00"
+  },
+  {
+   "d": "pero",
+   "hl": false,
+   "s": 49.413,
+   "e": 49.533,
+   "scene": 7,
+   "chunk": "s07_01"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 49.533,
+   "e": 49.633,
+   "scene": 7,
+   "chunk": "s07_01"
+  },
+  {
+   "d": "Tierra",
+   "hl": false,
+   "s": 49.633,
+   "e": 49.853,
+   "scene": 7,
+   "chunk": "s07_01"
+  },
+  {
+   "d": "cambiaría",
+   "hl": false,
+   "s": 49.853,
+   "e": 50.213,
+   "scene": 7,
+   "chunk": "s07_01"
+  },
+  {
+   "d": "para",
+   "hl": true,
+   "s": 50.213,
+   "e": 50.313,
+   "scene": 7,
+   "chunk": "s07_01"
+  },
+  {
+   "d": "siempre.",
+   "hl": true,
+   "s": 50.313,
+   "e": 50.553,
+   "scene": 7,
+   "chunk": "s07_01"
+  },
+  {
+   "d": "Sígueme",
+   "hl": false,
+   "s": 51.054,
+   "e": 51.394,
+   "scene": 7,
+   "chunk": "s07_02"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 51.394,
+   "e": 51.494,
+   "scene": 7,
+   "chunk": "s07_02"
+  },
+  {
+   "d": "Mente",
+   "hl": true,
+   "s": 51.494,
+   "e": 51.634,
+   "scene": 7,
+   "chunk": "s07_02"
+  },
+  {
+   "d": "Curiosa",
+   "hl": true,
+   "s": 51.634,
+   "e": 51.934,
+   "scene": 7,
+   "chunk": "s07_02"
+  },
+  {
+   "d": "para",
+   "hl": false,
+   "s": 51.934,
+   "e": 52.094,
+   "scene": 7,
+   "chunk": "s07_02"
+  },
+  {
+   "d": "más.",
+   "hl": false,
+   "s": 52.094,
+   "e": 52.254,
+   "scene": 7,
+   "chunk": "s07_02"
+  }
+ ]
+}

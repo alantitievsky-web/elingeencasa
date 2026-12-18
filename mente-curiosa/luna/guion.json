@@ -1,0 +1,151 @@
+{
+ "_formato": "{pantalla|hablado}; *palabra* = resaltada; pausa en segundos tras el trozo.",
+ "escenas": [
+  {
+   "id": 1,
+   "nombre": "gancho",
+   "trozos": [
+    {
+     "t": "Imagina que esta noche miras al cielo…",
+     "pausa": 0.35
+    },
+    {
+     "t": "y la *Luna* ya *no* *está.*",
+     "pausa": 0.5
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nombre": "lo primero",
+   "trozos": [
+    {
+     "t": "Tardarías {*1.3*|uno punto tres} *segundos* en notarlo:",
+     "pausa": 0.15
+    },
+    {
+     "t": "es lo que tarda su *luz* en llegar a la Tierra.",
+     "pausa": 0.3
+    },
+    {
+     "t": "Y las noches serían mucho más *oscuras:*",
+     "pausa": 0.1
+    },
+    {
+     "t": "la luna llena ilumina *cientos* *de* *veces* más",
+     "pausa": 0.0
+    },
+    {
+     "t": "que solo las *estrellas.*",
+     "pausa": 0.4
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nombre": "mareas",
+   "trozos": [
+    {
+     "t": "La Luna es la principal causa de las *mareas.*",
+     "pausa": 0.2
+    },
+    {
+     "t": "Sin ella, solo quedaría el efecto del *Sol,*",
+     "pausa": 0.1
+    },
+    {
+     "t": "y las mareas serían de aproximadamente *un* *tercio*",
+     "pausa": 0.0
+    },
+    {
+     "t": "de su tamaño actual.",
+     "pausa": 0.4
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nombre": "la vida",
+   "trozos": [
+    {
+     "t": "Muchos animales dependen del *ciclo* *lunar:*",
+     "pausa": 0.15
+    },
+    {
+     "t": "varios *corales* sincronizan su reproducción",
+     "pausa": 0.0
+    },
+    {
+     "t": "con la *luna* *llena,*",
+     "pausa": 0.15
+    },
+    {
+     "t": "y las crías de *tortuga* *marina*",
+     "pausa": 0.0
+    },
+    {
+     "t": "usan la claridad del horizonte sobre el mar",
+     "pausa": 0.0
+    },
+    {
+     "t": "para *orientarse.*",
+     "pausa": 0.4
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nombre": "el eje",
+   "trozos": [
+    {
+     "t": "A largo plazo, el *mayor* *problema:*",
+     "pausa": 0.15
+    },
+    {
+     "t": "la Luna *estabiliza* la inclinación del eje terrestre.",
+     "pausa": 0.2
+    },
+    {
+     "t": "Sin ella, en *millones* *de* *años*",
+     "pausa": 0.0
+    },
+    {
+     "t": "esa inclinación podría variar *mucho* *más,*",
+     "pausa": 0.1
+    },
+    {
+     "t": "y con ella los *climas* y las *estaciones.*",
+     "pausa": 0.4
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nombre": "eclipses",
+   "trozos": [
+    {
+     "t": "Y adiós a los *eclipses* *de* *Sol.*",
+     "pausa": 0.45
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "nombre": "cierre",
+   "trozos": [
+    {
+     "t": "No sería el fin del mundo esta noche…",
+     "pausa": 0.15
+    },
+    {
+     "t": "pero la Tierra cambiaría *para* *siempre.*",
+     "pausa": 0.3
+    },
+    {
+     "t": "Sígueme en *Mente* *Curiosa* para más.",
+     "pausa": 0.8
+    }
+   ]
+  }
+ ]
+}
