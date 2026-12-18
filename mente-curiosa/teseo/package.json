@@ -1,8 +1,8 @@
 {
-  "name": "mente-curiosa-luna",
+  "name": "mente-curiosa-teseo",
   "private": true,
   "scripts": {
-    "render": "remotion render src/index.ts Luna luna_desaparece.mp4"
+    "render": "remotion render src/index.ts Teseo teseo_barco.mp4"
   },
   "dependencies": {
     "@remotion/bundler": "^4.0.550",

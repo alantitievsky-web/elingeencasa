@@ -1,0 +1,21 @@
+CAPTION (TikTok)
+----------------
+La persona que empezó este video… ya no es la misma que lo va a terminar. 🚢
+
+Mientras lo veías, tu cuerpo reemplazó millones de células. Como el barco de Teseo, al que le cambiaron tabla por tabla… ¿sigues siendo el mismo?
+
+Dime en los comentarios: ¿barco original o barco nuevo? 👇
+
+HASHTAGS (5)
+------------
+#MenteCuriosa #BarcoDeTeseo #Filosofia #Ciencia #SabiasQue
+
+
+NOTAS DE PUBLICACIÓN
+--------------------
+- Portada: teseo_portada.jpg (súbela como "Cover"). El texto queda dentro del recorte 3:4
+  de la cuadrícula del perfil y lejos del borde derecho.
+- Subtítulos: el video ya los trae quemados; teseo_barco.srt sirve para accesibilidad o para
+  YouTube Shorts / Reels.
+- Música: el MP4 trae música original. Si prefieres un sonido de TikTok, usa
+  audio_sin_musica.m4a (voz + efectos) y baja la canción al 10–15 %.

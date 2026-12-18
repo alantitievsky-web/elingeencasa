@@ -74,7 +74,7 @@ def analyze(model, a, tr):
     isnum = [any(c.isdigit() for c in toks[ti]["display"]) for ti, _ in spoken]
     a16 = sg.resample_poly(a, 16000, SR).astype("float32")
     segs, _ = model.transcribe(a16, language="es", word_timestamps=True,
-                               initial_prompt="Luna, mareas, corales, tortuga marina, eclipses, Mente Curiosa.")
+                               initial_prompt="Plutarco, Teseo, atenienses, neuronas, Mente Curiosa.")
     W = [w for s in segs for w in (s.words or [])]
     heard = " ".join(w.word.strip() for w in W)
     sm = difflib.SequenceMatcher(None, [norm(w) for _, w in spoken], [norm(w.word) for w in W], autojunk=False)

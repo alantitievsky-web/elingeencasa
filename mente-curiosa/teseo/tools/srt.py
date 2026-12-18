@@ -39,5 +39,5 @@ for n, pg in enumerate(pages):
     nxt = pages[n + 1][0]["s"] - 0.06 if n + 1 < len(pages) else e + 0.8
     e = min(nxt, e + 0.6)
     out.append(f"{n + 1}\n{ts(s)} --> {ts(e)}\n{' '.join(x['d'] for x in pg)}\n")
-(ROOT / "luna_desaparece.srt").write_text("\n".join(out), encoding="utf-8")
+(ROOT / "teseo_barco.srt").write_text("\n".join(out), encoding="utf-8")
 print(len(pages), "subtítulos")

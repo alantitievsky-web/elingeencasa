@@ -5,7 +5,7 @@ from common import norm
 from faster_whisper import WhisperModel
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 d = tempfile.mkdtemp()
-subprocess.run(["ffmpeg", "-v", "error", "-i", str(ROOT / "luna_desaparece.mp4"), "-ac", "1", "-ar", "16000", f"{d}/a.wav"], check=True)
+subprocess.run(["ffmpeg", "-v", "error", "-i", str(ROOT / "teseo_barco.mp4"), "-ac", "1", "-ar", "16000", f"{d}/a.wav"], check=True)
 a, _ = sf.read(f"{d}/a.wav", dtype="float32")
 m = WhisperModel("small", device="cpu", compute_type="int8")
 segs, _ = m.transcribe(a, language="es", word_timestamps=True)

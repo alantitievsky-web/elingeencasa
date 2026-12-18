@@ -63,9 +63,9 @@ def env(n, a=0.01, r=0.3):
 
 # ---------------------------------------------------------------- MÚSICA (La menor, 112 BPM)
 music = np.zeros((N, 2))
-BPM = 112
+BPM = 100
 beat = 60 / BPM
-PROG = [[50, 62, 65, 69], [46, 58, 62, 65], [41, 53, 57, 60], [48, 55, 60, 64]]  # Dm Bb F C
+PROG = [[45, 57, 60, 64], [41, 53, 57, 60], [43, 55, 59, 62], [40, 52, 55, 59]]  # Am F G Em
 bar = beat * 4
 
 
@@ -103,7 +103,7 @@ k_bar, tt = 0, start_music
 while tt < TOTAL + 1:
     ch = PROG[k_bar % 4]
     sid = max([s["id"] for s in TL["scenes"] if s["start"] <= tt + 0.01] or [1])
-    intensity = {1: 0.9, 2: 0.8, 3: 0.75, 4: 0.8, 5: 1.0, 6: 0.85, 7: 0.9}[sid]
+    intensity = {1: 0.8, 2: 0.9, 3: 0.75, 4: 0.9, 5: 0.85, 6: 0.6, 7: 0.9}[sid]
     x = pad(ch, bar + 0.3) * 0.11
     place(music[:, 0], x, tt); place(music[:, 1], np.roll(x, 400), tt)
     for i in range(8):
@@ -119,10 +119,10 @@ while tt < TOTAL + 1:
         place(music[:, 0], h, b0 + beat / 2); place(music[:, 1], h, b0 + beat / 2)
     k_bar += 1; tt += bar
 
-# respiro tras "ya no está": la música cae un momento
-z0, z1 = W(1, "no") - 0.05, W(1, "está", edge="e") + 0.6
+# respiro tras "…ya no quedaba ninguna tabla original": la música baja hasta la pregunta
+z0, z1 = W(3, "original", edge="e") + 0.1, W(3, "barco", edge="e") + 0.3
 g = np.ones(N); i0, i1 = int(z0 * SR), int(z1 * SR)
-g[i0:i1] = 0.2; g = lp(g, 6)
+g[i0:i1] = 0.35; g = lp(g, 6)
 music *= g[:, None]
 
 # ---------------------------------------------------------------- EFECTOS
@@ -170,6 +170,12 @@ def boing():
     t = t_(0.45); f = 180 + 500 * (t / 0.45); return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 4) * 0.6
 
 
+def knock():
+    t = t_(0.25)
+    body = np.sin(2 * np.pi * np.cumsum(220 + 120 * np.exp(-t * 40)) / SR) * np.exp(-t * 28)
+    return body + bp(rng.uniform(-1, 1, len(t)), 600, 2500) * np.exp(-t * 50) * 0.5
+
+
 def ding():
     t = t_(1.6)
     return sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, d in [(1318, 3), (1975, 4), (2637, 6)]) * 0.3
@@ -191,32 +197,34 @@ def splash(d=1.0):
     t = t_(d); return lp(rng.uniform(-1, 1, len(t)), 1800) * np.exp(-t * 4) * (1 - np.exp(-t * 60))
 
 
-# gancho: golpe grave + brillo de luna desde el primer frame
+# gancho: golpe grave + brillo desde el primer frame
 add(boom(2.0, 35), 0.0, 0.8)
-add(shimmer(1.5), 0.0, 0.5)
-add(riser(0.6), W(1, "no") - 0.6, 0.45)
-add(whoosh(0.7, 3000, 300), W(1, "no") - 0.05, 0.6)
-add(boom(1.6, 45), W(1, "no"), 0.7)
+add(shimmer(1.5), 0.0, 0.45)
+add(riser(0.5), W(1, "ya") - 0.5, 0.35)
+add(thud(), W(1, "misma") - 0.05, 0.6)
 for s in TL["scenes"][1:]:
-    add(whoosh(), s["start"] - 0.25, 0.4, pan=0.3 + 0.4 * (s["id"] % 2))
-# 1.3 s de luz
-add(riser(1.3), W(2, "1.3") - 0.05, 0.35)
-add(blip(1760, 0.3), W(2, "1.3") + 1.25, 0.4)
-add(blip(440, 0.4), W(2, "cientos") - 0.05, 0.35)
-# mareas
-add(splash(1.2), W(3, "mareas") - 0.1, 0.5)
-add(whoosh(0.6, 2500, 400), W(3, "Sin") - 0.05, 0.4)
-add(splash(0.8), W(3, "tercio") - 0.1, 0.4)
-# vida
-add(shimmer(1.6), W(4, "llena") - 0.2, 0.5)
-add(blip(990, 0.25), W(4, "tortuga") - 0.05, 0.3)
-# eje
-add(thud(), W(5, "mayor") - 0.05, 0.6)
-add(whoosh(0.6, 2500, 400), W(5, "Sin") - 0.05, 0.4)
-add(riser(1.4), W(5, "millones") - 0.2, 0.4)
-# eclipses
-add(whoosh(0.8, 300, 3500), W(6, "eclipses") + 0.05, 0.5)
-add(shimmer(1.2), W(6, "eclipses") + 0.4, 0.4)
+    add(whoosh(), s["start"] - 0.25, 0.35, pan=0.3 + 0.4 * (s["id"] % 2))
+# contador de células
+tt = W(2, "reemplazó") - 0.2
+while tt < W(2, "células") + 0.2:
+    add(tick(2400), tt, 0.2); tt += 0.07
+add(blip(1320), W(2, "células") + 0.2, 0.35)
+# barco: crujidos de madera al cambiar tablas
+add(splash(1.2), W(3, "atenienses") - 0.2, 0.35)
+t0, t1 = W(3, "pudría") - 0.3, W(3, "original") + 0.1
+for i in range(11):
+    add(knock(), t0 + i / 11 * (t1 - t0 - 0.3), 0.45, pan=0.3 + 0.4 * (i % 2))
+add(blip(330, 0.5), W(3, "Seguía") - 0.1, 0.35)
+# tú eres ese barco
+add(shimmer(1.4), W(4, "barco") - 0.3, 0.45)
+add(blip(990, 0.25), W(4, "sangre") - 0.05, 0.3)
+add(blip(1180, 0.25), W(4, "intestino") - 0.05, 0.3)
+# neuronas
+add(riser(0.8), W(5, "conexiones") - 0.6, 0.35)
+add(shimmer(1.6), W(5, "reacomoda") - 0.2, 0.45)
+add(thud(), W(5, "incluso") - 0.05, 0.5)
+# identidad
+add(riser(1.0), W(6, "recuerdos") - 1.0, 0.3)
 # cierre
 add(ding(), W(7, "Sígueme") - 0.15, 0.55)
 

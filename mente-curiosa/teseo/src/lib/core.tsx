@@ -6,10 +6,10 @@ export const W = 1080;
 export const H = 1920;
 export const BG1 = '#070b22';
 export const BG2 = '#132057';
-export const YEL = '#62d6ff'; // acento principal (azul claro)
-export const YEL2 = '#2f8bff';
+export const YEL = '#f2b544'; // dorado (barco, madera, resaltados)
+export const YEL2 = '#c98a2b';
 export const WHITE = '#ffffff';
-export const BLUE = '#4cc9f0';
+export const BLUE = '#4ee6f0'; // cian (células, neuronas)
 export const LINE = '#9fb3ff';
 export const FONT = 'Montserrat';
 

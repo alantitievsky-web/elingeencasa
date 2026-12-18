@@ -5,7 +5,7 @@ import {FONT, TL, Word} from './lib/core';
 /* Zona segura: nada en los 150 px de arriba ni en los 250 px de abajo (y > 1670); margen derecho para los botones. */
 export const SUB_TOP = 1290;
 export const SUB_LEFT = 70;
-export const SUB_WIDTH = 840;
+export const SUB_WIDTH = 800; // deja libre el borde derecho (botones de TikTok)
 const HIDE_SCENES = new Set([1]); // en el gancho el texto gigante ya es el subtítulo
 
 type Page = {words: Word[]; start: number; end: number};
@@ -57,7 +57,7 @@ export const Subtitles: React.FC = () => {
                 fontSize,
                 lineHeight: 1.1,
                 textTransform: 'uppercase',
-                color: w.hl ? '#62d6ff' : '#ffffff',
+                color: w.hl ? '#f2b544' : '#ffffff',
                 opacity: shown ? 1 : 0,
                 display: 'inline-block',
                 transform: `translateY(${(1 - k) * 16}px) scale(${(0.7 + 0.3 * k) * (active ? 1.04 : 1)})`,

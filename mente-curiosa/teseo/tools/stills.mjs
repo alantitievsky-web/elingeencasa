@@ -6,7 +6,7 @@ import path from 'node:path';
 const [, , outDir, ...secs] = process.argv;
 const browserExecutable = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
 const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts')});
-const id = process.env.COMP || 'Luna';
+const id = process.env.COMP || 'Teseo';
 const composition = await selectComposition({serveUrl, id, browserExecutable});
 for (const s of secs) {
   const frame = Math.min(composition.durationInFrames - 1, Math.round(Number(s) * 30));
