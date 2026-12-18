@@ -1,0 +1,21 @@
+CAPTION (TikTok)
+----------------
+¿Y si esta noche miras al cielo… y la Luna ya no está? 🌕➡️🌑
+
+Noches mucho más oscuras, mareas de un tercio de su tamaño, corales y tortugas desorientados… y el eje de la Tierra sin quien lo estabilice. No sería el fin del mundo, pero la Tierra cambiaría para siempre. 🌍
+
+¿Qué otra pregunta loca quieres que resolvamos? Déjala en los comentarios 👇
+
+HASHTAGS (5)
+------------
+#MenteCuriosa #Luna #Ciencia #QuePasariaSi #Astronomia
+
+
+NOTAS DE PUBLICACIÓN
+--------------------
+- Portada: luna_portada.jpg (súbela como "Cover"). El texto queda dentro del recorte 3:4
+  que TikTok usa en la cuadrícula del perfil.
+- Subtítulos: el video ya los trae quemados. luna_desaparece.srt sirve para accesibilidad o
+  para reutilizarlo en YouTube Shorts / Reels.
+- Música: el MP4 trae música original. Si prefieres un sonido en tendencia de TikTok, usa
+  audio_sin_musica.m4a (voz + efectos) y baja la canción al 10–15 %.
