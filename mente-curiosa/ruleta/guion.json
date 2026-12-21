@@ -124,7 +124,7 @@
      "pausa": 0.35
     },
     {
-     "t": "¡*Casi!*",
+     "t": "*¡Casi!*",
      "pausa": 0.7
     },
     {
@@ -162,7 +162,7 @@
      "pausa": 0.5
     },
     {
-     "t": "¿*rojo* o *negro?*",
+     "t": "*¿rojo* o *negro?*",
      "pausa": 0.25
     }
    ]

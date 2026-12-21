@@ -182,8 +182,14 @@ def tick(f=2200):
     t = t_(0.04); return np.sin(2 * np.pi * f * t) * np.exp(-t * 120)
 
 
+def mixs(*xs):
+    n = max(len(x) for x in xs); o = np.zeros(n)
+    for x in xs: o[:len(x)] += x
+    return o
+
+
 def click():
-    t = t_(0.03); return bp(rng.uniform(-1, 1, len(t)), 2500, 9000) * np.exp(-t * 200)
+    t = t_(0.04); return bp(rng.uniform(-1, 1, len(t)), 2500, 9000) * np.exp(-t * 200)
 
 
 def blip(f=880, d=0.18):
@@ -220,7 +226,7 @@ def bounces(d, n=6):
     tt = 0.0; gap = d * 0.32
     for k in range(n):
         i = int(tt * SR)
-        cl = (click() * 1.2 + tick(3000 + 400 * k) * 0.4) * (1 - k / (n + 1))
+        cl = mixs(click() * 1.2, tick(3000 + 400 * k) * 0.4) * (1 - k / (n + 1))
         x[i:i + len(cl)] += cl
         tt += gap; gap *= 0.62
     return x
@@ -257,7 +263,7 @@ def ratchet(d, f0=18, f1=18):
     x = np.zeros(int(d * SR) + SR); tt = 0.0
     while tt < d:
         f = f0 + (f1 - f0) * tt / d
-        i = int(tt * SR); cl = click() * 0.5 + tick(1400) * 0.2
+        i = int(tt * SR); cl = mixs(click() * 0.5, tick(1400) * 0.2)
         x[i:i + len(cl)] += cl; tt += 1 / max(f, 0.5)
     return x
 
@@ -349,7 +355,7 @@ if 4 in IDS:
     t0s = st - s0; fin = 8 * 40 + 1; start = t0s * 26 + 5
     for kk in range(int(np.ceil(start)), fin + 1):
         u = 1 - ((fin - kk) / (fin - start)) ** (1 / 3.2)
-        add(click() * 1.5 + tick(1200) * 0.4, st + u * (sl - st), 0.5, pan=0.7)
+        add(mixs(click() * 1.5, tick(1200) * 0.4), st + u * (sl - st), 0.5, pan=0.7)
     hearts(4, st, sl + 0.2, 70, 1.0)
     SIL.append((W(4, "Casi", edge="e") + 0.12, W(4, "Perdiste") - 0.02))
     add(buzz(0.6), W(4, "Perdiste") - 0.03, 0.6)

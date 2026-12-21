@@ -12,7 +12,7 @@ from faster_whisper import WhisperModel
 
 SR = 24000
 LEAD = 0.15          # silencio inicial
-TAIL = 1.6           # cola tras la última palabra
+TAIL = 0.5           # cola tras la última palabra
 TEMPO = float(next((a.split("=")[1] for a in sys.argv if a.startswith("--tempo=")), "1.0"))
 PAUSE = float(next((a.split("=")[1] for a in sys.argv if a.startswith("--pause=")), "1.0"))
 MAXGAP = 0.12

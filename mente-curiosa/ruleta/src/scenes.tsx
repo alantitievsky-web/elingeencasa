@@ -264,7 +264,7 @@ const S2: React.FC = () => {
           </Neon>
           <House x={540} y={1250} s={0.82} t={t} lights={0.4 + 0.6 * p(t, tQueda, 1)} />
           <g opacity={p(t, tQueda, 0.3)}>
-            <Neon x={860} y={1130} size={78} color={GREEN} s={1 + 0.3 * Math.exp(-Math.max(0, t - t27) * 6) * (t >= t27 ? 1 : 0)}>
+            <Neon x={800} y={1130} size={72} color={GREEN} s={1 + 0.3 * Math.exp(-Math.max(0, t - t27) * 6) * (t >= t27 ? 1 : 0)}>
               {`$${count(t, tQueda, t27 + 0.1, 0, 27, Easing.linear)}`}
             </Neon>
           </g>
@@ -444,7 +444,7 @@ const S4: React.FC = () => {
         </g>
       ) : null}
       {slow ? (
-        <text x={540} y={250} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={40} fill={BLUE} letterSpacing={10} opacity={0.6 + 0.4 * Math.sin(t * 6)}>
+        <text x={540} y={215} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={40} fill={BLUE} letterSpacing={10} opacity={0.6 + 0.4 * Math.sin(t * 6)}>
           ● CÁMARA LENTA
         </text>
       ) : null}

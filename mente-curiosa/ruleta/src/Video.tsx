@@ -55,7 +55,7 @@ export const Video: React.FC = () => {
           const Comp = SCENES[s.id];
           const from = Math.round(s.start * fps);
           return (
-            <Sequence key={s.id} from={from} durationInFrames={Math.round(s.end * fps) - from} layout="none">
+            <Sequence key={s.id} from={from} durationInFrames={s.id === TL.scenes[TL.scenes.length - 1].id ? Math.ceil(TL.total * fps) + 30 - from : Math.round(s.end * fps) - from} layout="none">
               <SceneProvider scene={s}>
                 <Comp />
               </SceneProvider>

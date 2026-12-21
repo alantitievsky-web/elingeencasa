@@ -12,7 +12,7 @@ const finder = (tl: HTL) => (txt: string, n = 0, edge: 's' | 'e' = 's') => {
   const m = tl.words.filter((x) => clean(x.d) === clean(txt));
   return m[Math.min(n, m.length - 1)][edge];
 };
-export const HOOK_LEN = {b: tlB.total + 0.15, c: tlC.total + 0.2};
+export const HOOK_LEN = {b: tlB.total - 0.3, c: tlC.total - 0.25};
 const firstMain = (txt: string) => TL.words.find((x) => clean(x.d) === clean(txt))!.s;
 /** Dónde retoma el video principal después de cada gancho. */
 export const RESUME = {b: () => firstMain('tres') - 0.12, c: () => 0};
