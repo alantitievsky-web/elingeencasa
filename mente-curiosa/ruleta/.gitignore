@@ -1,0 +1,9 @@
+node_modules/
+out/
+audio/
+public/mix.wav
+__pycache__/
+muestras/*.wav
+muestras/gancho/
+public/hook_*.wav
+public/mix_raw.wav

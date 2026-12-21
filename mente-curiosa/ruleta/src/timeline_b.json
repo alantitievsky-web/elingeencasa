@@ -1,0 +1,103 @@
+{
+ "fps": 30,
+ "total": 4.16,
+ "scenes": [
+  {
+   "id": 8,
+   "start": 0.0,
+   "voiceStart": 0.1,
+   "voiceEnd": 3.8099999999999996,
+   "end": 4.16
+  }
+ ],
+ "words": [
+  {
+   "d": "Te",
+   "hl": false,
+   "s": 0.1,
+   "e": 0.3,
+   "scene": 8,
+   "chunk": "s08_00"
+  },
+  {
+   "d": "voy",
+   "hl": false,
+   "s": 0.3,
+   "e": 0.555,
+   "scene": 8,
+   "chunk": "s08_00"
+  },
+  {
+   "d": "a",
+   "hl": false,
+   "s": 0.555,
+   "e": 0.7,
+   "scene": 8,
+   "chunk": "s08_00"
+  },
+  {
+   "d": "ganar",
+   "hl": true,
+   "s": 0.7,
+   "e": 1.065,
+   "scene": 8,
+   "chunk": "s08_00"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 1.065,
+   "e": 1.265,
+   "scene": 8,
+   "chunk": "s08_00"
+  },
+  {
+   "d": "cinco",
+   "hl": true,
+   "s": 1.265,
+   "e": 1.63,
+   "scene": 8,
+   "chunk": "s08_00"
+  },
+  {
+   "d": "segundos.",
+   "hl": true,
+   "s": 1.63,
+   "e": 2.215,
+   "scene": 8,
+   "chunk": "s08_00"
+  },
+  {
+   "d": "Elige:",
+   "hl": false,
+   "s": 2.515,
+   "e": 2.935,
+   "scene": 8,
+   "chunk": "s08_01"
+  },
+  {
+   "d": "rojo",
+   "hl": true,
+   "s": 2.935,
+   "e": 3.245,
+   "scene": 8,
+   "chunk": "s08_01"
+  },
+  {
+   "d": "o",
+   "hl": false,
+   "s": 3.245,
+   "e": 3.39,
+   "scene": 8,
+   "chunk": "s08_01"
+  },
+  {
+   "d": "negro.",
+   "hl": true,
+   "s": 3.39,
+   "e": 3.81,
+   "scene": 8,
+   "chunk": "s08_01"
+  }
+ ]
+}

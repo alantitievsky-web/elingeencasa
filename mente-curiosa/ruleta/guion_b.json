@@ -1,0 +1,19 @@
+{
+ "_formato": "{pantalla|hablado}; *palabra* = resaltada; pausa en segundos tras el trozo.",
+ "escenas": [
+  {
+   "id": 8,
+   "nombre": "gancho B",
+   "trozos": [
+    {
+     "t": "Te voy a *ganar* en {*cinco*|cinco} *segundos.*",
+     "pausa": 0.25
+    },
+    {
+     "t": "Elige: *rojo* o *negro.*",
+     "pausa": 0.3
+    }
+   ]
+  }
+ ]
+}

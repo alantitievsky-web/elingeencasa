@@ -1,0 +1,19 @@
+{
+ "_formato": "{pantalla|hablado}; *palabra* = resaltada; pausa en segundos tras el trozo.",
+ "escenas": [
+  {
+   "id": 9,
+   "nombre": "gancho C",
+   "trozos": [
+    {
+     "t": "Este número *verde*",
+     "pausa": 0.0
+    },
+    {
+     "t": "le da de comer a todo un *casino.*",
+     "pausa": 0.3
+    }
+   ]
+  }
+ ]
+}

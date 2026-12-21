@@ -1,0 +1,1091 @@
+{
+ "fps": 30,
+ "total": 60.425,
+ "scenes": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "voiceStart": 0.1,
+   "voiceEnd": 8.38,
+   "end": 8.73
+  },
+  {
+   "id": 2,
+   "start": 8.73,
+   "voiceStart": 8.83,
+   "voiceEnd": 21.779999999999994,
+   "end": 22.13
+  },
+  {
+   "id": 3,
+   "start": 22.13,
+   "voiceStart": 22.229999999999993,
+   "voiceEnd": 39.60500000000002,
+   "end": 40.055
+  },
+  {
+   "id": 4,
+   "start": 40.055,
+   "voiceStart": 40.155000000000015,
+   "voiceEnd": 52.28500000000007,
+   "end": 52.735
+  },
+  {
+   "id": 5,
+   "start": 52.735,
+   "voiceStart": 52.835000000000065,
+   "voiceEnd": 60.1250000000001,
+   "end": 60.425
+  }
+ ],
+ "words": [
+  {
+   "d": "Rojo",
+   "hl": true,
+   "s": 0.1,
+   "e": 0.41,
+   "scene": 1,
+   "chunk": "s01_00"
+  },
+  {
+   "d": "o",
+   "hl": false,
+   "s": 0.41,
+   "e": 0.555,
+   "scene": 1,
+   "chunk": "s01_00"
+  },
+  {
+   "d": "negro.",
+   "hl": true,
+   "s": 0.555,
+   "e": 0.975,
+   "scene": 1,
+   "chunk": "s01_00"
+  },
+  {
+   "d": "Elige.",
+   "hl": true,
+   "s": 1.175,
+   "e": 1.595,
+   "scene": 1,
+   "chunk": "s01_01"
+  },
+  {
+   "d": "Tres…",
+   "hl": true,
+   "s": 1.945,
+   "e": 2.31,
+   "scene": 1,
+   "chunk": "s01_02"
+  },
+  {
+   "d": "dos…",
+   "hl": true,
+   "s": 2.66,
+   "e": 2.97,
+   "scene": 1,
+   "chunk": "s01_03"
+  },
+  {
+   "d": "uno…",
+   "hl": true,
+   "s": 3.32,
+   "e": 3.63,
+   "scene": 1,
+   "chunk": "s01_04"
+  },
+  {
+   "d": "Cayó",
+   "hl": false,
+   "s": 4.38,
+   "e": 4.69,
+   "scene": 1,
+   "chunk": "s01_05"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 4.69,
+   "e": 4.89,
+   "scene": 1,
+   "chunk": "s01_05"
+  },
+  {
+   "d": "cero.",
+   "hl": true,
+   "s": 4.89,
+   "e": 5.255,
+   "scene": 1,
+   "chunk": "s01_05"
+  },
+  {
+   "d": "Perdiste,",
+   "hl": true,
+   "s": 5.605,
+   "e": 6.19,
+   "scene": 1,
+   "chunk": "s01_06"
+  },
+  {
+   "d": "hayas",
+   "hl": false,
+   "s": 6.19,
+   "e": 6.555,
+   "scene": 1,
+   "chunk": "s01_06"
+  },
+  {
+   "d": "elegido",
+   "hl": false,
+   "s": 6.555,
+   "e": 7.03,
+   "scene": 1,
+   "chunk": "s01_06"
+  },
+  {
+   "d": "lo",
+   "hl": false,
+   "s": 7.03,
+   "e": 7.23,
+   "scene": 1,
+   "chunk": "s01_06"
+  },
+  {
+   "d": "que",
+   "hl": false,
+   "s": 7.23,
+   "e": 7.485,
+   "scene": 1,
+   "chunk": "s01_06"
+  },
+  {
+   "d": "hayas",
+   "hl": false,
+   "s": 7.485,
+   "e": 7.85,
+   "scene": 1,
+   "chunk": "s01_06"
+  },
+  {
+   "d": "elegido.",
+   "hl": false,
+   "s": 7.85,
+   "e": 8.38,
+   "scene": 1,
+   "chunk": "s01_06"
+  },
+  {
+   "d": "Y",
+   "hl": false,
+   "s": 8.83,
+   "e": 8.975,
+   "scene": 2,
+   "chunk": "s02_00"
+  },
+  {
+   "d": "no",
+   "hl": false,
+   "s": 8.975,
+   "e": 9.175,
+   "scene": 2,
+   "chunk": "s02_00"
+  },
+  {
+   "d": "fue",
+   "hl": false,
+   "s": 9.175,
+   "e": 9.43,
+   "scene": 2,
+   "chunk": "s02_00"
+  },
+  {
+   "d": "trampa.",
+   "hl": true,
+   "s": 9.43,
+   "e": 9.905,
+   "scene": 2,
+   "chunk": "s02_00"
+  },
+  {
+   "d": "Hay",
+   "hl": false,
+   "s": 10.155,
+   "e": 10.41,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "18",
+   "hl": true,
+   "s": 10.41,
+   "e": 10.995,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "rojos,",
+   "hl": false,
+   "s": 10.995,
+   "e": 11.415,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "18",
+   "hl": true,
+   "s": 11.415,
+   "e": 12.0,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "negros…",
+   "hl": false,
+   "s": 12.0,
+   "e": 12.475,
+   "scene": 2,
+   "chunk": "s02_01"
+  },
+  {
+   "d": "y",
+   "hl": false,
+   "s": 12.875,
+   "e": 13.02,
+   "scene": 2,
+   "chunk": "s02_02"
+  },
+  {
+   "d": "un",
+   "hl": false,
+   "s": 13.02,
+   "e": 13.22,
+   "scene": 2,
+   "chunk": "s02_02"
+  },
+  {
+   "d": "cero.",
+   "hl": true,
+   "s": 13.22,
+   "e": 13.585,
+   "scene": 2,
+   "chunk": "s02_02"
+  },
+  {
+   "d": "Esa",
+   "hl": false,
+   "s": 13.935,
+   "e": 14.19,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "casilla",
+   "hl": false,
+   "s": 14.19,
+   "e": 14.665,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "verde",
+   "hl": false,
+   "s": 14.665,
+   "e": 15.03,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "es",
+   "hl": false,
+   "s": 15.03,
+   "e": 15.23,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 15.23,
+   "e": 15.43,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "negocio.",
+   "hl": true,
+   "s": 15.43,
+   "e": 15.96,
+   "scene": 2,
+   "chunk": "s02_03"
+  },
+  {
+   "d": "Por",
+   "hl": false,
+   "s": 16.31,
+   "e": 16.565,
+   "scene": 2,
+   "chunk": "s02_04"
+  },
+  {
+   "d": "ella,",
+   "hl": false,
+   "s": 16.565,
+   "e": 16.93,
+   "scene": 2,
+   "chunk": "s02_04"
+  },
+  {
+   "d": "de",
+   "hl": false,
+   "s": 16.93,
+   "e": 17.13,
+   "scene": 2,
+   "chunk": "s02_04"
+  },
+  {
+   "d": "cada",
+   "hl": false,
+   "s": 17.13,
+   "e": 17.44,
+   "scene": 2,
+   "chunk": "s02_04"
+  },
+  {
+   "d": "1,000",
+   "hl": true,
+   "s": 17.44,
+   "e": 17.695,
+   "scene": 2,
+   "chunk": "s02_04"
+  },
+  {
+   "d": "pesos",
+   "hl": false,
+   "s": 17.695,
+   "e": 18.06,
+   "scene": 2,
+   "chunk": "s02_04"
+  },
+  {
+   "d": "apostados,",
+   "hl": false,
+   "s": 18.06,
+   "e": 18.7,
+   "scene": 2,
+   "chunk": "s02_04"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 18.75,
+   "e": 18.95,
+   "scene": 2,
+   "chunk": "s02_05"
+  },
+  {
+   "d": "casino",
+   "hl": false,
+   "s": 18.95,
+   "e": 19.37,
+   "scene": 2,
+   "chunk": "s02_05"
+  },
+  {
+   "d": "se",
+   "hl": false,
+   "s": 19.37,
+   "e": 19.57,
+   "scene": 2,
+   "chunk": "s02_05"
+  },
+  {
+   "d": "queda,",
+   "hl": false,
+   "s": 19.57,
+   "e": 19.99,
+   "scene": 2,
+   "chunk": "s02_05"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 19.99,
+   "e": 20.19,
+   "scene": 2,
+   "chunk": "s02_05"
+  },
+  {
+   "d": "promedio,",
+   "hl": false,
+   "s": 20.19,
+   "e": 20.775,
+   "scene": 2,
+   "chunk": "s02_05"
+  },
+  {
+   "d": "con",
+   "hl": false,
+   "s": 20.775,
+   "e": 21.03,
+   "scene": 2,
+   "chunk": "s02_05"
+  },
+  {
+   "d": "27.",
+   "hl": true,
+   "s": 21.03,
+   "e": 21.78,
+   "scene": 2,
+   "chunk": "s02_05"
+  },
+  {
+   "d": "Va",
+   "hl": false,
+   "s": 22.23,
+   "e": 22.43,
+   "scene": 3,
+   "chunk": "s03_00"
+  },
+  {
+   "d": "otra.",
+   "hl": false,
+   "s": 22.43,
+   "e": 22.795,
+   "scene": 3,
+   "chunk": "s03_00"
+  },
+  {
+   "d": "Ha",
+   "hl": false,
+   "s": 23.045,
+   "e": 23.245,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "salido",
+   "hl": false,
+   "s": 23.245,
+   "e": 23.665,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "negro",
+   "hl": false,
+   "s": 23.665,
+   "e": 24.03,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "15",
+   "hl": true,
+   "s": 24.03,
+   "e": 24.45,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "veces",
+   "hl": false,
+   "s": 24.45,
+   "e": 24.815,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "seguidas.",
+   "hl": true,
+   "s": 24.815,
+   "e": 25.4,
+   "scene": 3,
+   "chunk": "s03_01"
+  },
+  {
+   "d": "¿Ahora",
+   "hl": false,
+   "s": 25.75,
+   "e": 26.17,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "sí",
+   "hl": false,
+   "s": 26.17,
+   "e": 26.37,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "le",
+   "hl": false,
+   "s": 26.37,
+   "e": 26.57,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "vas",
+   "hl": false,
+   "s": 26.57,
+   "e": 26.825,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "al",
+   "hl": false,
+   "s": 26.825,
+   "e": 27.025,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "rojo?",
+   "hl": true,
+   "s": 27.025,
+   "e": 27.39,
+   "scene": 3,
+   "chunk": "s03_02"
+  },
+  {
+   "d": "Eso",
+   "hl": false,
+   "s": 27.89,
+   "e": 28.145,
+   "scene": 3,
+   "chunk": "s03_03"
+  },
+  {
+   "d": "pensaron",
+   "hl": false,
+   "s": 28.145,
+   "e": 28.675,
+   "scene": 3,
+   "chunk": "s03_03"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 28.675,
+   "e": 28.875,
+   "scene": 3,
+   "chunk": "s03_03"
+  },
+  {
+   "d": "Montecarlo,",
+   "hl": true,
+   "s": 28.875,
+   "e": 29.57,
+   "scene": 3,
+   "chunk": "s03_03"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 29.57,
+   "e": 29.77,
+   "scene": 3,
+   "chunk": "s03_03"
+  },
+  {
+   "d": "1913.",
+   "hl": true,
+   "s": 29.77,
+   "e": 31.14,
+   "scene": 3,
+   "chunk": "s03_03"
+  },
+  {
+   "d": "Apostaron",
+   "hl": false,
+   "s": 31.49,
+   "e": 32.075,
+   "scene": 3,
+   "chunk": "s03_04"
+  },
+  {
+   "d": "fuerte",
+   "hl": false,
+   "s": 32.075,
+   "e": 32.495,
+   "scene": 3,
+   "chunk": "s03_04"
+  },
+  {
+   "d": "al",
+   "hl": false,
+   "s": 32.495,
+   "e": 32.695,
+   "scene": 3,
+   "chunk": "s03_04"
+  },
+  {
+   "d": "rojo…",
+   "hl": false,
+   "s": 32.695,
+   "e": 33.06,
+   "scene": 3,
+   "chunk": "s03_04"
+  },
+  {
+   "d": "y",
+   "hl": false,
+   "s": 33.81,
+   "e": 33.955,
+   "scene": 3,
+   "chunk": "s03_05"
+  },
+  {
+   "d": "siguió",
+   "hl": false,
+   "s": 33.955,
+   "e": 34.375,
+   "scene": 3,
+   "chunk": "s03_05"
+  },
+  {
+   "d": "saliendo",
+   "hl": false,
+   "s": 34.375,
+   "e": 34.905,
+   "scene": 3,
+   "chunk": "s03_05"
+  },
+  {
+   "d": "negro.",
+   "hl": true,
+   "s": 34.905,
+   "e": 35.325,
+   "scene": 3,
+   "chunk": "s03_05"
+  },
+  {
+   "d": "26",
+   "hl": true,
+   "s": 35.575,
+   "e": 36.215,
+   "scene": 3,
+   "chunk": "s03_06"
+  },
+  {
+   "d": "veces.",
+   "hl": true,
+   "s": 36.215,
+   "e": 36.635,
+   "scene": 3,
+   "chunk": "s03_06"
+  },
+  {
+   "d": "La",
+   "hl": false,
+   "s": 37.135,
+   "e": 37.335,
+   "scene": 3,
+   "chunk": "s03_07"
+  },
+  {
+   "d": "ruleta",
+   "hl": false,
+   "s": 37.335,
+   "e": 37.755,
+   "scene": 3,
+   "chunk": "s03_07"
+  },
+  {
+   "d": "no",
+   "hl": false,
+   "s": 37.755,
+   "e": 37.955,
+   "scene": 3,
+   "chunk": "s03_07"
+  },
+  {
+   "d": "tiene",
+   "hl": false,
+   "s": 37.955,
+   "e": 38.32,
+   "scene": 3,
+   "chunk": "s03_07"
+  },
+  {
+   "d": "memoria.",
+   "hl": true,
+   "s": 38.32,
+   "e": 38.85,
+   "scene": 3,
+   "chunk": "s03_07"
+  },
+  {
+   "d": "Tú",
+   "hl": true,
+   "s": 39.15,
+   "e": 39.35,
+   "scene": 3,
+   "chunk": "s03_08"
+  },
+  {
+   "d": "sí.",
+   "hl": true,
+   "s": 39.35,
+   "e": 39.605,
+   "scene": 3,
+   "chunk": "s03_08"
+  },
+  {
+   "d": "Y",
+   "hl": false,
+   "s": 40.155,
+   "e": 40.3,
+   "scene": 4,
+   "chunk": "s04_00"
+  },
+  {
+   "d": "ahora",
+   "hl": false,
+   "s": 40.3,
+   "e": 40.665,
+   "scene": 4,
+   "chunk": "s04_00"
+  },
+  {
+   "d": "lo",
+   "hl": false,
+   "s": 40.665,
+   "e": 40.865,
+   "scene": 4,
+   "chunk": "s04_00"
+  },
+  {
+   "d": "más",
+   "hl": false,
+   "s": 40.865,
+   "e": 41.12,
+   "scene": 4,
+   "chunk": "s04_00"
+  },
+  {
+   "d": "loco.",
+   "hl": true,
+   "s": 41.12,
+   "e": 41.485,
+   "scene": 4,
+   "chunk": "s04_00"
+  },
+  {
+   "d": "Siete…",
+   "hl": true,
+   "s": 41.835,
+   "e": 42.365,
+   "scene": 4,
+   "chunk": "s04_01"
+  },
+  {
+   "d": "siete…",
+   "hl": true,
+   "s": 42.665,
+   "e": 43.195,
+   "scene": 4,
+   "chunk": "s04_02"
+  },
+  {
+   "d": "¡Casi!",
+   "hl": false,
+   "s": 43.595,
+   "e": 44.015,
+   "scene": 4,
+   "chunk": "s04_03"
+  },
+  {
+   "d": "Perdiste.",
+   "hl": true,
+   "s": 44.765,
+   "e": 45.35,
+   "scene": 4,
+   "chunk": "s04_04"
+  },
+  {
+   "d": "Pero",
+   "hl": false,
+   "s": 45.7,
+   "e": 46.01,
+   "scene": 4,
+   "chunk": "s04_05"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 46.01,
+   "e": 46.21,
+   "scene": 4,
+   "chunk": "s04_05"
+  },
+  {
+   "d": "tu",
+   "hl": false,
+   "s": 46.21,
+   "e": 46.41,
+   "scene": 4,
+   "chunk": "s04_05"
+  },
+  {
+   "d": "cerebro",
+   "hl": true,
+   "s": 46.41,
+   "e": 46.885,
+   "scene": 4,
+   "chunk": "s04_05"
+  },
+  {
+   "d": "se",
+   "hl": false,
+   "s": 46.885,
+   "e": 47.085,
+   "scene": 4,
+   "chunk": "s04_05"
+  },
+  {
+   "d": "activan",
+   "hl": false,
+   "s": 47.085,
+   "e": 47.56,
+   "scene": 4,
+   "chunk": "s04_05"
+  },
+  {
+   "d": "zonas",
+   "hl": false,
+   "s": 47.56,
+   "e": 47.925,
+   "scene": 4,
+   "chunk": "s04_05"
+  },
+  {
+   "d": "que",
+   "hl": false,
+   "s": 47.975,
+   "e": 48.23,
+   "scene": 4,
+   "chunk": "s04_06"
+  },
+  {
+   "d": "también",
+   "hl": false,
+   "s": 48.23,
+   "e": 48.705,
+   "scene": 4,
+   "chunk": "s04_06"
+  },
+  {
+   "d": "responden",
+   "hl": false,
+   "s": 48.705,
+   "e": 49.29,
+   "scene": 4,
+   "chunk": "s04_06"
+  },
+  {
+   "d": "cuando",
+   "hl": false,
+   "s": 49.29,
+   "e": 49.71,
+   "scene": 4,
+   "chunk": "s04_06"
+  },
+  {
+   "d": "ganas.",
+   "hl": true,
+   "s": 49.71,
+   "e": 50.13,
+   "scene": 4,
+   "chunk": "s04_06"
+  },
+  {
+   "d": "Por",
+   "hl": false,
+   "s": 50.48,
+   "e": 50.735,
+   "scene": 4,
+   "chunk": "s04_07"
+  },
+  {
+   "d": "eso",
+   "hl": false,
+   "s": 50.735,
+   "e": 50.99,
+   "scene": 4,
+   "chunk": "s04_07"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 50.99,
+   "e": 51.19,
+   "scene": 4,
+   "chunk": "s04_07"
+  },
+  {
+   "d": "casi",
+   "hl": true,
+   "s": 51.19,
+   "e": 51.5,
+   "scene": 4,
+   "chunk": "s04_07"
+  },
+  {
+   "d": "te",
+   "hl": false,
+   "s": 51.5,
+   "e": 51.7,
+   "scene": 4,
+   "chunk": "s04_07"
+  },
+  {
+   "d": "engancha.",
+   "hl": true,
+   "s": 51.7,
+   "e": 52.285,
+   "scene": 4,
+   "chunk": "s04_07"
+  },
+  {
+   "d": "El",
+   "hl": false,
+   "s": 52.835,
+   "e": 53.035,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "casino",
+   "hl": false,
+   "s": 53.035,
+   "e": 53.455,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "no",
+   "hl": false,
+   "s": 53.455,
+   "e": 53.655,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "necesita",
+   "hl": false,
+   "s": 53.655,
+   "e": 54.185,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "que",
+   "hl": false,
+   "s": 54.185,
+   "e": 54.44,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "pierdas",
+   "hl": true,
+   "s": 54.44,
+   "e": 54.915,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "hoy.",
+   "hl": false,
+   "s": 54.915,
+   "e": 55.225,
+   "scene": 5,
+   "chunk": "s05_00"
+  },
+  {
+   "d": "Solo",
+   "hl": false,
+   "s": 55.475,
+   "e": 55.785,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "necesita",
+   "hl": false,
+   "s": 55.785,
+   "e": 56.315,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "que",
+   "hl": false,
+   "s": 56.315,
+   "e": 56.57,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "vuelvas",
+   "hl": true,
+   "s": 56.57,
+   "e": 57.045,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "a",
+   "hl": false,
+   "s": 57.045,
+   "e": 57.19,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "jugar.",
+   "hl": false,
+   "s": 57.19,
+   "e": 57.61,
+   "scene": 5,
+   "chunk": "s05_01"
+  },
+  {
+   "d": "Entonces…",
+   "hl": false,
+   "s": 58.06,
+   "e": 58.645,
+   "scene": 5,
+   "chunk": "s05_02"
+  },
+  {
+   "d": "¿rojo",
+   "hl": false,
+   "s": 59.195,
+   "e": 59.56,
+   "scene": 5,
+   "chunk": "s05_03"
+  },
+  {
+   "d": "o",
+   "hl": false,
+   "s": 59.56,
+   "e": 59.705,
+   "scene": 5,
+   "chunk": "s05_03"
+  },
+  {
+   "d": "negro?",
+   "hl": true,
+   "s": 59.705,
+   "e": 60.125,
+   "scene": 5,
+   "chunk": "s05_03"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "fps": 30,
+ "total": 3.69,
+ "scenes": [
+  {
+   "id": 9,
+   "start": 0.0,
+   "voiceStart": 0.1,
+   "voiceEnd": 3.3400000000000003,
+   "end": 3.69
+  }
+ ],
+ "words": [
+  {
+   "d": "Este",
+   "hl": false,
+   "s": 0.1,
+   "e": 0.41,
+   "scene": 9,
+   "chunk": "s09_00"
+  },
+  {
+   "d": "número",
+   "hl": false,
+   "s": 0.41,
+   "e": 0.83,
+   "scene": 9,
+   "chunk": "s09_00"
+  },
+  {
+   "d": "verde",
+   "hl": true,
+   "s": 0.83,
+   "e": 1.195,
+   "scene": 9,
+   "chunk": "s09_00"
+  },
+  {
+   "d": "le",
+   "hl": false,
+   "s": 1.245,
+   "e": 1.445,
+   "scene": 9,
+   "chunk": "s09_01"
+  },
+  {
+   "d": "da",
+   "hl": false,
+   "s": 1.445,
+   "e": 1.645,
+   "scene": 9,
+   "chunk": "s09_01"
+  },
+  {
+   "d": "de",
+   "hl": false,
+   "s": 1.645,
+   "e": 1.845,
+   "scene": 9,
+   "chunk": "s09_01"
+  },
+  {
+   "d": "comer",
+   "hl": false,
+   "s": 1.845,
+   "e": 2.21,
+   "scene": 9,
+   "chunk": "s09_01"
+  },
+  {
+   "d": "a",
+   "hl": false,
+   "s": 2.21,
+   "e": 2.355,
+   "scene": 9,
+   "chunk": "s09_01"
+  },
+  {
+   "d": "todo",
+   "hl": false,
+   "s": 2.355,
+   "e": 2.665,
+   "scene": 9,
+   "chunk": "s09_01"
+  },
+  {
+   "d": "un",
+   "hl": false,
+   "s": 2.665,
+   "e": 2.865,
+   "scene": 9,
+   "chunk": "s09_01"
+  },
+  {
+   "d": "casino.",
+   "hl": true,
+   "s": 2.865,
+   "e": 3.34,
+   "scene": 9,
+   "chunk": "s09_01"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "_formato": "{pantalla|hablado}; *palabra* = resaltada; pausa en segundos tras el trozo.",
+ "escenas": [
+  {
+   "id": 1,
+   "nombre": "gancho",
+   "trozos": [
+    {
+     "t": "*Rojo* o *negro.*",
+     "pausa": 0.15
+    },
+    {
+     "t": "*Elige.*",
+     "pausa": 0.3
+    },
+    {
+     "t": "*Tres…*",
+     "pausa": 0.3
+    },
+    {
+     "t": "*dos…*",
+     "pausa": 0.3
+    },
+    {
+     "t": "*uno…*",
+     "pausa": 0.7
+    },
+    {
+     "t": "Cayó en *cero.*",
+     "pausa": 0.3
+    },
+    {
+     "t": "*Perdiste,* hayas elegido lo que hayas elegido.",
+     "pausa": 0.4
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nombre": "el truco",
+   "trozos": [
+    {
+     "t": "Y no fue *trampa.*",
+     "pausa": 0.2
+    },
+    {
+     "t": "Hay {*18*|dieciocho} rojos, {*18*|dieciocho} negros…",
+     "pausa": 0.35
+    },
+    {
+     "t": "y un *cero.*",
+     "pausa": 0.3
+    },
+    {
+     "t": "Esa casilla verde es el *negocio.*",
+     "pausa": 0.3
+    },
+    {
+     "t": "Por ella, de cada {*1,000*|mil} pesos apostados,",
+     "pausa": 0.0
+    },
+    {
+     "t": "el casino se queda, en promedio, con {*27.*|veintisiete.}",
+     "pausa": 0.4
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nombre": "la trampa mental",
+   "trozos": [
+    {
+     "t": "Va otra.",
+     "pausa": 0.2
+    },
+    {
+     "t": "Ha salido negro {*15*|quince} veces *seguidas.*",
+     "pausa": 0.3
+    },
+    {
+     "t": "¿Ahora sí le vas al *rojo?*",
+     "pausa": 0.45
+    },
+    {
+     "t": "Eso pensaron en *Montecarlo,* en {*1913.*|mil novecientos trece.}",
+     "pausa": 0.3
+    },
+    {
+     "t": "Apostaron fuerte al rojo…",
+     "pausa": 0.7
+    },
+    {
+     "t": "y siguió saliendo *negro.*",
+     "pausa": 0.2
+    },
+    {
+     "t": "{*26*|Veintiséis} *veces.*",
+     "pausa": 0.45
+    },
+    {
+     "t": "La ruleta no tiene *memoria.*",
+     "pausa": 0.25
+    },
+    {
+     "t": "*Tú* *sí.*",
+     "pausa": 0.5
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nombre": "tu cerebro",
+   "trozos": [
+    {
+     "t": "Y ahora lo más *loco.*",
+     "pausa": 0.3
+    },
+    {
+     "t": "{*Siete…*|Siete...}",
+     "pausa": 0.25
+    },
+    {
+     "t": "{*siete…*|siete...}",
+     "pausa": 0.35
+    },
+    {
+     "t": "¡*Casi!*",
+     "pausa": 0.7
+    },
+    {
+     "t": "*Perdiste.*",
+     "pausa": 0.3
+    },
+    {
+     "t": "Pero en tu *cerebro* se activan zonas",
+     "pausa": 0.0
+    },
+    {
+     "t": "que también responden cuando *ganas.*",
+     "pausa": 0.3
+    },
+    {
+     "t": "Por eso el *casi* te *engancha.*",
+     "pausa": 0.5
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nombre": "cierre en bucle",
+   "trozos": [
+    {
+     "t": "El casino no necesita que *pierdas* hoy.",
+     "pausa": 0.2
+    },
+    {
+     "t": "Solo necesita que *vuelvas* a jugar.",
+     "pausa": 0.4
+    },
+    {
+     "t": "Entonces…",
+     "pausa": 0.5
+    },
+    {
+     "t": "¿*rojo* o *negro?*",
+     "pausa": 0.25
+    }
+   ]
+  }
+ ]
+}
