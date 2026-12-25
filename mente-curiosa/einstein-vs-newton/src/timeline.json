@@ -1,0 +1,2831 @@
+{
+ "fps": 30,
+ "total": 100.885,
+ "scenes": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "voiceStart": 0.15,
+   "voiceEnd": 5.689,
+   "end": 5.881
+  },
+  {
+   "id": 2,
+   "start": 5.881,
+   "voiceStart": 6.074,
+   "voiceEnd": 17.619,
+   "end": 17.787
+  },
+  {
+   "id": 3,
+   "start": 17.787,
+   "voiceStart": 17.956,
+   "voiceEnd": 34.271,
+   "end": 34.439
+  },
+  {
+   "id": 4,
+   "start": 34.439,
+   "voiceStart": 34.607,
+   "voiceEnd": 48.744,
+   "end": 48.912
+  },
+  {
+   "id": 5,
+   "start": 48.912,
+   "voiceStart": 49.081,
+   "voiceEnd": 60.711,
+   "end": 60.879
+  },
+  {
+   "id": 6,
+   "start": 60.879,
+   "voiceStart": 61.047,
+   "voiceEnd": 71.528,
+   "end": 71.696
+  },
+  {
+   "id": 7,
+   "start": 71.696,
+   "voiceStart": 71.865,
+   "voiceEnd": 84.929,
+   "end": 85.121
+  },
+  {
+   "id": 8,
+   "start": 85.121,
+   "voiceStart": 85.314,
+   "voiceEnd": 97.168,
+   "end": 97.336
+  },
+  {
+   "id": 9,
+   "start": 97.336,
+   "voiceStart": 97.505,
+   "voiceEnd": 100.098,
+   "end": 100.885
+  }
+ ],
+ "words": [
+  {
+   "d": "¡Newton",
+   "hl": true,
+   "s": 0.15,
+   "e": 0.51,
+   "scene": 1,
+   "chunk": "s01_00",
+   "who": "P"
+  },
+  {
+   "d": "contra",
+   "hl": false,
+   "s": 0.51,
+   "e": 0.93,
+   "scene": 1,
+   "chunk": "s01_00",
+   "who": "P"
+  },
+  {
+   "d": "Einstein!",
+   "hl": true,
+   "s": 0.93,
+   "e": 1.29,
+   "scene": 1,
+   "chunk": "s01_00",
+   "who": "P"
+  },
+  {
+   "d": "¿Quién",
+   "hl": false,
+   "s": 1.59,
+   "e": 1.81,
+   "scene": 1,
+   "chunk": "s01_00",
+   "who": "P"
+  },
+  {
+   "d": "fue",
+   "hl": false,
+   "s": 1.81,
+   "e": 1.93,
+   "scene": 1,
+   "chunk": "s01_00",
+   "who": "P"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 1.93,
+   "e": 2.05,
+   "scene": 1,
+   "chunk": "s01_00",
+   "who": "P"
+  },
+  {
+   "d": "mejor?",
+   "hl": true,
+   "s": 2.05,
+   "e": 2.29,
+   "scene": 1,
+   "chunk": "s01_00",
+   "who": "P"
+  },
+  {
+   "d": "Oye…",
+   "hl": false,
+   "s": 2.71,
+   "e": 3.069,
+   "scene": 1,
+   "chunk": "s01_01",
+   "who": "C"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 3.229,
+   "e": 3.329,
+   "scene": 1,
+   "chunk": "s01_01",
+   "who": "C"
+  },
+  {
+   "d": "de",
+   "hl": false,
+   "s": 3.329,
+   "e": 3.449,
+   "scene": 1,
+   "chunk": "s01_01",
+   "who": "C"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 3.449,
+   "e": 3.569,
+   "scene": 1,
+   "chunk": "s01_01",
+   "who": "C"
+  },
+  {
+   "d": "peluca",
+   "hl": true,
+   "s": 3.569,
+   "e": 4.009,
+   "scene": 1,
+   "chunk": "s01_01",
+   "who": "C"
+  },
+  {
+   "d": "se",
+   "hl": false,
+   "s": 4.009,
+   "e": 4.169,
+   "scene": 1,
+   "chunk": "s01_01",
+   "who": "C"
+  },
+  {
+   "d": "está",
+   "hl": false,
+   "s": 4.169,
+   "e": 4.389,
+   "scene": 1,
+   "chunk": "s01_01",
+   "who": "C"
+  },
+  {
+   "d": "picando",
+   "hl": false,
+   "s": 4.389,
+   "e": 4.829,
+   "scene": 1,
+   "chunk": "s01_01",
+   "who": "C"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 4.829,
+   "e": 4.949,
+   "scene": 1,
+   "chunk": "s01_01",
+   "who": "C"
+  },
+  {
+   "d": "ojo",
+   "hl": true,
+   "s": 4.949,
+   "e": 5.189,
+   "scene": 1,
+   "chunk": "s01_01",
+   "who": "C"
+  },
+  {
+   "d": "solo.",
+   "hl": false,
+   "s": 5.189,
+   "e": 5.469,
+   "scene": 1,
+   "chunk": "s01_01",
+   "who": "C"
+  },
+  {
+   "d": "Es",
+   "hl": false,
+   "s": 6.104,
+   "e": 6.273,
+   "scene": 2,
+   "chunk": "s02_00",
+   "who": "P"
+  },
+  {
+   "d": "real.",
+   "hl": true,
+   "s": 6.273,
+   "e": 6.697,
+   "scene": 2,
+   "chunk": "s02_00",
+   "who": "P"
+  },
+  {
+   "d": "Para",
+   "hl": false,
+   "s": 6.862,
+   "e": 7.062,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "estudiar",
+   "hl": false,
+   "s": 7.062,
+   "e": 7.382,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "los",
+   "hl": false,
+   "s": 7.382,
+   "e": 7.522,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "colores,",
+   "hl": true,
+   "s": 7.522,
+   "e": 7.962,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "Newton",
+   "hl": false,
+   "s": 8.202,
+   "e": 8.382,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "se",
+   "hl": false,
+   "s": 8.382,
+   "e": 8.622,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "metió",
+   "hl": false,
+   "s": 8.622,
+   "e": 8.922,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "una",
+   "hl": false,
+   "s": 8.922,
+   "e": 9.062,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "aguja",
+   "hl": true,
+   "s": 9.062,
+   "e": 9.402,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "gruesa",
+   "hl": false,
+   "s": 9.402,
+   "e": 9.802,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "entre",
+   "hl": false,
+   "s": 9.802,
+   "e": 9.982,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 9.982,
+   "e": 10.162,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "ojo",
+   "hl": true,
+   "s": 10.162,
+   "e": 10.382,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "y",
+   "hl": false,
+   "s": 10.382,
+   "e": 10.502,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 10.502,
+   "e": 10.622,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "hueso.",
+   "hl": true,
+   "s": 10.622,
+   "e": 10.962,
+   "scene": 2,
+   "chunk": "s02_01",
+   "who": "P"
+  },
+  {
+   "d": "¿Y",
+   "hl": false,
+   "s": 11.139,
+   "e": 11.299,
+   "scene": 2,
+   "chunk": "s02_02",
+   "who": "C"
+  },
+  {
+   "d": "qué",
+   "hl": false,
+   "s": 11.299,
+   "e": 11.479,
+   "scene": 2,
+   "chunk": "s02_02",
+   "who": "C"
+  },
+  {
+   "d": "descubrió?",
+   "hl": true,
+   "s": 11.479,
+   "e": 12.179,
+   "scene": 2,
+   "chunk": "s02_02",
+   "who": "C"
+  },
+  {
+   "d": "Que",
+   "hl": false,
+   "s": 12.59,
+   "e": 12.71,
+   "scene": 2,
+   "chunk": "s02_03",
+   "who": "P"
+  },
+  {
+   "d": "veía",
+   "hl": false,
+   "s": 12.71,
+   "e": 13.03,
+   "scene": 2,
+   "chunk": "s02_03",
+   "who": "P"
+  },
+  {
+   "d": "círculos",
+   "hl": true,
+   "s": 13.03,
+   "e": 13.49,
+   "scene": 2,
+   "chunk": "s02_03",
+   "who": "P"
+  },
+  {
+   "d": "de",
+   "hl": false,
+   "s": 13.49,
+   "e": 13.63,
+   "scene": 2,
+   "chunk": "s02_03",
+   "who": "P"
+  },
+  {
+   "d": "colores.",
+   "hl": true,
+   "s": 13.63,
+   "e": 13.99,
+   "scene": 2,
+   "chunk": "s02_03",
+   "who": "P"
+  },
+  {
+   "d": "No,",
+   "hl": false,
+   "s": 14.75,
+   "e": 15.006,
+   "scene": 2,
+   "chunk": "s02_04",
+   "who": "C"
+  },
+  {
+   "d": "pues",
+   "hl": false,
+   "s": 15.206,
+   "e": 15.366,
+   "scene": 2,
+   "chunk": "s02_04",
+   "who": "C"
+  },
+  {
+   "d": "sí.",
+   "hl": false,
+   "s": 15.366,
+   "e": 15.646,
+   "scene": 2,
+   "chunk": "s02_04",
+   "who": "C"
+  },
+  {
+   "d": "Niños,",
+   "hl": false,
+   "s": 16.004,
+   "e": 16.444,
+   "scene": 2,
+   "chunk": "s02_05",
+   "who": "C"
+  },
+  {
+   "d": "esto",
+   "hl": false,
+   "s": 16.644,
+   "e": 16.844,
+   "scene": 2,
+   "chunk": "s02_05",
+   "who": "C"
+  },
+  {
+   "d": "no",
+   "hl": true,
+   "s": 16.844,
+   "e": 17.044,
+   "scene": 2,
+   "chunk": "s02_05",
+   "who": "C"
+  },
+  {
+   "d": "se",
+   "hl": false,
+   "s": 17.044,
+   "e": 17.244,
+   "scene": 2,
+   "chunk": "s02_05",
+   "who": "C"
+  },
+  {
+   "d": "hace.",
+   "hl": true,
+   "s": 17.244,
+   "e": 17.464,
+   "scene": 2,
+   "chunk": "s02_05",
+   "who": "C"
+  },
+  {
+   "d": "En",
+   "hl": false,
+   "s": 17.956,
+   "e": 18.096,
+   "scene": 3,
+   "chunk": "s03_00",
+   "who": "P"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 18.096,
+   "e": 18.176,
+   "scene": 3,
+   "chunk": "s03_00",
+   "who": "P"
+  },
+  {
+   "d": "otra",
+   "hl": false,
+   "s": 18.176,
+   "e": 18.356,
+   "scene": 3,
+   "chunk": "s03_00",
+   "who": "P"
+  },
+  {
+   "d": "esquina,",
+   "hl": false,
+   "s": 18.356,
+   "e": 18.836,
+   "scene": 3,
+   "chunk": "s03_00",
+   "who": "P"
+  },
+  {
+   "d": "Einstein,",
+   "hl": true,
+   "s": 18.976,
+   "e": 19.256,
+   "scene": 3,
+   "chunk": "s03_00",
+   "who": "P"
+  },
+  {
+   "d": "sin",
+   "hl": false,
+   "s": 19.576,
+   "e": 19.676,
+   "scene": 3,
+   "chunk": "s03_00",
+   "who": "P"
+  },
+  {
+   "d": "calcetines:",
+   "hl": true,
+   "s": 19.676,
+   "e": 20.536,
+   "scene": 3,
+   "chunk": "s03_00",
+   "who": "P"
+  },
+  {
+   "d": "los",
+   "hl": false,
+   "s": 20.536,
+   "e": 20.636,
+   "scene": 3,
+   "chunk": "s03_00",
+   "who": "P"
+  },
+  {
+   "d": "odiaba.",
+   "hl": true,
+   "s": 20.636,
+   "e": 21.096,
+   "scene": 3,
+   "chunk": "s03_00",
+   "who": "P"
+  },
+  {
+   "d": "En",
+   "hl": false,
+   "s": 21.9,
+   "e": 22.041,
+   "scene": 3,
+   "chunk": "s03_01",
+   "who": "P"
+  },
+  {
+   "d": "1904,",
+   "hl": true,
+   "s": 22.041,
+   "e": 23.361,
+   "scene": 3,
+   "chunk": "s03_01",
+   "who": "P"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 23.361,
+   "e": 23.441,
+   "scene": 3,
+   "chunk": "s03_01",
+   "who": "P"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 23.441,
+   "e": 23.521,
+   "scene": 3,
+   "chunk": "s03_01",
+   "who": "P"
+  },
+  {
+   "d": "oficina",
+   "hl": false,
+   "s": 23.521,
+   "e": 23.881,
+   "scene": 3,
+   "chunk": "s03_01",
+   "who": "P"
+  },
+  {
+   "d": "de",
+   "hl": false,
+   "s": 23.881,
+   "e": 23.961,
+   "scene": 3,
+   "chunk": "s03_01",
+   "who": "P"
+  },
+  {
+   "d": "patentes,",
+   "hl": true,
+   "s": 23.961,
+   "e": 24.421,
+   "scene": 3,
+   "chunk": "s03_01",
+   "who": "P"
+  },
+  {
+   "d": "le",
+   "hl": false,
+   "s": 24.421,
+   "e": 24.741,
+   "scene": 3,
+   "chunk": "s03_01",
+   "who": "P"
+  },
+  {
+   "d": "negaron",
+   "hl": false,
+   "s": 24.741,
+   "e": 25.101,
+   "scene": 3,
+   "chunk": "s03_01",
+   "who": "P"
+  },
+  {
+   "d": "un",
+   "hl": false,
+   "s": 25.101,
+   "e": 25.221,
+   "scene": 3,
+   "chunk": "s03_01",
+   "who": "P"
+  },
+  {
+   "d": "ascenso.",
+   "hl": true,
+   "s": 25.221,
+   "e": 25.681,
+   "scene": 3,
+   "chunk": "s03_01",
+   "who": "P"
+  },
+  {
+   "d": "¿A",
+   "hl": false,
+   "s": 25.937,
+   "e": 26.017,
+   "scene": 3,
+   "chunk": "s03_02",
+   "who": "C"
+  },
+  {
+   "d": "Einstein?",
+   "hl": true,
+   "s": 25.987000000000002,
+   "e": 26.327,
+   "scene": 3,
+   "chunk": "s03_02",
+   "who": "C"
+  },
+  {
+   "d": "Le",
+   "hl": false,
+   "s": 26.943,
+   "e": 27.043,
+   "scene": 3,
+   "chunk": "s03_03",
+   "who": "P"
+  },
+  {
+   "d": "faltaba",
+   "hl": false,
+   "s": 27.043,
+   "e": 27.443,
+   "scene": 3,
+   "chunk": "s03_03",
+   "who": "P"
+  },
+  {
+   "d": "dominar",
+   "hl": false,
+   "s": 27.443,
+   "e": 27.823,
+   "scene": 3,
+   "chunk": "s03_03",
+   "who": "P"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 27.823,
+   "e": 27.943,
+   "scene": 3,
+   "chunk": "s03_03",
+   "who": "P"
+  },
+  {
+   "d": "ingeniería",
+   "hl": true,
+   "s": 27.943,
+   "e": 28.363,
+   "scene": 3,
+   "chunk": "s03_03",
+   "who": "P"
+  },
+  {
+   "d": "mecánica.",
+   "hl": true,
+   "s": 28.363,
+   "e": 28.863,
+   "scene": 3,
+   "chunk": "s03_03",
+   "who": "P"
+  },
+  {
+   "d": "Al",
+   "hl": false,
+   "s": 29.126,
+   "e": 29.266,
+   "scene": 3,
+   "chunk": "s03_04",
+   "who": "P"
+  },
+  {
+   "d": "año",
+   "hl": false,
+   "s": 29.266,
+   "e": 29.446,
+   "scene": 3,
+   "chunk": "s03_04",
+   "who": "P"
+  },
+  {
+   "d": "siguiente,",
+   "hl": false,
+   "s": 29.446,
+   "e": 29.906,
+   "scene": 3,
+   "chunk": "s03_04",
+   "who": "P"
+  },
+  {
+   "d": "revolucionó",
+   "hl": true,
+   "s": 30.226,
+   "e": 30.786,
+   "scene": 3,
+   "chunk": "s03_04",
+   "who": "P"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 30.786,
+   "e": 30.886,
+   "scene": 3,
+   "chunk": "s03_04",
+   "who": "P"
+  },
+  {
+   "d": "física.",
+   "hl": true,
+   "s": 30.886,
+   "e": 31.106,
+   "scene": 3,
+   "chunk": "s03_04",
+   "who": "P"
+  },
+  {
+   "d": "Recursos",
+   "hl": true,
+   "s": 31.578,
+   "e": 32.298,
+   "scene": 3,
+   "chunk": "s03_05",
+   "who": "C"
+  },
+  {
+   "d": "Humanos,",
+   "hl": true,
+   "s": 32.298,
+   "e": 32.758,
+   "scene": 3,
+   "chunk": "s03_05",
+   "who": "C"
+  },
+  {
+   "d": "siempre",
+   "hl": false,
+   "s": 33.058,
+   "e": 33.418,
+   "scene": 3,
+   "chunk": "s03_05",
+   "who": "C"
+  },
+  {
+   "d": "atinándole.",
+   "hl": false,
+   "s": 33.418,
+   "e": 34.138,
+   "scene": 3,
+   "chunk": "s03_05",
+   "who": "C"
+  },
+  {
+   "d": "¡Round",
+   "hl": true,
+   "s": 34.637,
+   "e": 35.415,
+   "scene": 4,
+   "chunk": "s04_00",
+   "who": "P"
+  },
+  {
+   "d": "1!",
+   "hl": true,
+   "s": 35.415,
+   "e": 35.933,
+   "scene": 4,
+   "chunk": "s04_00",
+   "who": "P"
+  },
+  {
+   "d": "Newton",
+   "hl": false,
+   "s": 36.079,
+   "e": 36.319,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "explica",
+   "hl": false,
+   "s": 36.319,
+   "e": 36.859,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "con",
+   "hl": false,
+   "s": 36.859,
+   "e": 37.019,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "una",
+   "hl": false,
+   "s": 37.019,
+   "e": 37.179,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "sola",
+   "hl": false,
+   "s": 37.179,
+   "e": 37.379,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "ley",
+   "hl": true,
+   "s": 37.379,
+   "e": 37.679,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "por",
+   "hl": false,
+   "s": 37.679,
+   "e": 37.999,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "qué",
+   "hl": false,
+   "s": 37.999,
+   "e": 38.119,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "cae",
+   "hl": false,
+   "s": 38.119,
+   "e": 38.299,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "una",
+   "hl": false,
+   "s": 38.299,
+   "e": 38.419,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "manzana",
+   "hl": true,
+   "s": 38.419,
+   "e": 38.899,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "y",
+   "hl": false,
+   "s": 38.899,
+   "e": 39.079,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "por",
+   "hl": false,
+   "s": 39.079,
+   "e": 39.199,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "qué",
+   "hl": false,
+   "s": 39.199,
+   "e": 39.299,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 39.299,
+   "e": 39.399,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "Luna",
+   "hl": true,
+   "s": 39.399,
+   "e": 39.639,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "no",
+   "hl": false,
+   "s": 39.639,
+   "e": 39.739,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "se",
+   "hl": false,
+   "s": 39.739,
+   "e": 39.859,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "va.",
+   "hl": false,
+   "s": 39.859,
+   "e": 40.019,
+   "scene": 4,
+   "chunk": "s04_01",
+   "who": "P"
+  },
+  {
+   "d": "¡Qué",
+   "hl": false,
+   "s": 40.246,
+   "e": 40.386,
+   "scene": 4,
+   "chunk": "s04_02",
+   "who": "C"
+  },
+  {
+   "d": "golpazo!",
+   "hl": true,
+   "s": 40.386,
+   "e": 41.066,
+   "scene": 4,
+   "chunk": "s04_02",
+   "who": "C"
+  },
+  {
+   "d": "Sus",
+   "hl": false,
+   "s": 41.286,
+   "e": 41.386,
+   "scene": 4,
+   "chunk": "s04_02",
+   "who": "C"
+  },
+  {
+   "d": "alumnos,",
+   "hl": false,
+   "s": 41.386,
+   "e": 42.066,
+   "scene": 4,
+   "chunk": "s04_02",
+   "who": "C"
+  },
+  {
+   "d": "orgullosísimos.",
+   "hl": true,
+   "s": 42.066,
+   "e": 43.066,
+   "scene": 4,
+   "chunk": "s04_02",
+   "who": "C"
+  },
+  {
+   "d": "Casi",
+   "hl": false,
+   "s": 43.408,
+   "e": 43.648,
+   "scene": 4,
+   "chunk": "s04_03",
+   "who": "P"
+  },
+  {
+   "d": "no",
+   "hl": false,
+   "s": 43.648,
+   "e": 43.828,
+   "scene": 4,
+   "chunk": "s04_03",
+   "who": "P"
+  },
+  {
+   "d": "iban.",
+   "hl": true,
+   "s": 43.828,
+   "e": 44.308,
+   "scene": 4,
+   "chunk": "s04_03",
+   "who": "P"
+  },
+  {
+   "d": "A",
+   "hl": false,
+   "s": 44.308,
+   "e": 44.388,
+   "scene": 4,
+   "chunk": "s04_03",
+   "who": "P"
+  },
+  {
+   "d": "veces",
+   "hl": false,
+   "s": 44.328,
+   "e": 44.468,
+   "scene": 4,
+   "chunk": "s04_03",
+   "who": "P"
+  },
+  {
+   "d": "le",
+   "hl": false,
+   "s": 44.468,
+   "e": 44.648,
+   "scene": 4,
+   "chunk": "s04_03",
+   "who": "P"
+  },
+  {
+   "d": "daba",
+   "hl": false,
+   "s": 44.648,
+   "e": 44.828,
+   "scene": 4,
+   "chunk": "s04_03",
+   "who": "P"
+  },
+  {
+   "d": "clase",
+   "hl": false,
+   "s": 44.828,
+   "e": 45.088,
+   "scene": 4,
+   "chunk": "s04_03",
+   "who": "P"
+  },
+  {
+   "d": "a",
+   "hl": false,
+   "s": 45.088,
+   "e": 45.188,
+   "scene": 4,
+   "chunk": "s04_03",
+   "who": "P"
+  },
+  {
+   "d": "las",
+   "hl": false,
+   "s": 45.188,
+   "e": 45.268,
+   "scene": 4,
+   "chunk": "s04_03",
+   "who": "P"
+  },
+  {
+   "d": "paredes.",
+   "hl": true,
+   "s": 45.268,
+   "e": 45.768,
+   "scene": 4,
+   "chunk": "s04_03",
+   "who": "P"
+  },
+  {
+   "d": "Y",
+   "hl": false,
+   "s": 46.428,
+   "e": 46.568,
+   "scene": 4,
+   "chunk": "s04_04",
+   "who": "C"
+  },
+  {
+   "d": "aun",
+   "hl": false,
+   "s": 46.568,
+   "e": 46.788,
+   "scene": 4,
+   "chunk": "s04_04",
+   "who": "C"
+  },
+  {
+   "d": "así,",
+   "hl": false,
+   "s": 46.788,
+   "e": 47.228,
+   "scene": 4,
+   "chunk": "s04_04",
+   "who": "C"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 47.528,
+   "e": 47.648,
+   "scene": 4,
+   "chunk": "s04_04",
+   "who": "C"
+  },
+  {
+   "d": "pared",
+   "hl": false,
+   "s": 47.648,
+   "e": 48.048,
+   "scene": 4,
+   "chunk": "s04_04",
+   "who": "C"
+  },
+  {
+   "d": "reprobó.",
+   "hl": true,
+   "s": 48.048,
+   "e": 48.608,
+   "scene": 4,
+   "chunk": "s04_04",
+   "who": "C"
+  },
+  {
+   "d": "¡Round",
+   "hl": true,
+   "s": 49.111,
+   "e": 49.444,
+   "scene": 5,
+   "chunk": "s05_00",
+   "who": "P"
+  },
+  {
+   "d": "2!",
+   "hl": true,
+   "s": 49.444,
+   "e": 49.665,
+   "scene": 5,
+   "chunk": "s05_00",
+   "who": "P"
+  },
+  {
+   "d": "Mercurio",
+   "hl": true,
+   "s": 49.812,
+   "e": 50.292,
+   "scene": 5,
+   "chunk": "s05_01",
+   "who": "P"
+  },
+  {
+   "d": "no",
+   "hl": false,
+   "s": 50.292,
+   "e": 50.412,
+   "scene": 5,
+   "chunk": "s05_01",
+   "who": "P"
+  },
+  {
+   "d": "le",
+   "hl": false,
+   "s": 50.412,
+   "e": 50.532,
+   "scene": 5,
+   "chunk": "s05_01",
+   "who": "P"
+  },
+  {
+   "d": "cuadra",
+   "hl": true,
+   "s": 50.532,
+   "e": 50.892,
+   "scene": 5,
+   "chunk": "s05_01",
+   "who": "P"
+  },
+  {
+   "d": "a",
+   "hl": false,
+   "s": 50.892,
+   "e": 50.972,
+   "scene": 5,
+   "chunk": "s05_01",
+   "who": "P"
+  },
+  {
+   "d": "Newton.",
+   "hl": false,
+   "s": 50.912,
+   "e": 51.132,
+   "scene": 5,
+   "chunk": "s05_01",
+   "who": "P"
+  },
+  {
+   "d": "Para",
+   "hl": false,
+   "s": 51.523,
+   "e": 51.683,
+   "scene": 5,
+   "chunk": "s05_02",
+   "who": "P"
+  },
+  {
+   "d": "explicarlo,",
+   "hl": false,
+   "s": 51.683,
+   "e": 52.323,
+   "scene": 5,
+   "chunk": "s05_02",
+   "who": "P"
+  },
+  {
+   "d": "buscan",
+   "hl": false,
+   "s": 52.443,
+   "e": 52.763,
+   "scene": 5,
+   "chunk": "s05_02",
+   "who": "P"
+  },
+  {
+   "d": "otro",
+   "hl": false,
+   "s": 52.763,
+   "e": 52.923,
+   "scene": 5,
+   "chunk": "s05_02",
+   "who": "P"
+  },
+  {
+   "d": "planeta:",
+   "hl": true,
+   "s": 52.923,
+   "e": 53.323,
+   "scene": 5,
+   "chunk": "s05_02",
+   "who": "P"
+  },
+  {
+   "d": "Vulcano.",
+   "hl": true,
+   "s": 53.583,
+   "e": 54.023,
+   "scene": 5,
+   "chunk": "s05_02",
+   "who": "P"
+  },
+  {
+   "d": "¿Y",
+   "hl": false,
+   "s": 54.331,
+   "e": 54.491,
+   "scene": 5,
+   "chunk": "s05_03",
+   "who": "C"
+  },
+  {
+   "d": "lo",
+   "hl": false,
+   "s": 54.491,
+   "e": 54.611,
+   "scene": 5,
+   "chunk": "s05_03",
+   "who": "C"
+  },
+  {
+   "d": "encontraron?",
+   "hl": true,
+   "s": 54.611,
+   "e": 55.411,
+   "scene": 5,
+   "chunk": "s05_03",
+   "who": "C"
+  },
+  {
+   "d": "No",
+   "hl": false,
+   "s": 55.653,
+   "e": 55.793,
+   "scene": 5,
+   "chunk": "s05_04",
+   "who": "P"
+  },
+  {
+   "d": "existía.",
+   "hl": true,
+   "s": 55.793,
+   "e": 56.333,
+   "scene": 5,
+   "chunk": "s05_04",
+   "who": "P"
+  },
+  {
+   "d": "Le",
+   "hl": false,
+   "s": 56.62,
+   "e": 56.8,
+   "scene": 5,
+   "chunk": "s05_05",
+   "who": "C"
+  },
+  {
+   "d": "echaron",
+   "hl": false,
+   "s": 56.8,
+   "e": 57.16,
+   "scene": 5,
+   "chunk": "s05_05",
+   "who": "C"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 57.16,
+   "e": 57.32,
+   "scene": 5,
+   "chunk": "s05_05",
+   "who": "C"
+  },
+  {
+   "d": "culpa",
+   "hl": false,
+   "s": 57.32,
+   "e": 57.6,
+   "scene": 5,
+   "chunk": "s05_05",
+   "who": "C"
+  },
+  {
+   "d": "a",
+   "hl": false,
+   "s": 57.6,
+   "e": 57.96,
+   "scene": 5,
+   "chunk": "s05_05",
+   "who": "C"
+  },
+  {
+   "d": "un",
+   "hl": false,
+   "s": 57.96,
+   "e": 58.06,
+   "scene": 5,
+   "chunk": "s05_05",
+   "who": "C"
+  },
+  {
+   "d": "planeta",
+   "hl": false,
+   "s": 58.06,
+   "e": 58.38,
+   "scene": 5,
+   "chunk": "s05_05",
+   "who": "C"
+  },
+  {
+   "d": "imaginario.",
+   "hl": true,
+   "s": 58.38,
+   "e": 59.04,
+   "scene": 5,
+   "chunk": "s05_05",
+   "who": "C"
+  },
+  {
+   "d": "Como",
+   "hl": false,
+   "s": 59.39,
+   "e": 59.587,
+   "scene": 5,
+   "chunk": "s05_06",
+   "who": "C"
+  },
+  {
+   "d": "yo",
+   "hl": false,
+   "s": 59.587,
+   "e": 59.827,
+   "scene": 5,
+   "chunk": "s05_06",
+   "who": "C"
+  },
+  {
+   "d": "con",
+   "hl": false,
+   "s": 59.827,
+   "e": 60.047,
+   "scene": 5,
+   "chunk": "s05_06",
+   "who": "C"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 60.047,
+   "e": 60.207,
+   "scene": 5,
+   "chunk": "s05_06",
+   "who": "C"
+  },
+  {
+   "d": "tarea.",
+   "hl": true,
+   "s": 60.207,
+   "e": 60.507,
+   "scene": 5,
+   "chunk": "s05_06",
+   "who": "C"
+  },
+  {
+   "d": "Y",
+   "hl": false,
+   "s": 61.047,
+   "e": 61.207,
+   "scene": 6,
+   "chunk": "s06_00",
+   "who": "P"
+  },
+  {
+   "d": "entra",
+   "hl": false,
+   "s": 61.207,
+   "e": 61.427,
+   "scene": 6,
+   "chunk": "s06_00",
+   "who": "P"
+  },
+  {
+   "d": "Einstein:",
+   "hl": true,
+   "s": 61.427,
+   "e": 61.887,
+   "scene": 6,
+   "chunk": "s06_00",
+   "who": "P"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 62.227,
+   "e": 62.307,
+   "scene": 6,
+   "chunk": "s06_00",
+   "who": "P"
+  },
+  {
+   "d": "gravedad",
+   "hl": true,
+   "s": 62.307,
+   "e": 62.827,
+   "scene": 6,
+   "chunk": "s06_00",
+   "who": "P"
+  },
+  {
+   "d": "es",
+   "hl": false,
+   "s": 62.827,
+   "e": 63.047,
+   "scene": 6,
+   "chunk": "s06_00",
+   "who": "P"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 63.047,
+   "e": 63.167,
+   "scene": 6,
+   "chunk": "s06_00",
+   "who": "P"
+  },
+  {
+   "d": "espacio",
+   "hl": true,
+   "s": 63.167,
+   "e": 63.547,
+   "scene": 6,
+   "chunk": "s06_00",
+   "who": "P"
+  },
+  {
+   "d": "y",
+   "hl": false,
+   "s": 63.547,
+   "e": 63.807,
+   "scene": 6,
+   "chunk": "s06_00",
+   "who": "P"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 63.807,
+   "e": 63.887,
+   "scene": 6,
+   "chunk": "s06_00",
+   "who": "P"
+  },
+  {
+   "d": "tiempo…",
+   "hl": true,
+   "s": 63.887,
+   "e": 64.187,
+   "scene": 6,
+   "chunk": "s06_00",
+   "who": "P"
+  },
+  {
+   "d": "¡curvados!",
+   "hl": true,
+   "s": 64.933,
+   "e": 65.513,
+   "scene": 6,
+   "chunk": "s06_01",
+   "who": "P"
+  },
+  {
+   "d": "Hace",
+   "hl": false,
+   "s": 65.933,
+   "e": 66.133,
+   "scene": 6,
+   "chunk": "s06_02",
+   "who": "P"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 66.133,
+   "e": 66.253,
+   "scene": 6,
+   "chunk": "s06_02",
+   "who": "P"
+  },
+  {
+   "d": "cuenta…",
+   "hl": true,
+   "s": 66.253,
+   "e": 66.533,
+   "scene": 6,
+   "chunk": "s06_02",
+   "who": "P"
+  },
+  {
+   "d": "¡y",
+   "hl": false,
+   "s": 66.533,
+   "e": 66.873,
+   "scene": 6,
+   "chunk": "s06_02",
+   "who": "P"
+  },
+  {
+   "d": "Mercurio",
+   "hl": true,
+   "s": 66.873,
+   "e": 67.313,
+   "scene": 6,
+   "chunk": "s06_02",
+   "who": "P"
+  },
+  {
+   "d": "cuadra!",
+   "hl": true,
+   "s": 67.313,
+   "e": 67.693,
+   "scene": 6,
+   "chunk": "s06_02",
+   "who": "P"
+  },
+  {
+   "d": "¡Le",
+   "hl": false,
+   "s": 67.97,
+   "e": 68.073,
+   "scene": 6,
+   "chunk": "s06_03",
+   "who": "C"
+  },
+  {
+   "d": "dobló",
+   "hl": false,
+   "s": 68.073,
+   "e": 68.433,
+   "scene": 6,
+   "chunk": "s06_03",
+   "who": "C"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 68.433,
+   "e": 68.533,
+   "scene": 6,
+   "chunk": "s06_03",
+   "who": "C"
+  },
+  {
+   "d": "ring!",
+   "hl": true,
+   "s": 68.533,
+   "e": 68.753,
+   "scene": 6,
+   "chunk": "s06_03",
+   "who": "C"
+  },
+  {
+   "d": "¡Eso",
+   "hl": false,
+   "s": 68.973,
+   "e": 69.153,
+   "scene": 6,
+   "chunk": "s06_03",
+   "who": "C"
+  },
+  {
+   "d": "es",
+   "hl": false,
+   "s": 69.153,
+   "e": 69.373,
+   "scene": 6,
+   "chunk": "s06_03",
+   "who": "C"
+  },
+  {
+   "d": "trampa!",
+   "hl": true,
+   "s": 69.373,
+   "e": 69.793,
+   "scene": 6,
+   "chunk": "s06_03",
+   "who": "C"
+  },
+  {
+   "d": "Eso",
+   "hl": false,
+   "s": 70.089,
+   "e": 70.349,
+   "scene": 6,
+   "chunk": "s06_04",
+   "who": "P"
+  },
+  {
+   "d": "es",
+   "hl": false,
+   "s": 70.349,
+   "e": 70.509,
+   "scene": 6,
+   "chunk": "s06_04",
+   "who": "P"
+  },
+  {
+   "d": "relatividad",
+   "hl": true,
+   "s": 70.509,
+   "e": 70.989,
+   "scene": 6,
+   "chunk": "s06_04",
+   "who": "P"
+  },
+  {
+   "d": "general.",
+   "hl": true,
+   "s": 70.989,
+   "e": 71.229,
+   "scene": 6,
+   "chunk": "s06_04",
+   "who": "P"
+  },
+  {
+   "d": "Hablando",
+   "hl": false,
+   "s": 71.865,
+   "e": 72.165,
+   "scene": 7,
+   "chunk": "s07_00",
+   "who": "P"
+  },
+  {
+   "d": "de",
+   "hl": false,
+   "s": 72.165,
+   "e": 72.325,
+   "scene": 7,
+   "chunk": "s07_00",
+   "who": "P"
+  },
+  {
+   "d": "trampas:",
+   "hl": false,
+   "s": 72.325,
+   "e": 72.785,
+   "scene": 7,
+   "chunk": "s07_00",
+   "who": "P"
+  },
+  {
+   "d": "¡round",
+   "hl": true,
+   "s": 72.785,
+   "e": 73.393,
+   "scene": 7,
+   "chunk": "s07_00",
+   "who": "P"
+  },
+  {
+   "d": "3!",
+   "hl": true,
+   "s": 73.393,
+   "e": 73.9,
+   "scene": 7,
+   "chunk": "s07_00",
+   "who": "P"
+  },
+  {
+   "d": "Newton",
+   "hl": false,
+   "s": 74.047,
+   "e": 74.427,
+   "scene": 7,
+   "chunk": "s07_01",
+   "who": "P"
+  },
+  {
+   "d": "y",
+   "hl": false,
+   "s": 74.427,
+   "e": 74.727,
+   "scene": 7,
+   "chunk": "s07_01",
+   "who": "P"
+  },
+  {
+   "d": "Leibniz",
+   "hl": true,
+   "s": 74.727,
+   "e": 75.227,
+   "scene": 7,
+   "chunk": "s07_01",
+   "who": "P"
+  },
+  {
+   "d": "pelearon",
+   "hl": false,
+   "s": 75.227,
+   "e": 75.847,
+   "scene": 7,
+   "chunk": "s07_01",
+   "who": "P"
+  },
+  {
+   "d": "por",
+   "hl": false,
+   "s": 75.847,
+   "e": 75.967,
+   "scene": 7,
+   "chunk": "s07_01",
+   "who": "P"
+  },
+  {
+   "d": "quién",
+   "hl": false,
+   "s": 75.967,
+   "e": 76.207,
+   "scene": 7,
+   "chunk": "s07_01",
+   "who": "P"
+  },
+  {
+   "d": "inventó",
+   "hl": false,
+   "s": 76.207,
+   "e": 76.647,
+   "scene": 7,
+   "chunk": "s07_01",
+   "who": "P"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 76.647,
+   "e": 76.727,
+   "scene": 7,
+   "chunk": "s07_01",
+   "who": "P"
+  },
+  {
+   "d": "cálculo.",
+   "hl": true,
+   "s": 76.687,
+   "e": 77.127,
+   "scene": 7,
+   "chunk": "s07_01",
+   "who": "P"
+  },
+  {
+   "d": "Un",
+   "hl": false,
+   "s": 77.398,
+   "e": 77.538,
+   "scene": 7,
+   "chunk": "s07_02",
+   "who": "P"
+  },
+  {
+   "d": "comité",
+   "hl": true,
+   "s": 77.538,
+   "e": 77.878,
+   "scene": 7,
+   "chunk": "s07_02",
+   "who": "P"
+  },
+  {
+   "d": "le",
+   "hl": false,
+   "s": 77.878,
+   "e": 77.978,
+   "scene": 7,
+   "chunk": "s07_02",
+   "who": "P"
+  },
+  {
+   "d": "dio",
+   "hl": false,
+   "s": 77.978,
+   "e": 78.138,
+   "scene": 7,
+   "chunk": "s07_02",
+   "who": "P"
+  },
+  {
+   "d": "la",
+   "hl": false,
+   "s": 78.138,
+   "e": 78.258,
+   "scene": 7,
+   "chunk": "s07_02",
+   "who": "P"
+  },
+  {
+   "d": "razón",
+   "hl": false,
+   "s": 78.258,
+   "e": 78.578,
+   "scene": 7,
+   "chunk": "s07_02",
+   "who": "P"
+  },
+  {
+   "d": "a",
+   "hl": false,
+   "s": 78.578,
+   "e": 78.858,
+   "scene": 7,
+   "chunk": "s07_02",
+   "who": "P"
+  },
+  {
+   "d": "Newton.",
+   "hl": true,
+   "s": 78.858,
+   "e": 79.038,
+   "scene": 7,
+   "chunk": "s07_02",
+   "who": "P"
+  },
+  {
+   "d": "Pues",
+   "hl": false,
+   "s": 79.479,
+   "e": 79.639,
+   "scene": 7,
+   "chunk": "s07_03",
+   "who": "C"
+  },
+  {
+   "d": "ganó",
+   "hl": false,
+   "s": 79.639,
+   "e": 80.019,
+   "scene": 7,
+   "chunk": "s07_03",
+   "who": "C"
+  },
+  {
+   "d": "limpio.",
+   "hl": true,
+   "s": 80.019,
+   "e": 80.539,
+   "scene": 7,
+   "chunk": "s07_03",
+   "who": "C"
+  },
+  {
+   "d": "El",
+   "hl": false,
+   "s": 80.749,
+   "e": 80.889,
+   "scene": 7,
+   "chunk": "s07_04",
+   "who": "P"
+  },
+  {
+   "d": "informe",
+   "hl": true,
+   "s": 80.889,
+   "e": 81.329,
+   "scene": 7,
+   "chunk": "s07_04",
+   "who": "P"
+  },
+  {
+   "d": "lo",
+   "hl": false,
+   "s": 81.329,
+   "e": 81.449,
+   "scene": 7,
+   "chunk": "s07_04",
+   "who": "P"
+  },
+  {
+   "d": "escribió",
+   "hl": false,
+   "s": 81.449,
+   "e": 81.909,
+   "scene": 7,
+   "chunk": "s07_04",
+   "who": "P"
+  },
+  {
+   "d": "Newton.",
+   "hl": true,
+   "s": 81.909,
+   "e": 82.069,
+   "scene": 7,
+   "chunk": "s07_04",
+   "who": "P"
+  },
+  {
+   "d": "¡El",
+   "hl": false,
+   "s": 82.911,
+   "e": 83.071,
+   "scene": 7,
+   "chunk": "s07_05",
+   "who": "C"
+  },
+  {
+   "d": "árbitro",
+   "hl": true,
+   "s": 83.071,
+   "e": 83.551,
+   "scene": 7,
+   "chunk": "s07_05",
+   "who": "C"
+  },
+  {
+   "d": "es",
+   "hl": false,
+   "s": 83.551,
+   "e": 83.651,
+   "scene": 7,
+   "chunk": "s07_05",
+   "who": "C"
+  },
+  {
+   "d": "Newton",
+   "hl": true,
+   "s": 83.651,
+   "e": 83.911,
+   "scene": 7,
+   "chunk": "s07_05",
+   "who": "C"
+  },
+  {
+   "d": "con",
+   "hl": false,
+   "s": 83.911,
+   "e": 84.311,
+   "scene": 7,
+   "chunk": "s07_05",
+   "who": "C"
+  },
+  {
+   "d": "bigote!",
+   "hl": true,
+   "s": 84.311,
+   "e": 84.711,
+   "scene": 7,
+   "chunk": "s07_05",
+   "who": "C"
+  },
+  {
+   "d": "¿Entonces",
+   "hl": false,
+   "s": 85.36,
+   "e": 85.834,
+   "scene": 8,
+   "chunk": "s08_00",
+   "who": "C"
+  },
+  {
+   "d": "quién",
+   "hl": false,
+   "s": 86.094,
+   "e": 86.334,
+   "scene": 8,
+   "chunk": "s08_00",
+   "who": "C"
+  },
+  {
+   "d": "ganó?",
+   "hl": true,
+   "s": 86.334,
+   "e": 86.634,
+   "scene": 8,
+   "chunk": "s08_00",
+   "who": "C"
+  },
+  {
+   "d": "Einstein",
+   "hl": false,
+   "s": 86.875,
+   "e": 87.175,
+   "scene": 8,
+   "chunk": "s08_01",
+   "who": "P"
+  },
+  {
+   "d": "corrigió",
+   "hl": true,
+   "s": 87.175,
+   "e": 87.775,
+   "scene": 8,
+   "chunk": "s08_01",
+   "who": "P"
+  },
+  {
+   "d": "a",
+   "hl": false,
+   "s": 87.775,
+   "e": 87.855,
+   "scene": 8,
+   "chunk": "s08_01",
+   "who": "P"
+  },
+  {
+   "d": "Newton.",
+   "hl": false,
+   "s": 87.815,
+   "e": 88.055,
+   "scene": 8,
+   "chunk": "s08_01",
+   "who": "P"
+  },
+  {
+   "d": "Pero",
+   "hl": false,
+   "s": 88.865,
+   "e": 89.045,
+   "scene": 8,
+   "chunk": "s08_02",
+   "who": "P"
+  },
+  {
+   "d": "años",
+   "hl": false,
+   "s": 89.045,
+   "e": 89.245,
+   "scene": 8,
+   "chunk": "s08_02",
+   "who": "P"
+  },
+  {
+   "d": "después",
+   "hl": false,
+   "s": 89.245,
+   "e": 89.585,
+   "scene": 8,
+   "chunk": "s08_02",
+   "who": "P"
+  },
+  {
+   "d": "escribió:",
+   "hl": false,
+   "s": 89.585,
+   "e": 90.265,
+   "scene": 8,
+   "chunk": "s08_02",
+   "who": "P"
+  },
+  {
+   "d": "«Newton,",
+   "hl": true,
+   "s": 90.385,
+   "e": 90.625,
+   "scene": 8,
+   "chunk": "s08_02",
+   "who": "P"
+  },
+  {
+   "d": "perdóname».",
+   "hl": true,
+   "s": 90.885,
+   "e": 91.345,
+   "scene": 8,
+   "chunk": "s08_02",
+   "who": "P"
+  },
+  {
+   "d": "Sin",
+   "hl": false,
+   "s": 91.909,
+   "e": 92.149,
+   "scene": 8,
+   "chunk": "s08_03",
+   "who": "P"
+  },
+  {
+   "d": "él,",
+   "hl": false,
+   "s": 92.149,
+   "e": 92.349,
+   "scene": 8,
+   "chunk": "s08_03",
+   "who": "P"
+  },
+  {
+   "d": "no",
+   "hl": false,
+   "s": 92.489,
+   "e": 92.629,
+   "scene": 8,
+   "chunk": "s08_03",
+   "who": "P"
+  },
+  {
+   "d": "había",
+   "hl": false,
+   "s": 92.629,
+   "e": 92.769,
+   "scene": 8,
+   "chunk": "s08_03",
+   "who": "P"
+  },
+  {
+   "d": "pelea.",
+   "hl": true,
+   "s": 92.769,
+   "e": 93.169,
+   "scene": 8,
+   "chunk": "s08_03",
+   "who": "P"
+  },
+  {
+   "d": "No",
+   "hl": false,
+   "s": 93.419,
+   "e": 93.679,
+   "scene": 8,
+   "chunk": "s08_04",
+   "who": "C"
+  },
+  {
+   "d": "estoy",
+   "hl": false,
+   "s": 93.679,
+   "e": 94.019,
+   "scene": 8,
+   "chunk": "s08_04",
+   "who": "C"
+  },
+  {
+   "d": "llorando.",
+   "hl": true,
+   "s": 94.019,
+   "e": 94.599,
+   "scene": 8,
+   "chunk": "s08_04",
+   "who": "C"
+  },
+  {
+   "d": "Se",
+   "hl": false,
+   "s": 95.303,
+   "e": 95.463,
+   "scene": 8,
+   "chunk": "s08_05",
+   "who": "C"
+  },
+  {
+   "d": "me",
+   "hl": false,
+   "s": 95.463,
+   "e": 95.603,
+   "scene": 8,
+   "chunk": "s08_05",
+   "who": "C"
+  },
+  {
+   "d": "metió",
+   "hl": false,
+   "s": 95.603,
+   "e": 96.043,
+   "scene": 8,
+   "chunk": "s08_05",
+   "who": "C"
+  },
+  {
+   "d": "una",
+   "hl": false,
+   "s": 96.043,
+   "e": 96.223,
+   "scene": 8,
+   "chunk": "s08_05",
+   "who": "C"
+  },
+  {
+   "d": "aguja",
+   "hl": true,
+   "s": 96.223,
+   "e": 96.663,
+   "scene": 8,
+   "chunk": "s08_05",
+   "who": "C"
+  },
+  {
+   "d": "en",
+   "hl": false,
+   "s": 96.663,
+   "e": 96.763,
+   "scene": 8,
+   "chunk": "s08_05",
+   "who": "C"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 96.763,
+   "e": 96.883,
+   "scene": 8,
+   "chunk": "s08_05",
+   "who": "C"
+  },
+  {
+   "d": "ojo.",
+   "hl": true,
+   "s": 96.883,
+   "e": 97.083,
+   "scene": 8,
+   "chunk": "s08_05",
+   "who": "C"
+  },
+  {
+   "d": "¿Tú",
+   "hl": false,
+   "s": 97.505,
+   "e": 97.665,
+   "scene": 9,
+   "chunk": "s09_00",
+   "who": "P"
+  },
+  {
+   "d": "a",
+   "hl": false,
+   "s": 97.665,
+   "e": 97.78,
+   "scene": 9,
+   "chunk": "s09_00",
+   "who": "P"
+  },
+  {
+   "d": "quién",
+   "hl": false,
+   "s": 97.78,
+   "e": 98.069,
+   "scene": 9,
+   "chunk": "s09_00",
+   "who": "P"
+  },
+  {
+   "d": "le",
+   "hl": false,
+   "s": 98.069,
+   "e": 98.185,
+   "scene": 9,
+   "chunk": "s09_00",
+   "who": "P"
+  },
+  {
+   "d": "vas?",
+   "hl": true,
+   "s": 98.185,
+   "e": 98.416,
+   "scene": 9,
+   "chunk": "s09_00",
+   "who": "P"
+  },
+  {
+   "d": "¡Que",
+   "hl": false,
+   "s": 98.62,
+   "e": 98.723,
+   "scene": 9,
+   "chunk": "s09_01",
+   "who": "C"
+  },
+  {
+   "d": "no",
+   "hl": false,
+   "s": 98.723,
+   "e": 98.923,
+   "scene": 9,
+   "chunk": "s09_01",
+   "who": "C"
+  },
+  {
+   "d": "vote",
+   "hl": true,
+   "s": 98.923,
+   "e": 99.223,
+   "scene": 9,
+   "chunk": "s09_01",
+   "who": "C"
+  },
+  {
+   "d": "el",
+   "hl": false,
+   "s": 99.223,
+   "e": 99.403,
+   "scene": 9,
+   "chunk": "s09_01",
+   "who": "C"
+  },
+  {
+   "d": "árbitro!",
+   "hl": true,
+   "s": 99.403,
+   "e": 99.943,
+   "scene": 9,
+   "chunk": "s09_01",
+   "who": "C"
+  }
+ ],
+ "lines": [
+  {
+   "k": "s01_00",
+   "who": "P",
+   "s": 0.15,
+   "e": 2.553,
+   "scene": 1
+  },
+  {
+   "k": "s01_01",
+   "who": "C",
+   "s": 2.649,
+   "e": 5.689,
+   "scene": 1
+  },
+  {
+   "k": "s02_00",
+   "who": "P",
+   "s": 6.074,
+   "e": 6.747,
+   "scene": 2
+  },
+  {
+   "k": "s02_01",
+   "who": "P",
+   "s": 6.862,
+   "e": 11.043,
+   "scene": 2
+  },
+  {
+   "k": "s02_02",
+   "who": "C",
+   "s": 11.139,
+   "e": 12.513,
+   "scene": 2
+  },
+  {
+   "k": "s02_03",
+   "who": "P",
+   "s": 12.59,
+   "e": 14.186,
+   "scene": 2
+  },
+  {
+   "k": "s02_04",
+   "who": "C",
+   "s": 14.686,
+   "e": 15.859,
+   "scene": 2
+  },
+  {
+   "k": "s02_05",
+   "who": "C",
+   "s": 16.004,
+   "e": 17.619,
+   "scene": 2
+  },
+  {
+   "k": "s03_00",
+   "who": "P",
+   "s": 17.956,
+   "e": 21.429,
+   "scene": 3
+  },
+  {
+   "k": "s03_01",
+   "who": "P",
+   "s": 21.621,
+   "e": 25.811,
+   "scene": 3
+  },
+  {
+   "k": "s03_02",
+   "who": "C",
+   "s": 25.907,
+   "e": 26.847,
+   "scene": 3
+  },
+  {
+   "k": "s03_03",
+   "who": "P",
+   "s": 26.943,
+   "e": 28.982,
+   "scene": 3
+  },
+  {
+   "k": "s03_04",
+   "who": "P",
+   "s": 29.126,
+   "e": 31.434,
+   "scene": 3
+  },
+  {
+   "k": "s03_05",
+   "who": "C",
+   "s": 31.578,
+   "e": 34.271,
+   "scene": 3
+  },
+  {
+   "k": "s04_00",
+   "who": "P",
+   "s": 34.607,
+   "e": 35.983,
+   "scene": 4
+  },
+  {
+   "k": "s04_01",
+   "who": "P",
+   "s": 36.079,
+   "e": 40.15,
+   "scene": 4
+  },
+  {
+   "k": "s04_02",
+   "who": "C",
+   "s": 40.246,
+   "e": 43.312,
+   "scene": 4
+  },
+  {
+   "k": "s04_03",
+   "who": "P",
+   "s": 43.408,
+   "e": 45.928,
+   "scene": 4
+  },
+  {
+   "k": "s04_04",
+   "who": "C",
+   "s": 46.428,
+   "e": 48.744,
+   "scene": 4
+  },
+  {
+   "k": "s05_00",
+   "who": "P",
+   "s": 49.081,
+   "e": 49.715,
+   "scene": 5
+  },
+  {
+   "k": "s05_01",
+   "who": "P",
+   "s": 49.812,
+   "e": 51.408,
+   "scene": 5
+  },
+  {
+   "k": "s05_02",
+   "who": "P",
+   "s": 51.523,
+   "e": 54.235,
+   "scene": 5
+  },
+  {
+   "k": "s05_03",
+   "who": "C",
+   "s": 54.331,
+   "e": 55.576,
+   "scene": 5
+  },
+  {
+   "k": "s05_04",
+   "who": "P",
+   "s": 55.653,
+   "e": 56.505,
+   "scene": 5
+  },
+  {
+   "k": "s05_05",
+   "who": "C",
+   "s": 56.62,
+   "e": 59.192,
+   "scene": 5
+  },
+  {
+   "k": "s05_06",
+   "who": "C",
+   "s": 59.307,
+   "e": 60.711,
+   "scene": 5
+  },
+  {
+   "k": "s06_00",
+   "who": "P",
+   "s": 61.047,
+   "e": 64.433,
+   "scene": 6
+  },
+  {
+   "k": "s06_01",
+   "who": "P",
+   "s": 64.933,
+   "e": 65.817,
+   "scene": 6
+  },
+  {
+   "k": "s06_02",
+   "who": "P",
+   "s": 65.933,
+   "e": 67.836,
+   "scene": 6
+  },
+  {
+   "k": "s06_03",
+   "who": "C",
+   "s": 67.913,
+   "e": 69.974,
+   "scene": 6
+  },
+  {
+   "k": "s06_04",
+   "who": "P",
+   "s": 70.089,
+   "e": 71.528,
+   "scene": 6
+  },
+  {
+   "k": "s07_00",
+   "who": "P",
+   "s": 71.865,
+   "e": 73.95,
+   "scene": 7
+  },
+  {
+   "k": "s07_01",
+   "who": "P",
+   "s": 74.047,
+   "e": 77.302,
+   "scene": 7
+  },
+  {
+   "k": "s07_02",
+   "who": "P",
+   "s": 77.398,
+   "e": 79.383,
+   "scene": 7
+  },
+  {
+   "k": "s07_03",
+   "who": "C",
+   "s": 79.479,
+   "e": 80.653,
+   "scene": 7
+  },
+  {
+   "k": "s07_04",
+   "who": "P",
+   "s": 80.749,
+   "e": 82.411,
+   "scene": 7
+  },
+  {
+   "k": "s07_05",
+   "who": "C",
+   "s": 82.911,
+   "e": 84.929,
+   "scene": 7
+  },
+  {
+   "k": "s08_00",
+   "who": "C",
+   "s": 85.314,
+   "e": 86.76,
+   "scene": 8
+  },
+  {
+   "k": "s08_01",
+   "who": "P",
+   "s": 86.875,
+   "e": 88.721,
+   "scene": 8
+  },
+  {
+   "k": "s08_02",
+   "who": "P",
+   "s": 88.865,
+   "e": 91.669,
+   "scene": 8
+  },
+  {
+   "k": "s08_03",
+   "who": "P",
+   "s": 91.909,
+   "e": 93.274,
+   "scene": 8
+  },
+  {
+   "k": "s08_04",
+   "who": "C",
+   "s": 93.419,
+   "e": 94.803,
+   "scene": 8
+  },
+  {
+   "k": "s08_05",
+   "who": "C",
+   "s": 95.303,
+   "e": 97.168,
+   "scene": 8
+  },
+  {
+   "k": "s09_00",
+   "who": "P",
+   "s": 97.505,
+   "e": 98.466,
+   "scene": 9
+  },
+  {
+   "k": "s09_01",
+   "who": "C",
+   "s": 98.543,
+   "e": 100.098,
+   "scene": 9
+  }
+ ],
+ "silences": [
+  [
+   14.186,
+   14.686
+  ],
+  [
+   45.928,
+   46.428
+  ],
+  [
+   64.433,
+   64.933
+  ],
+  [
+   82.411,
+   82.911
+  ],
+  [
+   94.803,
+   95.303
+  ]
+ ]
+}

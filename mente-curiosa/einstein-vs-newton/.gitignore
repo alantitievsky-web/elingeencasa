@@ -5,3 +5,4 @@ __pycache__/
 muestras/pareja*/
 muestras/*.wav
 .env
+public/*.wav

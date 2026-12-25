@@ -1,0 +1,320 @@
+{
+ "_formato": "{pantalla|hablado}; *palabra* = resaltada; who = P (Profe) / C (Compa); pausa = silencio tras el trozo (>=0.4 = pausa de remate, sin música); ex = exaggeration",
+ "escenas": [
+  {
+   "id": 1,
+   "trozos": [
+    {
+     "who": "P",
+     "t": "¡*Newton* contra *Einstein!* ¿Quién fue el *mejor?*",
+     "pausa": 0.1,
+     "ex": 0.9
+    },
+    {
+     "who": "C",
+     "t": "Oye… el de la *peluca* se está picando el *ojo* solo.",
+     "pausa": 0.4,
+     "ex": 0.5
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "trozos": [
+    {
+     "who": "P",
+     "t": "Es *real.*",
+     "pausa": 0.12,
+     "ex": 0.6
+    },
+    {
+     "who": "P",
+     "t": "Para estudiar los *colores,* Newton se metió una *aguja* gruesa entre el *ojo* y el *hueso.*",
+     "pausa": 0.1,
+     "ex": 0.6
+    },
+    {
+     "who": "C",
+     "t": "¿Y qué *descubrió?*",
+     "pausa": 0.08,
+     "ex": 0.5
+    },
+    {
+     "who": "P",
+     "t": "Que veía *círculos* de *colores.*",
+     "pausa": 0.5,
+     "ex": 0.6
+    },
+    {
+     "who": "C",
+     "t": "No, pues sí.",
+     "pausa": 0.15,
+     "ex": 0.45
+    },
+    {
+     "who": "C",
+     "t": "Niños, esto *no* se *hace.*",
+     "pausa": 0.35,
+     "ex": 0.5
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "trozos": [
+    {
+     "who": "P",
+     "t": "En la otra esquina, *Einstein,* sin *calcetines:* los *odiaba.*",
+     "pausa": 0.2,
+     "ex": 0.7
+    },
+    {
+     "who": "P",
+     "t": "En {*1904,*|mil novecientos cuatro,} en la oficina de *patentes,* le negaron un *ascenso.*",
+     "pausa": 0.1,
+     "ex": 0.6
+    },
+    {
+     "who": "C",
+     "t": "¿A *Einstein?*",
+     "pausa": 0.1,
+     "ex": 0.55
+    },
+    {
+     "who": "P",
+     "t": "Le faltaba dominar la *ingeniería* *mecánica.*",
+     "pausa": 0.15,
+     "ex": 0.6
+    },
+    {
+     "who": "P",
+     "t": "Al año siguiente, *revolucionó* la *física.*",
+     "pausa": 0.15,
+     "ex": 0.7
+    },
+    {
+     "who": "C",
+     "t": "*Recursos* *Humanos,* siempre atinándole.",
+     "pausa": 0.35,
+     "ex": 0.45
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "trozos": [
+    {
+     "who": "P",
+     "t": "¡{*Round*|Raund} {*1!*|uno!}",
+     "pausa": 0.1,
+     "ex": 0.9
+    },
+    {
+     "who": "P",
+     "t": "Newton explica con una sola *ley* por qué cae una *manzana* y por qué la *Luna* no se va.",
+     "pausa": 0.1,
+     "ex": 0.7
+    },
+    {
+     "who": "C",
+     "t": "¡Qué *golpazo!* Sus alumnos, *orgullosísimos.*",
+     "pausa": 0.1,
+     "ex": 0.6
+    },
+    {
+     "who": "P",
+     "t": "Casi no *iban.* A veces le daba clase a las *paredes.*",
+     "pausa": 0.5,
+     "ex": 0.55
+    },
+    {
+     "who": "C",
+     "t": "Y aun así, la pared *reprobó.*",
+     "pausa": 0.35,
+     "ex": 0.45
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "trozos": [
+    {
+     "who": "P",
+     "t": "¡{*Round*|Raund} {*2!*|dos!}",
+     "pausa": 0.1,
+     "ex": 0.9
+    },
+    {
+     "who": "P",
+     "t": "*Mercurio* no le *cuadra* a Newton.",
+     "pausa": 0.12,
+     "ex": 0.6
+    },
+    {
+     "who": "P",
+     "t": "Para explicarlo, buscan otro *planeta:* *Vulcano.*",
+     "pausa": 0.1,
+     "ex": 0.6
+    },
+    {
+     "who": "C",
+     "t": "¿Y lo *encontraron?*",
+     "pausa": 0.08,
+     "ex": 0.5
+    },
+    {
+     "who": "P",
+     "t": "No *existía.*",
+     "pausa": 0.12,
+     "ex": 0.55
+    },
+    {
+     "who": "C",
+     "t": "Le echaron la culpa a un planeta *imaginario.*",
+     "pausa": 0.12,
+     "ex": 0.5
+    },
+    {
+     "who": "C",
+     "t": "Como yo con la *tarea.*",
+     "pausa": 0.35,
+     "ex": 0.45
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "trozos": [
+    {
+     "who": "P",
+     "t": "Y entra *Einstein:* la *gravedad* es el *espacio* y el *tiempo…*",
+     "pausa": 0.5,
+     "ex": 0.75
+    },
+    {
+     "who": "P",
+     "t": "¡*curvados!*",
+     "pausa": 0.12,
+     "ex": 0.9
+    },
+    {
+     "who": "P",
+     "t": "Hace la *cuenta…* ¡y *Mercurio* *cuadra!*",
+     "pausa": 0.08,
+     "ex": 0.85
+    },
+    {
+     "who": "C",
+     "t": "¡Le dobló el *ring!* ¡Eso es *trampa!*",
+     "pausa": 0.12,
+     "ex": 0.8
+    },
+    {
+     "who": "P",
+     "t": "Eso es *relatividad* *general.*",
+     "pausa": 0.35,
+     "ex": 0.4
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "trozos": [
+    {
+     "who": "P",
+     "t": "Hablando de trampas: ¡{*round*|raund} {*3!*|tres!}",
+     "pausa": 0.1,
+     "ex": 0.8
+    },
+    {
+     "who": "P",
+     "t": "Newton y {*Leibniz*|Láibnits} pelearon por quién inventó el *cálculo.*",
+     "pausa": 0.1,
+     "ex": 0.6
+    },
+    {
+     "who": "P",
+     "t": "Un *comité* le dio la razón a *Newton.*",
+     "pausa": 0.1,
+     "ex": 0.6
+    },
+    {
+     "who": "C",
+     "t": "Pues ganó *limpio.*",
+     "pausa": 0.1,
+     "ex": 0.45
+    },
+    {
+     "who": "P",
+     "t": "El *informe* lo escribió *Newton.*",
+     "pausa": 0.5,
+     "ex": 0.5
+    },
+    {
+     "who": "C",
+     "t": "¡El *árbitro* es *Newton* con *bigote!*",
+     "pausa": 0.4,
+     "ex": 0.85
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "trozos": [
+    {
+     "who": "C",
+     "t": "¿Entonces quién *ganó?*",
+     "pausa": 0.12,
+     "ex": 0.45
+    },
+    {
+     "who": "P",
+     "t": "Einstein *corrigió* a Newton.",
+     "pausa": 0.15,
+     "ex": 0.45
+    },
+    {
+     "who": "P",
+     "t": "Pero años después escribió: «*Newton,* *perdóname*».",
+     "pausa": 0.25,
+     "ex": 0.45
+    },
+    {
+     "who": "P",
+     "t": "Sin él, no había *pelea.*",
+     "pausa": 0.15,
+     "ex": 0.45
+    },
+    {
+     "who": "C",
+     "t": "No estoy *llorando.*",
+     "pausa": 0.5,
+     "ex": 0.6
+    },
+    {
+     "who": "C",
+     "t": "Se me metió una *aguja* en el *ojo.*",
+     "pausa": 0.35,
+     "ex": 0.6
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "trozos": [
+    {
+     "who": "P",
+     "t": "¿Tú a quién le *vas?*",
+     "pausa": 0.08,
+     "ex": 0.7
+    },
+    {
+     "who": "C",
+     "t": "¡Que no *vote* el *árbitro!*",
+     "pausa": 0.3,
+     "ex": 0.7
+    }
+   ]
+  }
+ ]
+}
