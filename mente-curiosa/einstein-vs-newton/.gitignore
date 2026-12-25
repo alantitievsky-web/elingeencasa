@@ -1,0 +1,7 @@
+node_modules/
+out/*.wav
+audio/
+__pycache__/
+muestras/pareja*/
+muestras/*.wav
+.env
